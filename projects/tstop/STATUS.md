@@ -2,6 +2,14 @@
 
 Last updated: 2026-11-28 [claude]
 
+## 2026-11-28 checkpoint [claude] — web UI 20261128.11 published
+
+- Owner chose "Publish web UI 20261128.11" on a decision card (23:03 PKT). Published from tstop 1166ff9: web run 46174367599 on ManarProjects/tstop-testing (first attempt 46173744510 stopped at the source-tree guard because the workflow still held the old tree; nothing was published by it). Owner merged PR #122 at 23:03 PKT; main is ee3c670.
+- Checked live at 23:17 PKT (Family, Today, Apps & websites, Time limits, Settings): all five take the catalogue looks and the Inter font.
+- Seen live, to fix through the catalogue flow: Family page starts further in from the left than the other four pages; on Family the columns of one child's table do not line up with the next child's.
+- Windows stays on 0.1.17.
+- Next: the two Family alignment fixes; Windows native screens and child-view rules into the catalogue and gate; Windows release; Applied-on-PC dates; PC pop-ups; installer.
+
 ## 2026-11-28 checkpoint [claude] — component catalogue and publish gate; web UI 20261128.11 built, awaiting publish decision
 
 - Owner (17:40 to 18:10 PKT): the live pages still differed from the mockups in text size, colour and buttons; he wants one written template that every page follows, without which neither the website nor the Windows app can be published, and every change documented there first.
@@ -9,7 +17,7 @@ Last updated: 2026-11-28 [claude]
 - Change flow (tstop `AGENTS.md`, PR template): catalogue first, owner approves the changed catalogue page, build, gate. Catalogue: `docs/design/COMPONENT_CATALOGUE.md` and `component-catalogue.html`; viewing copies in project files `tstop-design-system/`.
 - Owner merged PR #121 into main at 18:13 PKT. Follow-up PR #122 (tstop 1166ff9): Apps & websites no longer overflows a narrow window; Windows layout check updated for the switcher in the top bar. Windows verify run 46149340609 passed.
 - Web UI 20261128.11 is not published. Live stays 20261128.10 and Windows 0.1.17.
-- Owner: answer the publish card for 20261128.11; merge #122; review the component catalogue page.
+- Owner: review the component catalogue page.
 - Next: Windows native screens and the remaining child-view rules into the catalogue and gate; Windows release; Applied-on-PC dates; PC pop-ups; installer.
 
 ## 2026-11-28 checkpoint [claude] — web UI 20261128.10 published
