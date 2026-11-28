@@ -1,6 +1,19 @@
 # tstop — Tstop
 
-Last updated: 2026-11-28 [claude]
+Last updated: 2026-11-29 [claude]
+
+## 2026-11-29 00:20 PKT checkpoint [claude] — web UI 20261128.12 published; .13 awaiting publish decision
+
+- Owner chose "Publish web UI 20261128.12" on a card (28 Nov 23:34 PKT). Published from tstop a9d1392: web run 46176648458. Live check: Family starts at the same left edge as the other pages and the children's columns line up.
+- That live check found a fault .12 introduced: on a computer that is not reporting, "used at last report" runs into the Rules column. Fixed in PR #124, web UI 20261128.13: fixed Family columns from 901px, Today bar hidden between 901px and 1279px, long text wraps inside its own cell. Not published.
+- Codex then published tstop 0167164 (a9d1392 plus four-entry Recent changes; see next section). To avoid reverting it, PR #124 now also merges `codex/four-recent-changes`: head 376f8eb, Windows check running on `verify/windows/376f8eb`.
+- Windows test `OneDayAllowanceTests` reads the live Pakistan clock: it failed at 23:46 PKT and passed unchanged at 00:07 PKT (a Codex run at 23:39 PKT failed too). Open: give that test a fixed clock.
+- Two workstreams (Claude thread, Codex) edit the same publish workflow on tstop-testing main; each publish must start from the source that is live, or it reverts the other.
+- Owner: answer the publish card for 20261128.13; merge #124.
+
+## 2026-11-28 — Four recent rule changes on the live website
+
+Owner approved showing four entries. Published source 0167164964bb16af996edd9867ed67bb62a38dbd on the live Family-page baseline. Hosting run [46178434198](https://github.com/ManarProjects/tstop-testing/actions/runs/46178434198) checked five saved changes produce four rows and verified the live module on soojha.com. Existing records retained. Web release only. Open: reconcile [PR #126](https://github.com/rashidtung/tstop/pull/126); heading-only #125 is separate and unpublished.
 
 ## 2026-11-28 checkpoint [claude] — web UI 20261128.11 published
 
