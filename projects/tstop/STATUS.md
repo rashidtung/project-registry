@@ -1,6 +1,10 @@
 # tstop — Tstop
 
-Last updated: 2026-11-27 22:30 PKT [claude]
+Last updated: 2026-11-28 [codex]
+
+## 2026-11-28 — Four recent rule changes on the live website
+
+Owner approved showing four entries. Published source 0167164964bb16af996edd9867ed67bb62a38dbd on the live Family-page baseline. Hosting run [46178434198](https://github.com/ManarProjects/tstop-testing/actions/runs/46178434198) checked five saved changes produce four rows and verified the live module on soojha.com. Existing records retained. Web release only. Open: reconcile [PR #126](https://github.com/rashidtung/tstop/pull/126); heading-only #125 is separate and unpublished.
 
 ## 2026-11-27 22:30 PKT checkpoint [claude] — 0.1.14 released: Today style on every tab
 
