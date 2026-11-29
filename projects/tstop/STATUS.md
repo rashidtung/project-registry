@@ -2,6 +2,16 @@
 
 Last updated: 2026-11-29 [claude]
 
+## 2026-11-29 20:15 PKT checkpoint [claude] — native windows rebuilt on the catalogue, in Inter (PR #130, not released)
+
+- Owner merged tstop PR #127 and registry PR #10 (19:40 PKT), replied "Ok" to the native windows proposal (19:38 PKT) and asked for a Windows-compatible Inter file (19:54 PKT).
+- tstop PR #130: `TstopDesign.cs` mirrors the catalogue tokens and provides native button, danger button, input, alert, tag and card. Limit card, app approval pop-up, parent password window and setup window draw only from it. New catalogue component `.tc-btn-danger`. Native looks baseline 84 colours / 9 fonts down to 52 / 7.
+- Inter 4.0 TrueType from the official rsms/inter release (SIL OFL) in `Current/Windows Source/src/assets/fonts`, embedded in Tstop.Child.exe and Tstop.Parent.exe (about 1.2 MB each); fallback Segoe UI.
+- Removed as unreachable: old native rule editor, "Set days together", native "Review changes", "Review applications" (the last one was found unreachable during the build, beyond the three in the proposal).
+- Verified: full Windows check green on `verify/windows/e17313e` (run 46275926798); runner pictures on `evidence/native/e17313e...`; before/after sheet in project files `tstop-design-system/native-windows/native-windows-before-after.png`. Not checked on a family PC.
+- Not released: Windows stays on 0.1.17. Owner: merge PR #130; decide on a Windows release.
+- Open: remaining native surfaces (dashboard frame, setup wizard, pairing window, legacy time surface: 52 colours, 7 fonts); fixed clock for `OneDayAllowanceTests`; ManarProjects trial runner ends 30 Nov midnight PKT.
+
 ## 2026-11-29 19:10 PKT checkpoint [claude] — native window pictures from the test runner; proposal awaiting approval
 
 - Owner chose "Screenshots from the test runner" on a card (18:19 PKT) as the way to verify Windows native windows.
