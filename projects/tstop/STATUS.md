@@ -2,6 +2,14 @@
 
 Last updated: 2026-11-29 [claude]
 
+## 2026-11-29 21:55 PKT checkpoint [claude] — Windows 0.1.18 candidate ready, awaiting publish decision
+
+- Owner merged tstop PR #130 and registry PR #11 (21:36 PKT) and chose "Prepare a Windows release now" on a card (21:39 PKT). tstop main is b819ddc.
+- Candidate: tstop 06026ab (PR #131), Windows 0.1.18 with web UI 20261129.01. Contents beyond live: native windows rebuilt on the catalogue in Inter, unused native windows removed, the web pages inside the app brought up to web UI 20261128.13.
+- Verified: 394 web and tool tests; full Windows check and native pictures green on `verify/windows/06026ab` (run 46285321537, artifact `tstop-windows-candidate` 15319303618). Not checked on a family PC.
+- Not published: live stays Windows 0.1.17 and web UI 20261128.13. Owner: answer the publish card; merge PR #131.
+- Open: approval pop-up dropdown shows a faint inner line; remaining native surfaces (52 colours, 7 fonts); fixed clock for `OneDayAllowanceTests`; ManarProjects trial runner ends 30 Nov midnight PKT.
+
 ## 2026-11-29 20:15 PKT checkpoint [claude] — native windows rebuilt on the catalogue, in Inter (PR #130, not released)
 
 - Owner merged tstop PR #127 and registry PR #10 (19:40 PKT), replied "Ok" to the native windows proposal (19:38 PKT) and asked for a Windows-compatible Inter file (19:54 PKT).
