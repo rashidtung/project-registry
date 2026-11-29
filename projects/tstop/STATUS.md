@@ -4,7 +4,7 @@ Last updated: 2026-11-29 [codex]
 
 ## 2026-11-29 — Streaming media history [codex]
 
-Owner requested streaming-only Recent changes. [PR #128](https://github.com/rashidtung/tstop/pull/128) filters before the four-entry limit and guards mixed-save Undo. Synthetic streaming checks and four existing history tests passed. Open: review, web publication and live verification.
+Owner requested streaming-only Recent changes. [PR #128](https://github.com/rashidtung/tstop/pull/128) merged as `b13064b`. Filters to the assigned streaming/video/media time plan and includes moves into or out of that plan. Local streaming/Gaming filter checks and four rule-history tests passed. ManarProjects publishing workflow updated at `8eb711b` to deploy and read back both web hosts. Publication status unavailable through the connected GitHub Actions tools.
 
 ## 2026-11-28 — Four recent rule changes on the live website
 
