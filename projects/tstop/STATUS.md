@@ -1,6 +1,10 @@
 # tstop — Tstop
 
-Last updated: 2026-11-28 [codex]
+Last updated: 2026-11-29 [codex]
+
+## 2026-11-29 — Streaming media history [codex]
+
+Owner requested streaming-only Recent changes. [PR #128](https://github.com/rashidtung/tstop/pull/128) filters before the four-entry limit and guards mixed-save Undo. Synthetic streaming checks and four existing history tests passed. Open: review, web publication and live verification.
 
 ## 2026-11-28 — Four recent rule changes on the live website
 
