@@ -2,6 +2,15 @@
 
 Last updated: 2026-11-29 [claude]
 
+## 2026-11-29 22:35 PKT checkpoint [claude] — side menu and top bar (frame Option B) live, web UI 20261129.02
+
+- Owner chose frame Option B (76px icon rail) and asked to remove the Messages button (22:03 and 22:07 PKT), then said "ok publish" (22:11) and approved the push to the testing runner on a card (22:15).
+- Catalogue first: new chrome tokens (`--m-chromeink/-muted/-line/-on/-accent`), `.tc-rail`, `.tc-rail-item(-on)`, `.tc-rail-count`, `.tc-rail-line`; top bar on the tokens (brand 16px, logo 28px); `--m-navsel` and the outlined Messages item retired. Mockups: project files `frame-mocks-2026-11-29/`.
+- Rail labels are 14px, not the mockup's 12px: the Windows design check requires 14px button text (first verify run 46288601689 failed on it).
+- Messages: button hidden for parent and child, child "Ask parent" removed; chat code left dormant.
+- tstop branch `claude/project-thread-a26o6t` head 70beed8 (not merged). Windows verify run 46289365860 passed; web publish run 46289973262 published and read back both sites. Windows stays 0.1.18.
+- Open: owner to merge the branch; Windows child window and PC-only view still use the old 192px frame (outside the catalogue scope); remove dormant chat code later.
+
 ## 2026-11-29 22:10 PKT checkpoint [claude] — Windows 0.1.18 and web UI 20261129.01 published
 
 - Owner chose "Publish Windows 0.1.18 now" on a card (21:50 PKT) and merged tstop PR #131 (21:50 PKT). Source: tstop 06026ab.
