@@ -1,7 +1,32 @@
 # tstop — Tstop
 
-Last updated: 2026-11-29 [codex]
+Last updated: 2026-11-29 [claude]
 
+## 2026-11-29 19:10 PKT checkpoint [claude] — native window pictures from the test runner; proposal awaiting approval
+
+- Owner chose "Screenshots from the test runner" on a card (18:19 PKT) as the way to verify Windows native windows.
+- tstop PR #127 (head a54e117, merged with main 7547c2e): native looks gate (`tools/native-looks.test.mjs`, 84 colours and 9 fonts may only go down), picture program `tests/NativeWindowPictures.cs`, `tools/Draw-NativeWindows.ps1`, and a separate runner job `native-pictures` that saves PNGs to `evidence/native/<sha>` on ManarProjects/tstop-testing. Only that job has write permission. No window changes its looks.
+- First run drew all eight groups (28 pictures) with no failures. Finding: the child and parent dashboard windows already show the shared web pages; the truly native windows are the limit card, app approval pop-up, parent password window, setup window and review applications. The old native rule editor, "Set days together" and native "Review changes" appear unused by the installed app (candidate to retire).
+- Proposal for approval (before pictures, catalogue mockups, native token mapping): project files `tstop-design-system/native-windows/native-windows-proposal.html` and `.png`. Includes one new catalogue component (danger button).
+- Owner: merge PR #127; approve or correct the native windows proposal. No native window is changed until then.
+- Open: fixed clock for `OneDayAllowanceTests`; Windows release; Applied-on-PC dates; PC pop-ups; installer; ManarProjects trial runner ends 30 Nov midnight PKT.
+
+## 2026-11-29 11:30 PKT checkpoint [claude] — web UI 20261128.13 published
+
+- Owner chose "Publish web UI 20261128.13" on a card (11:17 PKT). Published from tstop 376f8eb (Family overlap fix plus Codex's four-entry Recent changes): web run 46232843384, second attempt (the first stopped at the known dashboard-preview 404 before going live). Windows verify run 46180188448 had passed.
+- Owner merged PR #124 at 11:18 PKT; tstop main is 094feb9.
+- Checked live at 11:28 PKT: Family columns line up, "used at last report" stays in its own column, Apps & websites still shows four Recent changes.
+- Windows stays on 0.1.17.
+- Open: fixed clock for `OneDayAllowanceTests`; Windows native screens and child-view rules into the catalogue and gate; Windows release; Applied-on-PC dates; PC pop-ups; installer.
+
+## 2026-11-29 00:20 PKT checkpoint [claude] — web UI 20261128.12 published; .13 awaiting publish decision
+
+- Owner chose "Publish web UI 20261128.12" on a card (28 Nov 23:34 PKT). Published from tstop a9d1392: web run 46176648458. Live check: Family starts at the same left edge as the other pages and the children's columns line up.
+- That live check found a fault .12 introduced: on a computer that is not reporting, "used at last report" runs into the Rules column. Fixed in PR #124, web UI 20261128.13: fixed Family columns from 901px, Today bar hidden between 901px and 1279px, long text wraps inside its own cell. Not published.
+- Codex then published tstop 0167164 (a9d1392 plus four-entry Recent changes; see next section). To avoid reverting it, PR #124 now also merges `codex/four-recent-changes`: head 376f8eb, Windows check running on `verify/windows/376f8eb`.
+- Windows test `OneDayAllowanceTests` reads the live Pakistan clock: it failed at 23:46 PKT and passed unchanged at 00:07 PKT (a Codex run at 23:39 PKT failed too). Open: give that test a fixed clock.
+- Two workstreams (Claude thread, Codex) edit the same publish workflow on tstop-testing main; each publish must start from the source that is live, or it reverts the other.
+- Owner: answer the publish card for 20261128.13; merge #124.
 ## 2026-11-29 — Streaming media history [codex]
 
 Owner requested streaming-only Recent changes. [PR #128](https://github.com/rashidtung/tstop/pull/128) merged as `b13064b`. Filters to the assigned streaming/video/media time plan and includes moves into or out of that plan. Local streaming/Gaming filter checks and four rule-history tests passed. ManarProjects publishing workflow updated at `8eb711b` to deploy and read back both web hosts. Publication status unavailable through the connected GitHub Actions tools.
@@ -10,6 +35,100 @@ Owner requested streaming-only Recent changes. [PR #128](https://github.com/rash
 
 Owner approved showing four entries. Published source 0167164964bb16af996edd9867ed67bb62a38dbd on the live Family-page baseline. Hosting run [46178434198](https://github.com/ManarProjects/tstop-testing/actions/runs/46178434198) checked five saved changes produce four rows and verified the live module on soojha.com. Existing records retained. Web release only. Open: reconcile [PR #126](https://github.com/rashidtung/tstop/pull/126); heading-only #125 is separate and unpublished.
 
+## 2026-11-28 checkpoint [claude] — web UI 20261128.11 published
+
+- Owner chose "Publish web UI 20261128.11" on a decision card (23:03 PKT). Published from tstop 1166ff9: web run 46174367599 on ManarProjects/tstop-testing (first attempt 46173744510 stopped at the source-tree guard because the workflow still held the old tree; nothing was published by it). Owner merged PR #122 at 23:03 PKT; main is ee3c670.
+- Checked live at 23:17 PKT (Family, Today, Apps & websites, Time limits, Settings): all five take the catalogue looks and the Inter font.
+- Seen live, to fix through the catalogue flow: Family page starts further in from the left than the other four pages; on Family the columns of one child's table do not line up with the next child's.
+- Windows stays on 0.1.17.
+- Next: the two Family alignment fixes; Windows native screens and child-view rules into the catalogue and gate; Windows release; Applied-on-PC dates; PC pop-ups; installer.
+
+## 2026-11-28 checkpoint [claude] — component catalogue and publish gate; web UI 20261128.11 built, awaiting publish decision
+
+- Owner (17:40 to 18:10 PKT): the live pages still differed from the mockups in text size, colour and buttons; he wants one written template that every page follows, without which neither the website nor the Windows app can be published, and every change documented there first.
+- Built: `Current/shared-ui/tstop-components.css` is the single source for looks (tokens and named components). Page stylesheets keep layout only. `tools/components.test.mjs` fails the build if a page styles things itself; it runs first in `tools/Verify.ps1` (Windows and release workflows), in PR checks and in web publication. Inter font is served from the site (SIL OFL).
+- Change flow (tstop `AGENTS.md`, PR template): catalogue first, owner approves the changed catalogue page, build, gate. Catalogue: `docs/design/COMPONENT_CATALOGUE.md` and `component-catalogue.html`; viewing copies in project files `tstop-design-system/`.
+- Owner merged PR #121 into main at 18:13 PKT. Follow-up PR #122 (tstop 1166ff9): Apps & websites no longer overflows a narrow window; Windows layout check updated for the switcher in the top bar. Windows verify run 46149340609 passed.
+- Web UI 20261128.11 is not published. Live stays 20261128.10 and Windows 0.1.17.
+- Owner: review the component catalogue page.
+- Next: Windows native screens and the remaining child-view rules into the catalogue and gate; Windows release; Applied-on-PC dates; PC pop-ups; installer.
+
+## 2026-11-28 checkpoint [claude] — web UI 20261128.10 published
+
+- Owner chose "Publish web UI 20261128.10" on a decision card (17:19 PKT). Published from tstop 646d711 (PR #121, unmerged): web run 46144111469 on ManarProjects/tstop-testing. Checked live at 17:27 PKT: Family and Time limits show the new layout with real data.
+- Windows stays on 0.1.17; the Windows app, PC pop-ups and installer still need a Windows release to match the mockups.
+- Known small defect: Time limits tile "Shared time per week" shows "No limit" although each day has a limit.
+- Owner: review the live pages, run the test list, merge #121.
+
+## 2026-11-28 checkpoint [claude] — mockup audit; web UI 20261128.10 built (history)
+
+- Owner (15:36 PKT): the live dashboard does not look like the agreed mockups. Cause: releases were judged on test counts; several items were reported as built when only the behaviour existed.
+- Audit done screen by screen against the approved mockups: project files `mockup-audit-2026-11-28/` (Gap-list.md and side-by-side pictures).
+- 16:41 PKT: owner chose "Wait until all web pages match" on the publish card. Coordinator decided the top bar follows the mockup (arrows and page title removed on the web).
+- Now at tstop 646d711 (Windows verify run 46143031223 passed), web UI 20261128.10, not published. Added since .07: Family Rules column, Protection wording, Changes waiting tile, Open inside the row and menu; Today computer and Protected tiles; Time limits day stepper, Every/This week choice, Copy this day; web top bar without arrows and title.
+- Built on tstop 742ed73 (PR #121, Windows verify run 46137807137 passed), web UI 20261128.07, not published: Time limits week grid with Edit rows, plan tabs, tiles, "What counts" card; Recent changes with Undo on Apps & websites and Time limits; Apps tiles and tab counts; Today rules tiles; Settings switches and Alerts card; Family column headings.
+- The Windows app shows the same pages, so it matches only after a new Windows release (live is 0.1.17).
+- Not yet matching: "Applied on PC" dates (the PC does not report them), inline more-time confirmation (a pop-up is used), switcher position in the top bar, all PC pop-ups, installer screens, add-in pop-ups (need a store release).
+
+## 2026-11-28 checkpoint [claude] — web fixes published: web UI 20261128.04 and 20261128.05
+
+- Sign-in failure (owner report, 15:02 PKT): web UI 20261128.03 failed at page start in the Today rules summary, so the dashboard never loaded. Fixed in tstop 728b010, published as 20261128.04 (owner approved on a card; run 46133428137, third attempt). A start-up test now covers a page with no computer selected.
+- Apps & websites on the web (owner report, 15:16 PKT): the web page still had the rule dropdown and Save changes; the three-way switch had only been built in the Windows app's page. Built for the web in tstop 7a97939 and published as 20261128.05 (owner approved on a card; Windows verify run 46134853727, web run 46135423826). Checked live at 15:31 PKT.
+- Windows stays on 0.1.17. Muid's Study Desktop is reporting again and is on 0.1.17.
+- Still not built on the web Apps & websites page: summary tiles and the date in "Applied on PC".
+- Owner: test a rule change on a row (not clicked live by Claude, to avoid changing real rules); continue the test list; merge #121.
+
+## 2026-11-28 checkpoint [claude] — published: Windows 0.1.17, web UI 20261128.03
+
+- Owner asked for the complete remaining set in one release (28 Nov, 11:05 PKT) and chose "Publish 0.1.17 now" on a decision card (12:23 PKT).
+- Published from rashidtung/tstop 9f7b18b (PR #121, unmerged): Windows verify run 46116232408, web run 46121026616, Windows publication run 46121395689 on ManarProjects/tstop-testing.
+- Contents: rule changes wait up to 30 days for a PC that is off; tamper alerts on Today (Tstop stopped, clock moved, unprotected browser, administrator notice); child's read-only "My rules" with Ask parent; Settings tiles and Protection card; web pop-ups in one card style; uninstall reports to the dashboard.
+- Owner deployed the `revokeDevice` cloud function on 28 Nov 11:20 PKT (Remove computer now works). Firebase project ID stays `tung-time-parent-control-34544`.
+- Test list (31 numbered tests): https://claude.ai/artifact/RGbDQ3e9zRckTEUWkfHmnn
+- Not built: installer/pairing redesign and add-in guide, PC pop-up window redesign, extension limit screen, automatic restore of differing rules, child notice, email, Settings switches, week-grid Time limits.
+- Open: Muid's Study Desktop has not reported since 28 Nov 02:54 PKT and is on 0.1.14; owner to check internet and the Tstop service on that PC.
+- Owner: run the test list with the boys; merge #121.
+
+## 2026-11-28 checkpoint [claude] — published: Windows 0.1.16, web UI 20261128.02
+
+- Owner chose "Release today's build, rest next" on a decision card (28 Nov, 08:50 PKT).
+- Published from rashidtung/tstop 2b3b707 (PR #121, unmerged): web run 46107038694, Windows verify run 46106462277, publication run 46107519135 on ManarProjects/tstop-testing.
+- Contents: complete uninstall with parent password; family switcher and Family page (rename, move, remove computer); Today loosening alert with Put back and rules summary; Apps & websites three-way switch with per-row saving; Time limits per-day auto-save on the web dashboard and hours bar.
+- Test list for the owner (20 numbered tests): https://claude.ai/artifact/RGbDQ3e9zRckTEUWkfHmnn
+- Next release (one batch): cloud-held rules and offline saves, tamper alerts, installer/pairing screens and add-in guide, child read-only view, Settings and pop-up restyle, unpair on uninstall.
+- Owner: run the test list with the boys; deploy cloud functions (enables Remove computer); merge #121.
+
+## 2026-11-28 checkpoint [claude] — second batch built on PR #121, not published
+
+- Owner instruction (28 Nov): no piecemeal publishing; one release for the remaining work, then a numbered test list.
+- Built and unit-tested on `claude/project-thread-p1crg4` (head 4dbb10f): complete uninstall with parent password (Windows runner passed at ecbef12); family switcher; Family page (tiles, filters, collapsible children, rename/move, remove computer); Today loosening alert with Put back and rules summary; Apps & websites three-way switch with per-row saving; Time limits per-day auto-save and allowed-hours bar.
+- Remove computer depends on the `revokeDevice` function being deployed (owner's Google Cloud functions deploy, still outstanding).
+- Not built: Settings and pop-up restyle, installer/pairing screens and add-in guide, tamper alerts, child read-only view, cloud-held rules and offline saves, unpair on uninstall.
+- Windows runner pass for 4dbb10f pending.
+
+## 2026-11-28 checkpoint [claude] — safety fix published: Windows 0.1.15, web UI 20261128.01
+
+- Owner chose (decision card) to publish the tested safety core now and build the rest after.
+- Source: rashidtung/tstop 68919ba on `claude/project-thread-p1crg4` (draft PR #121, not merged). Windows verification run 46099466916 passed; web publish run 46099920460 passed with live read-back; Windows publish run 46100297354 passed with signed-channel read-back (all on ManarProjects/tstop-testing).
+- Contents: dashboard save sends only the parent's own edits; one-click confirmation before any loosening; PC refuses unconfirmed loosening; Recent changes strip with Undo; app limits off/on restores website limits; installer no longer overwrites another program's forced add-in slot; flat icon.
+- Publication is not installation: the family PCs update automatically; installed version on each PC not yet confirmed.
+- Open: owner to restore Muid's youtube.com to Streaming and merge PR #121. Remaining change-list items still to build.
+
+## 2026-11-28 checkpoint [claude] — rule-safety release build started (draft PR #121)
+
+- Owner decision: ONE release with every item in the agreed change list (project files `youtube-rule-investigation-2026-11-28/Rule-safety-change-list.md`); his sons test at home. New flat icon (option A) goes in the same release.
+- Built so far on `claude/project-thread-p1crg4` (rashidtung/tstop draft PR #121): dashboard save sends only the parent's own edits (incident replay test); one-click confirmation before any loosening; Windows service rejects unconfirmed loosening; app limits off/on restores website limits; flat icon in all sizes. Dashboard tests 318/318. Windows verification run on ManarProjects/tstop-testing for f3adf9a pending.
+- Not yet built: per-row saving UI, cloud-held rules and offline saves, family switcher, rename/remove computer, tamper alerts, pop-ups, installer and complete uninstall, add-in guide, child read-only view.
+- Nothing published. Muid's youtube.com is still Always allowed until the owner restores it.
+
+## 2026-11-28 checkpoint [claude] — Muid's YouTube rule found set to Always allowed
+
+- Firebase commands show the YouTube rule was loosened by two web-dashboard saves from the parent account (27 Nov 18:47 PKT; 28 Nov 01:11 PKT). The installer and updater changed nothing. The 01:11 save was a stale dashboard draft (18:47 state + 4 new games) that silently reverted a 19:57 restore.
+- Cause: SetRules replaces the whole config; the dashboard's staleness guard (acknowledgedRevisions) passes on A→B→A revisions; no confirmation/alert on loosening. Report: project files youtube-rule-investigation-2026-11-28/.
+- Live now: youtube.com = Always allowed on Muid's PC. Owner to restore YouTube to Streaming.
+- Proposed fix (awaiting owner review, not built): changed-items-only saves with three-way merge on the PC, pinned base revision, protected-rule confirmation + PC-side loosen check, rule-change history and alerts, Windows SetAuditMode keeps website limits.
+
+- 28 Nov 06:45 PKT owner decisions: cloud-held rules agreed, must also work with no dashboard (PC-only); no forced standard account, detect-and-inform approach; email alerts deferred (kept as recommendation); one combined rollout after 30 Nov on rashidtung Actions. Running list: project files youtube-rule-investigation-2026-11-28/Rule-safety-change-list.md. Owner will add more comments before build.
 ## 2026-11-27 22:30 PKT checkpoint [claude] — 0.1.14 released: Today style on every tab
 
 - Owner approved the mocks ("lets begin"). Children (Muid, Bazil) can open today/past days in the week grid for their minutes; used time reads "1h 35m / 2h" with an orange dot when the limit was reached. Apps & websites, Time limits and Settings use the compact Today style on wide screens (Save in the title bar, hover outline, today's schedule row outlined, past days greyed in "Adjust this week", Settings as one card).
@@ -76,6 +195,7 @@ Done and shipped (for reference): #114 chat fixes (H3/H4/W1) and the soojha-thre
 - W1 finding: unlocking settings does **not** pause counting; only parent mode does (FamilyTime.cs:354). The #101 pilot script was wrong on this; corrected copy in PR #114 (`docs/PILOT_101_CHAT_TEST.md`) and project files `tstop-release/PILOT_101_CHAT_TEST.md`. OneDrive release copy not updated (folder not granted to this session).
 - 2026-11-26 21:52 PKT: #114 merged by owner (main now includes it). Not deployed: web publish and a Windows candidate build are needed before the family sees it.
 - Owner: rename the live "Chatting Apps" plan to "Chat & social" (existing family names are not changed by code); confirm label choice (answers open action 5, chat label).
+
 ## 2026-11-26 21:55 PKT checkpoint [claude] — Windows 0.1.10 IS published (correction)
 
 - Correction to the 14:35 checkpoint: Windows 0.1.10 was published to the pilot channel at 15:02 PKT by a Claude session. Request commit 3233607 on ManarProjects/tstop-testing → windows-pilot.yml run 45797634820 (publish=true): installer hashes, embedded files and live dashboard verified; publish and signed-channel readback succeeded. Source 0243d62, candidate run 45782329074.
