@@ -2,6 +2,16 @@
 
 Last updated: 2026-11-29 [claude]
 
+## 2026-11-29 22:10 PKT checkpoint [claude] — Windows 0.1.18 and web UI 20261129.01 published
+
+- Owner chose "Publish Windows 0.1.18 now" on a card (21:50 PKT) and merged tstop PR #131 (21:50 PKT). Source: tstop 06026ab.
+- Web: run 46286842381 on ManarProjects/tstop-testing, live 21:58 PKT, read back on soojha.com, tstop.web.app and the dashboard host. The first attempt (46286297449) stopped before going live because the publish workflow still read back `streaming-history.mjs`, which tstop main removed in 7547c2e; that file was taken off the readback list.
+- Windows: request run 46287398814 and publication run 46287409634 (candidate run 46285321537, artifact 15319303618); the signed update channel was read back by the run, 22:04 PKT.
+- This web publish is also the first to carry Codex's "Remove Recent changes" (7547c2e): the earlier Codex publish run 46238787368 had failed, so the live site still showed Recent changes until now.
+- Published is not installed: each PC moves to 0.1.18 at its next update check. Not yet seen on a family PC.
+- Owner: confirm 0.1.18 on each PC and look at the limit card, app approval pop-up and parent password window; merge registry PR #12.
+- Open: approval pop-up dropdown shows a faint inner line; remaining native surfaces (52 colours, 7 fonts); fixed clock for `OneDayAllowanceTests`; ManarProjects trial runner ends 30 Nov midnight PKT, no release possible after that without a runner decision.
+
 ## 2026-11-29 21:55 PKT checkpoint [claude] — Windows 0.1.18 candidate ready, awaiting publish decision
 
 - Owner merged tstop PR #130 and registry PR #11 (21:36 PKT) and chose "Prepare a Windows release now" on a card (21:39 PKT). tstop main is b819ddc.
