@@ -2,6 +2,15 @@
 
 Last updated: 2026-11-29 [claude]
 
+## 2026-11-29 19:10 PKT checkpoint [claude] — native window pictures from the test runner; proposal awaiting approval
+
+- Owner chose "Screenshots from the test runner" on a card (18:19 PKT) as the way to verify Windows native windows.
+- tstop PR #127 (head a54e117, merged with main 7547c2e): native looks gate (`tools/native-looks.test.mjs`, 84 colours and 9 fonts may only go down), picture program `tests/NativeWindowPictures.cs`, `tools/Draw-NativeWindows.ps1`, and a separate runner job `native-pictures` that saves PNGs to `evidence/native/<sha>` on ManarProjects/tstop-testing. Only that job has write permission. No window changes its looks.
+- First run drew all eight groups (28 pictures) with no failures. Finding: the child and parent dashboard windows already show the shared web pages; the truly native windows are the limit card, app approval pop-up, parent password window, setup window and review applications. The old native rule editor, "Set days together" and native "Review changes" appear unused by the installed app (candidate to retire).
+- Proposal for approval (before pictures, catalogue mockups, native token mapping): project files `tstop-design-system/native-windows/native-windows-proposal.html` and `.png`. Includes one new catalogue component (danger button).
+- Owner: merge PR #127; approve or correct the native windows proposal. No native window is changed until then.
+- Open: fixed clock for `OneDayAllowanceTests`; Windows release; Applied-on-PC dates; PC pop-ups; installer; ManarProjects trial runner ends 30 Nov midnight PKT.
+
 ## 2026-11-29 11:30 PKT checkpoint [claude] — web UI 20261128.13 published
 
 - Owner chose "Publish web UI 20261128.13" on a card (11:17 PKT). Published from tstop 376f8eb (Family overlap fix plus Codex's four-entry Recent changes): web run 46232843384, second attempt (the first stopped at the known dashboard-preview 404 before going live). Windows verify run 46180188448 had passed.
@@ -18,6 +27,9 @@ Last updated: 2026-11-29 [claude]
 - Windows test `OneDayAllowanceTests` reads the live Pakistan clock: it failed at 23:46 PKT and passed unchanged at 00:07 PKT (a Codex run at 23:39 PKT failed too). Open: give that test a fixed clock.
 - Two workstreams (Claude thread, Codex) edit the same publish workflow on tstop-testing main; each publish must start from the source that is live, or it reverts the other.
 - Owner: answer the publish card for 20261128.13; merge #124.
+## 2026-11-29 — Streaming media history [codex]
+
+Owner requested streaming-only Recent changes. [PR #128](https://github.com/rashidtung/tstop/pull/128) merged as `b13064b`. Filters to the assigned streaming/video/media time plan and includes moves into or out of that plan. Local streaming/Gaming filter checks and four rule-history tests passed. ManarProjects publishing workflow updated at `8eb711b` to deploy and read back both web hosts. Publication status unavailable through the connected GitHub Actions tools.
 
 ## 2026-11-28 — Four recent rule changes on the live website
 
