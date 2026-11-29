@@ -2,6 +2,14 @@
 
 Last updated: 2026-11-29 [claude]
 
+## 2026-11-29 11:30 PKT checkpoint [claude] — web UI 20261128.13 published
+
+- Owner chose "Publish web UI 20261128.13" on a card (11:17 PKT). Published from tstop 376f8eb (Family overlap fix plus Codex's four-entry Recent changes): web run 46232843384, second attempt (the first stopped at the known dashboard-preview 404 before going live). Windows verify run 46180188448 had passed.
+- Owner merged PR #124 at 11:18 PKT; tstop main is 094feb9.
+- Checked live at 11:28 PKT: Family columns line up, "used at last report" stays in its own column, Apps & websites still shows four Recent changes.
+- Windows stays on 0.1.17.
+- Open: fixed clock for `OneDayAllowanceTests`; Windows native screens and child-view rules into the catalogue and gate; Windows release; Applied-on-PC dates; PC pop-ups; installer.
+
 ## 2026-11-29 00:20 PKT checkpoint [claude] — web UI 20261128.12 published; .13 awaiting publish decision
 
 - Owner chose "Publish web UI 20261128.12" on a card (28 Nov 23:34 PKT). Published from tstop a9d1392: web run 46176648458. Live check: Family starts at the same left edge as the other pages and the children's columns line up.
