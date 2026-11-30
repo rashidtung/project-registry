@@ -10,6 +10,8 @@ On 30 November 2026, sent an HBL Asset Management account-closure follow-up from
 
 On Rashid's explicit instruction, also replied directly to HBL's 19 November email from rashidtung@outlook.com on 30 November. Confirmed the balance of folio 1186236-101 is now zero (Rashid's confirmation), requested closure and written confirmation. Outlook reply action completed successfully. Awaiting HBL confirmation.
 
+HBL replied to riqbal@gmail.com on 30 November at 16:49 PKT (Gmail 1a22c4a0b03ce9ea): closure requires a written application signed by Rashid and updated CNIC. No form attached. Next: sign closure application and provide current CNIC copy; closure remains pending.
+
 ## Open actions
 
 | # | Action | Owner | Due | Status |
