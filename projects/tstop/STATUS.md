@@ -2,6 +2,16 @@
 
 Last updated: 2026-11-30 [claude]
 
+## 2026-11-30 07:15 PKT checkpoint [claude] — duplicate computer after reinstall and failed Remove: causes found, fixes on a branch (not deployed)
+
+- Owner reported two computers under Muid after a reinstall, and Remove computer saying "Not removed. Try again."
+- Remove cause (checked live 07:05 PKT from the owner's signed-in dashboard, with a non-existent device id, nothing removed): the deployed `revokeDevice` function answers 503 `parent-allowlist-not-configured`; it was deployed without `PARENT_UID_ALLOWLIST`. Other parent functions answer normally. Not caused by the frame or Recent changes edits.
+- Duplicate cause: a reinstall asks `beginChildEnrollment` for a new random device id and the parent approves it as a new computer; nothing tells the service it is the same PC. Muid's entries: stale `TT-LBEG7QA…` ("muidt", paired 29 Sep, last report 12 Nov 08:40 PKT) and current `TT-DQ0JDJZ…` ("Study Desktop", paired 12 Nov 09:54 PKT, reporting now). Bazil's earlier duplicate was already archived through Reconnect (22 Nov).
+- Fix: tstop branch `claude/project-thread-50a1mo` head b7320fa (on top of 5a94001 / PR #133), web UI 20261130.02. Windows sends a salted SHA-256 of MachineGuid + child SID; the service keeps `parentMachines/<parent>/<key>` and an approval from the same PC and child replaces the old entry (archived, history kept, app choices carried over, old enrollment retired). `requireParent` checks the allowlist before sign-in so a signed-out probe shows a misconfigured function; `tools/Check-ParentFunctions.mjs` (probe) and `tools/Repair-FunctionAllowlist.cjs` (owner Cloud Shell, report then `--apply`). Dashboard names the server cause. Also fixed: Rename or move edited the selected computer, not the clicked one (found by the rollout test thread).
+- Verified: functions 45/45, dashboard and tools 401/401 including the design-system check (no look changed; text only). Windows code not compiled here: needs the Windows verify run.
+- Owner: (1) run `node tools/Repair-FunctionAllowlist.cjs` then `--apply` in Cloud Shell, which makes Remove work on the live site without any release; (2) OK removing the stale `TT-LBEG7QA…` "muidt" entry; (3) merge/PR the branch; (4) releases needed for the reinstall fix: functions deploy, web 20261130.02, Windows 0.1.19 (recognition only from 0.1.19 on).
+- Open: ManarProjects trial runner ends 30 Nov midnight PKT.
+
 ## 2026-11-30 06:55 PKT checkpoint [claude] — parent sign-in fixed, web UI 20261130.01 live
 
 - Owner reported the parent dashboard would not sign in. Cause: Codex's "Remove Recent changes" (7547c2e, first published in web 20261129.01) took `#refresh` and `#events` out of index.html while app.js still set `$('refresh').onclick`; the error stopped app.js before the sign-in listener ran. Not caused by the frame change; rolling back would not have helped.
