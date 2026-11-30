@@ -1,6 +1,17 @@
 # tstop — Tstop
 
-Last updated: 2026-11-29 [claude]
+Last updated: 2026-11-30 [claude]
+
+## 2026-11-30 07:35 PKT checkpoint [claude] — parent experience review, fix list and test catalogue delivered (nothing built)
+
+- Owner approved parts 1 and 2 of the rollout plan (06:55 PKT): a parent-experience review on a test family and a functional test catalogue. He then gave the calibration example (06:57 PKT): duplicate computer after reinstall and "Not removed. Try again."
+- Method: live dashboard code (web UI 20261130.01, tstop 5a94001) run in headless Chromium against a simulated family and simulated PCs. No real family data read or changed. Harness: tstop `tools/parent-sim` on branch `claude/project-thread-d46xk4` (fb60842, not merged).
+- Fix list: 27 findings (3 critical, 7 high, 13 medium, 4 low) with screenshots and a proposed change each; Claude Doc "Tstop parent experience review and fix list". Critical: remove computer fails (F01), reinstall duplicates the computer (F02), Rename or move writes the selected computer's child and name onto another computer (F03). F01 to F03 are being fixed in thread "Fix duplicate computer and failed removal" (tstop branch `claude/project-thread-50a1mo`).
+- New high findings: first Settings switch change after opening the dashboard is dropped silently (F04); website rules beyond YouTube are not enforced until extension 0.5.5 is in the stores (F05); a new family starts with no limits and no guidance (F06); "Muid" is hard-coded in Windows program text (F07); two save models on Apps & websites (F08); offline computer shows Bypass as the main action (F10); PC-side loosening guard does not cover added minutes or wider hours (F30).
+- Test catalogue: 344 cases (72 critical, 128 high, 108 medium, 36 low; 269 automated, 75 manual) in tstop `docs/testing/TEST_CATALOGUE.csv` and project files `rollout-readiness/Tstop-test-catalogue.xlsx`. 57 cases fail today against the fix list; 33 passed on the simulated family.
+- Proposed exit criteria (awaiting owner): no open critical or high; every case passed once on a frozen release candidate; 10 consecutive clean school days on both PCs; extension 0.5.5 live or website rules limited to YouTube; install, uninstall, reinstall, remove proven on both PCs; fresh-family test under 10 minutes; post-deploy probes green; rollback proven once.
+- Owner: confirm the exit criteria; approve which fix-list items to build (catalogue and mockup first for interface items); provide a test Google account for the real-service cases; merge tstop branch `claude/project-thread-d46xk4` and this registry branch.
+- Open: Windows parent screens not walked (need a test PC); five items to confirm on a real PC (V1 to V5 in the fix list).
 
 ## 2026-11-29 22:35 PKT checkpoint [claude] — side menu and top bar (frame Option B) live, web UI 20261129.02
 
