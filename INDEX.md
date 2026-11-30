@@ -34,7 +34,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 29 Nov 22:35 PKT: web UI 20261129.02 live from tstop 70beed8 (side menu as 76px icon rail, top bar on catalogue tokens, Messages button removed); Windows stays 0.1.18. Owner: merge tstop branch claude/project-thread-a26o6t. Next: bring the Windows child/PC-only frame onto the catalogue; remove dormant chat code. Prior: Windows 0.1.18 / web 20261129.01 live (22:04 PKT). | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-11-29 [claude] |
+| tstop | Tstop | Software | Active | 30 Nov 06:55 PKT: parent sign-in fixed, web UI 20261130.01 live from tstop 5a94001 (app.js stopped at the removed Refresh button; regression test added). Owner: try sign-in; merge tstop PR #133. Next: bring the Windows child/PC-only frame onto the catalogue; remove dormant chat code; runner decision (trial ends 30 Nov). Prior: web UI 20261129.02 frame Option B live. | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-11-30 [claude] |
 | tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
 | tung-time | Tung Time | Software | Active | TBD | `Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SPL Office Work/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
