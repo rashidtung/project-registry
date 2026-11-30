@@ -6,10 +6,14 @@ Last updated: 2026-11-30 [codex]
 
 Reviewed Malaysian listed shares and Malaysia My Second Home (MM2H). A personal share portfolio does not satisfy the MM2H fixed-deposit requirement. Sarawak offers a property-optional route. Federal Silver and the Forest City special zone require a home purchase. The Pakistan resident listed-share remittance route requires repatriation of dividends and sale proceeds. This is an investigation. No investment or application decision has been made.
 
+On 30 November 2026, sent an HBL Asset Management account-closure follow-up from riqbal@gmail.com to info@hblasset.com in the original 25 November thread. Requested closure date, final zero-balance statement and any required form. Gmail confirmed SENT (message 1a22c4519d159a72; thread 1a2120e4885795fb). Closure remains unconfirmed. Subsequently located the original HBL portal requests using rashidtung@outlook.com for folio 1186236-101: HBL replied on 16 Nov that the query had been addressed by phone, then on 19 Nov refused closure until holdings were nil. The 25 Nov and 30 Nov follow-ups were sent from Gmail, a different address from those original requests.
+
 ## Open actions
 
 | # | Action | Owner | Due | Status |
 |---|---|---|---|---|
 | 1 | Confirm which funding sources the banks can accept for the intended personal investment or MM2H deposit and, where applicable, a home purchase. | Rashid | — | Open |
+
+| 2 | Await HBL Asset Management account-closure confirmation and final zero-balance statement. | HBL AMC / Rashid | — | Open |
 
 ## Blockers
