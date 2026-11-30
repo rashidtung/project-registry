@@ -12,6 +12,8 @@ On Rashid's explicit instruction, also replied directly to HBL's 19 November ema
 
 HBL replied to riqbal@gmail.com on 30 November at 16:49 PKT (Gmail 1a22c4a0b03ce9ea): closure requires a written application signed by Rashid and updated CNIC. No form attached. Next: sign closure application and provide current CNIC copy; closure remains pending.
 
+On 30 November, prepared and visually checked the signed closure application using Rashid's saved signature and verified CNIC number, as explicitly authorised. Located renewed CNIC valid until July 2035. Sent both PDFs from riqbal@gmail.com in reply to HBL's document request; Gmail confirmed SENT (1a22c5115aef9a75). Files: Documents/Stock Investments/HBL Account Closure/. Await written closure confirmation and final statement.
+
 ## Open actions
 
 | # | Action | Owner | Due | Status |
