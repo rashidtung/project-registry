@@ -1,6 +1,13 @@
 # tstop — Tstop
 
-Last updated: 2026-11-29 [claude]
+Last updated: 2026-11-30 [claude]
+
+## 2026-11-30 06:25 PKT checkpoint [claude] — daily soak tests on Muid's PC: plan sent, awaiting owner answers
+
+- Owner wants the web dashboard and Windows app soak-tested daily for about a month before rollout, at $0, on Muid's PC, 07:00 to 13:00 PKT (02:00 to 08:00 UTC).
+- Plan (Claude Doc, https://claude.ai/artifact/KxyJbip1zuo4UDUXuZSgug): separate test parent Google account (own family); Windows app under test inside Windows Sandbox with its own Tstop install paired to the test family; separate Windows user TstopSoak; hard stop 12:45/12:50 PKT. Muid's live install, rules and usage are never touched.
+- Finding: rashidtung/tstop Actions jobs are refused with "recent account payments have failed or your spending limit needs to be increased" (run 46290641613). Self-hosted minutes are free per GitHub docs, but one public report says self-hosted jobs are blocked under this lock too. Recommended trigger: Windows Task Scheduler (decision card open).
+- Owner: answer Windows edition and RAM, PC state at 07:00, test Google account and pilot invite, install approvals, runner choice. Nothing installed yet.
 
 ## 2026-11-29 22:10 PKT checkpoint [claude] — Windows 0.1.18 and web UI 20261129.01 published
 
