@@ -8,6 +8,8 @@ Reviewed Malaysian listed shares and Malaysia My Second Home (MM2H). A personal 
 
 On 30 November 2026, sent an HBL Asset Management account-closure follow-up from riqbal@gmail.com to info@hblasset.com in the original 25 November thread. Requested closure date, final zero-balance statement and any required form. Gmail confirmed SENT (message 1a22c4519d159a72; thread 1a2120e4885795fb). Closure remains unconfirmed. Subsequently located the original HBL portal requests using rashidtung@outlook.com for folio 1186236-101: HBL replied on 16 Nov that the query had been addressed by phone, then on 19 Nov refused closure until holdings were nil. The 25 Nov and 30 Nov follow-ups were sent from Gmail, a different address from those original requests.
 
+On Rashid's explicit instruction, also replied directly to HBL's 19 November email from rashidtung@outlook.com on 30 November. Confirmed the balance of folio 1186236-101 is now zero (Rashid's confirmation), requested closure and written confirmation. Outlook reply action completed successfully. Awaiting HBL confirmation.
+
 ## Open actions
 
 | # | Action | Owner | Due | Status |
