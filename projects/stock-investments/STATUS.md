@@ -14,7 +14,7 @@ HBL replied to riqbal@gmail.com on 30 November at 16:49 PKT (Gmail 1a22c4a0b03ce
 
 On 30 November, prepared and visually checked the signed closure application using Rashid's saved signature and verified CNIC number, as explicitly authorised. Located renewed CNIC valid until July 2035. Sent both PDFs from riqbal@gmail.com in reply to HBL's document request; Gmail confirmed SENT (1a22c5115aef9a75). Files: Documents/Stock Investments/HBL Account Closure/. Await written closure confirmation and final statement.
 
-At Rashid's request, created a revised closure PDF with the signature background removed; letter text unchanged and rendered page checked. File: Documents/Stock Investments/HBL Account Closure/HBL Account Closure - Rashid Iqbal - 2026-11-30 - Revised.pdf. Revised PDF has not been emailed; the earlier version was already sent.
+At Rashid's request, created a revised closure PDF with the signature background removed; letter text unchanged and rendered page checked. File: Documents/Stock Investments/HBL Account Closure/HBL Account Closure - Rashid Iqbal - 2026-11-30 - Revised.pdf. Subsequently emailed the revised PDF alone on Rashid's explicit instruction, without attaching CNIC again. Gmail confirmed SENT (1a22c55afcfc07ae) in the existing HBL thread. Asked HBL to use this revised application in place of the earlier letter. The prior email had already included CNIC.
 
 ## Open actions
 
