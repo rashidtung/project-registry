@@ -2,6 +2,12 @@
 
 Last updated: 2026-11-30 [claude]
 
+## 2026-11-30 08:15 PKT checkpoint [claude] — rollout exit criteria confirmed (all eight)
+
+- Owner chose "Confirm all eight criteria" on a card (08:15 PKT). Rollout is approved only when, on one frozen release candidate: (1) no open critical or high finding; (2) every catalogue case passed once, all 200 critical and high cases pass, a failed medium or low case needs written owner acceptance; (3) 10 consecutive clean school days on both PCs; (4) extension 0.5.5 live in both stores or website rules limited to YouTube; (5) install, uninstall, reinstall and remove leave exactly one entry then none on both PCs; (6) fresh-family test under 10 minutes with a new Google account; (7) post-deploy probes pass; (8) rollback proven once for Windows and web.
+- Still needed from owner: a test Google account for the real-service cases; approval of which fix-list items to build.
+- tstop PR #134 check did not run (GitHub Actions billing lock, job ended in 1 second with no log); same suites pass locally (395 of 395, functions 36 of 36).
+
 ## 2026-11-30 07:35 PKT checkpoint [claude] — parent experience review, fix list and test catalogue delivered (nothing built)
 
 - Owner approved parts 1 and 2 of the rollout plan (06:55 PKT): a parent-experience review on a test family and a functional test catalogue. He then gave the calibration example (06:57 PKT): duplicate computer after reinstall and "Not removed. Try again."
