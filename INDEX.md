@@ -39,6 +39,6 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 | tung-time | Tung Time | Software | Active | TBD | `Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SPL Office Work/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
 | canada-immigration | Canada Family Immigration | Personal | Active | TBD | `Documents/Canada Family Immigration` | OneDrive pack (AGENTS) | 2026-11-26 |
-| stock-investments | Stock Investments | Personal | Active | TBD | `Documents/Stock Investments` | repo | 2026-11-26 |
+| stock-investments | Stock Investments | Personal | Active | Confirm permitted funding for Malaysia portfolio investment and second-home options with the bank. | `Documents/Stock Investments` | repo | 2026-11-30 [codex] |
 | ai-master-class | AI Master Class (folder empty) | Personal | Review | TBD | `SPL Office Work/AI Master Class` | repo | 2026-11-26 |
 | tax-returns | Tax Returns (personal income tax and wealth records) | Personal | Active | TY2027 intake in progress; see FY27 START HERE in the folder for open items. | `Tax Returns` | OneDrive pack (AGENTS, NAMING, per-person TAX_CONTEXT and FY START HERE) | 2026-11-30 [claude] |
