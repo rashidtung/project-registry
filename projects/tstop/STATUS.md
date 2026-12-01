@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 12:30 PKT checkpoint [claude] — critical and high fixes merged; web UI 20261201.02 published; three mockups approved
+
+- tstop PR #134 merged to main (7d564fb) under the delegated rule: F04, F07, F08, F10, F30, F31 plus the simulated-family test harness. Checks before merge: dashboard and tool suites, functions suite, simulated-family smoke 15/15, Windows check (run 46595575069) green.
+- Web UI 20261201.02 published from main by "Publish approved pilot" web-only run 46597087263 (success). Read-back on soojha.com, tstop.web.app and the dashboard host is pending: the cloud workspace cannot reach those hosts and the owner has to pick a browser.
+- The Windows parts (F30 guard on the PC, F07 neutral wording) are in main but reach PCs only with the next Windows release, which needs owner approval. No functions or rules deploy.
+- Owner approved all three mockups at 12:28 PKT (F06 first-report setup card, F05 "Not enforced yet" label, F10 switched-off buttons). Next: catalogue update, build, show built screens beside the mockups before publishing.
+- Still needed from owner: test Google account; browser choice for the read-back; OK for a Windows release.
+
 ## 2026-12-01 12:00 PKT checkpoint [claude] — approved critical and high fixes built on a branch (not merged, not published)
 
 - Owner approved all critical and high fix-list items on 1 Dec ("approve critical and high"), including F31.
