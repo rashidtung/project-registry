@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 13:25 PKT checkpoint [claude] — approved mockups published as web UI 20261201.03
+
+- Owner chose "Publish when checks are green" (13:10 PKT). tstop PR #139 merged to main (b78a6c9); web-only publish run 46604620986 succeeded.
+- Read back in the owner's Browser 1: soojha.com/tstop, tstop.web.app/tstop and the dashboard host serve Web UI 20261201.03 with the first-setup card and the "Not enforced yet" label.
+- Live on the web now: F04, F05 label, F06 setup card, F08, F10, F31, web part of F30. Waiting for a Windows release (owner approval): F30 PC guard, F07 wording; the Windows app also shows the new shared screens only after that release.
+- Fix-list doc has a status table and a new medium finding F32 (Time limits row keeps the unsaved value after "Keep current rule").
+- Not proven on a real PC: starter limits, F04 switches. Still needed from owner: test Google account; OK for a Windows release; merge registry PR #15.
+
 ## 2026-12-01 13:10 PKT checkpoint [claude] — web UI 20261201.02 read back; approved mockups built on PR #139 (not published)
 
 - Read-back done in the owner's Browser 1: soojha.com/tstop, tstop.web.app/tstop and the dashboard host all serve Web UI 20261201.02.
