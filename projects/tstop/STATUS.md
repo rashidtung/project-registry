@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 14:00 PKT checkpoint [claude] — Windows 0.1.20 and web UI 20261201.04 published
+
+- Owner said "go ahead" for the Windows release (13:32 PKT). tstop PR #140 merged (dff53d7); "Publish approved pilot" run 46609187522 succeeded: release 0.1.20-65aeffc2eb0b, build 2026120102, channel clean-pilot, unsigned as before (sign=false).
+- Read back in the owner's Browser 1: all three sites serve Web UI 20261201.04, release 0.1.20.
+- 0.1.20 carries the PC-side confirmation guard for more time (F30), neutral wording (F07) and today's shared screens. Published is not installed: each PC takes it on its next update.
+- All approved critical and high fix-list items are now released. Remaining for rollout readiness: prove F04, F06 starter limits, F30 and F07 on a real PC (needs the test Google account or a soak-thread check after the PCs update), reinstall re-test, extension 0.5.5 in stores, medium and low findings not yet approved (incl. new F32).
+
 ## 2026-12-01 13:25 PKT checkpoint [claude] — approved mockups published as web UI 20261201.03
 
 - Owner chose "Publish when checks are green" (13:10 PKT). tstop PR #139 merged to main (b78a6c9); web-only publish run 46604620986 succeeded.
