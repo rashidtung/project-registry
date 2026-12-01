@@ -2,6 +2,15 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 17:30 PKT checkpoint [claude] — web UI 20261201.05 published: sign-in stays on Family, computer picker on top
+
+- tstop PR #141 merged (main cd1f0bd) after all checks incl. Windows passed; web-only publish run 46644536761 succeeded.
+- Read back in Rashid's Windows Chrome (he picked it on a card): soojha.com/tstop, tstop.web.app/tstop and tung-time-parent-control-34544.web.app all serve 20261201.05 with both fixes.
+- Live signed-in check, read-only (navigation only, no rule touched): the dashboard stayed on Family for 6 s after load; on Apps & websites, Time limits and Settings all 6 picker rows were the top thing on screen (0 covered).
+- Soak thread added SI-13 and UI-12 to the daily run (tstop branch claude/project-thread-amyr9m); first live run when Muid's PC is back online.
+- New governing rule from Rashid (17:14 PKT): information that cannot be made 100% correct must not be shown. The trust audit of displayed values is owned by the thread "Audit Tstop for public release"; its findings come to this thread as fixes.
+- Open: prove F04, F06, F30, F07 on a real PC (0.1.20); F32; owner: test Google account, merge registry PR #15.
+
 ## 2026-12-01 17:15 PKT checkpoint [claude] — two owner-found dashboard bugs fixed on tstop PR #141 (not yet published)
 
 - Rashid reported (16:55 PKT): after sign-in the dashboard opens Family then moves by itself to a computer's Today page (F33); the computer picker opens behind Apps & websites (F34, also Time limits and Settings).
