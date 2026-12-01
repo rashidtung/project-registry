@@ -15,6 +15,14 @@ Last updated: 2026-12-01 [chatgpt]
 2. Resolve the minimum Cloud Functions read/deploy permissions for the approved functions-only workflow, or use the owner-controlled Cloud Shell route. After an approved deploy, run `node tools/Check-ParentFunctions.mjs` and verify reinstall recognition.
 
 
+## 2026-12-01 11:10 PKT checkpoint [claude] — cloud functions deployed; reinstall recognition live
+
+- Owner ran `deploy-functions.sh` (project files `tstop-release/`, source tstop main 19215cb) in Cloud Shell, 11:07 PKT. First attempt (~09:00) left approveChildEnrollment and beginDeviceEnrollment on pre-19-Nov code, which refused soojha.com (403 origin-not-allowed): pairing from soojha.com was broken until now.
+- Checked 11:08 PKT from soojha.com: all 8 website parent routes answer 401 missing-auth signed out; signed in, revokeDevice 404 for a fake id, approveChildEnrollment 400 for bad input, windowsParentRelease session 200.
+- Reinstall recognition now live end to end (functions + Windows 0.1.19). Not yet proven on a real PC.
+- Next: reinstall test on a Windows login (not the soak login before 12:45 PKT): pair under a "Test" child, reinstall, pair again, expect "replaces" message and one entry; then remove the test entry. Owner enters the family password.
+- Office desktop has no gcloud; functions deploys stay in Cloud Shell (owner choice, 1 Dec).
+
 ## 2026-12-01 09:05 PKT checkpoint [claude] — Windows 0.1.19 and web UI 20261201.01 published from rashidtung; functions deploy blocked on deploy rights
 
 - Owner approved the cloud functions deploy and Windows 0.1.19 (08:41 PKT, via the project chat).
