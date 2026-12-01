@@ -4,3 +4,4 @@
 |---|---|---|
 | 2026-11-26 | Existing activity records retain their original data; PR #101 counts visits prospectively. | ChatGPT checkpoint |
 | 2026-11-26 | Windows publication remains pending pilot verification; no new release or deployment decision made. | ChatGPT checkpoint |
+| 2026-12-01 | Use rashidtung/tstop as the sole active Tstop Actions, verification and publishing path; retire the temporary ManarProjects/tstop-testing workflows while retaining the repository history. Do not renew the Manar trial. | Owner instruction and Actions/workflow verification |
