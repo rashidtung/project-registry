@@ -1,6 +1,13 @@
 # tstop — Tstop
 
-Last updated: 2026-11-30 [claude]
+Last updated: 2026-12-01 [claude]
+
+## 2026-12-01 08:22 PKT checkpoint [claude] — Remove computer works again; Muid's stale entry removed
+
+- Owner redeployed `revokeDevice` from Cloud Shell with `PARENT_UID_ALLOWLIST` and `PARENT_WEB_ORIGINS` copied from `windowsParentRelease` (08:19 PKT). An in-place `gcloud run services update` failed first: the function's build image had been cleaned up, so changing a setting needs a redeploy from its stored source.
+- Checked live 08:21 PKT: a made-up device id now answers 404 device-not-found (was 503).
+- Owner chose on a card (30 Nov) to remove the stale entry: `TT-LBEG7QA…` "muidt" removed 08:21 PKT (answer: revoked). Muid now has one computer, `TT-DQ0JDJZ…` "Study Desktop", unchanged.
+- Still open: reinstall recognition is on tstop branch `claude/project-thread-50a1mo` (b7320fa), not merged or released (needs functions deploy, web 20261130.02, Windows 0.1.19). Live `requireParent` still checks sign-in first, so `tools/Check-ParentFunctions.mjs` gives a true result only after that functions deploy.
 
 ## 2026-11-30 07:15 PKT checkpoint [claude] — duplicate computer after reinstall and failed Remove: causes found, fixes on a branch (not deployed)
 
