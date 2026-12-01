@@ -2,6 +2,59 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 12:00 PKT checkpoint [claude] — approved critical and high fixes built on a branch (not merged, not published)
+
+- Owner approved all critical and high fix-list items on 1 Dec ("approve critical and high"), including F31.
+- Built and pushed on tstop branch `claude/project-thread-d46xk4` (PR #134): F04 (Settings switches send, confirm in their row, or say why not), F31 (family view opens a named computer or says why), F08 (Apps & websites saves every change by itself and recovers from a rejected change), F10 (offline computer says why time pass and bypass are off), F30 (more time is confirmed on dashboard and PC), F07 (no hard-coded child name in the Windows program). F01 to F03 were already fixed on main by the duplicate-computer thread.
+- New defect found while fixing F04: turning App limits off while New apps approval is on is refused by the rules, but the dashboard asked the parent to confirm and then dropped it silently. New defect found while fixing F30: on a family whose rules were never edited on the timeline, the first increase in time was sent with no confirmation.
+- Checks: dashboard tests 353 pass, components gate passes, simulated-family smoke 15 of 15. Windows source changes (F30, F07) are not proven until the "Verify and build Windows pilot" run on the branch finishes (started 11:57 PKT).
+- Waiting on owner: approval of three mockups in project files `rollout-readiness/mockups-2026-12-01/` (F06 first-report setup card, F05 "Not enforced yet" for non-YouTube sites, F10 switched-off button look). Still needed: a test Google account.
+- Not done: no merge to main, no web publish, no Windows release, no cloud deploy.
+
+## 2026-12-01 checkpoint [chatgpt] — rashidtung Actions restored; ManarProjects workflows retired
+
+- Verified GitHub Actions on rashidtung/tstop are available after the expected reset: PR checks 46572327942 and 46572493504 passed; release run 46571369103 passed. The existing owner-approved release from main 744d418 deployed web UI 20261201.01 and Windows 0.1.19; the release workflow completed website deployment and Windows channel publication/readback. This ChatGPT run did not publish a build.
+- Retired the temporary ManarProjects/tstop-testing Actions path: removed all 15 workflow definitions from its main branch, including temporary-hosting-access, preview deployment, windows-pilot, all request-windows dispatchers and the old Windows verification workflow. The repository and historical Actions runs remain. The workflow directory now returns 404 (empty); no new Manar runs appeared after retirement.
+- Google Cloud access still needing confirmation: rashidtung/tstop release.yml uses workload identity provider `projects/276337642092/locations/global/workloadIdentityPools/tstop-github/providers/github` to impersonate `tstop-release@tung-time-parent-control-34544.iam.gserviceaccount.com`. Manar workflow files are gone, but this runtime could not read the provider attribute condition or service-account IAM bindings. Verify ManarProjects/tstop-testing repository ID `1465046093` is excluded, while rashidtung/tstop repository ID `1449901768` remains allowed; remove any residual Manar principal binding if present.
+- GitHub Actions account/billing block is no longer observed: owner-repository PR and release runs succeeded. Separate Google Cloud IAM block remains: functions-only run 46571171362 received 403 `cloudfunctions.functions.get` while copying live function settings. The deploy step was skipped; no functions were changed. Reinstall recognition remains inactive until the approved functions deployment.
+- No trial renewal, spending-limit change, or new/unapproved build publication was made.
+
+### Open actions
+1. Verify the `tstop-github` provider condition and `tstop-release` service-account binding in Google Cloud; remove ManarProjects repository ID `1465046093` if still trusted.
+2. Resolve the minimum Cloud Functions read/deploy permissions for the approved functions-only workflow, or use the owner-controlled Cloud Shell route. After an approved deploy, run `node tools/Check-ParentFunctions.mjs` and verify reinstall recognition.
+
+
+## 2026-12-01 11:10 PKT checkpoint [claude] — cloud functions deployed; reinstall recognition live
+
+- Owner ran `deploy-functions.sh` (project files `tstop-release/`, source tstop main 19215cb) in Cloud Shell, 11:07 PKT. First attempt (~09:00) left approveChildEnrollment and beginDeviceEnrollment on pre-19-Nov code, which refused soojha.com (403 origin-not-allowed): pairing from soojha.com was broken until now.
+- Checked 11:08 PKT from soojha.com: all 8 website parent routes answer 401 missing-auth signed out; signed in, revokeDevice 404 for a fake id, approveChildEnrollment 400 for bad input, windowsParentRelease session 200.
+- Reinstall recognition now live end to end (functions + Windows 0.1.19). Not yet proven on a real PC.
+- Next: reinstall test on a Windows login (not the soak login before 12:45 PKT): pair under a "Test" child, reinstall, pair again, expect "replaces" message and one entry; then remove the test entry. Owner enters the family password.
+- Office desktop has no gcloud; functions deploys stay in Cloud Shell (owner choice, 1 Dec).
+
+## 2026-12-01 09:05 PKT checkpoint [claude] — Windows 0.1.19 and web UI 20261201.01 published from rashidtung; functions deploy blocked on deploy rights
+
+- Owner approved the cloud functions deploy and Windows 0.1.19 (08:41 PKT, via the project chat).
+- tstop PR #136 merged (main 744d418): version bump, and a `functions_only` job in release.yml that copies live function settings into a temporary dotenv, deploys, deletes it and probes. Windows check run 46570606455 green. PR #137 merged: a refused settings read now stops the job.
+- Windows 0.1.19: release.yml run 46571369103 (rashidtung) green; channel clean-pilot release 0.1.19-9e76fd270217 (unsigned Authenticode, tstop-rsa-sha256 manifest). Read back 09:00 PKT through windowsParentRelease from the signed-in dashboard: version 0.1.19. Website on Web UI 20261201.01. Published is not installed: each PC updates at its next check.
+- Functions deploy NOT done: run 46571171362 stopped at the settings copy (tstop-release service account lacks `cloudfunctions.functions.get`); nothing deployed, live functions unchanged. Until the functions deploy, 0.1.19 sends its machine key but the live service ignores it, so a reinstall still adds a second computer.
+- Owner: choose a deploy route (grant the release identity deploy rights once, or deploy from Cloud Shell).
+
+## 2026-12-01 08:50 PKT checkpoint [claude] — new merge/publish rule; PR #135 merged; web UI 20261130.02 live
+
+- Owner decisions (1 Dec, card 08:23 PKT and message 08:23 PKT): Claude merges its own PRs and publishes the website without asking when the gate passes; Windows releases, cloud function deploys, rules deploys and real family data still need the owner each time. All GitHub work uses rashidtung, not ManarProjects. Written into tstop AGENTS.md ("Delegated merge and web publish"; runner section).
+- tstop PR #135 merged by Claude (main e7ee01f): reinstall recognition, diagnosable Remove failures, Rename or move fix, rules text. Hosted PR checks green; Windows check run 46568439439 on rashidtung green; local functions 45/45, dashboard and tools 402/402.
+- Web publish run 46569148876 (rashidtung release.yml, web only) green. Read back: soojha.com/tstop, tstop.web.app/tstop and the dashboard host all serve Web UI 20261130.02; soojha.com serves the new Remove message, approval message and Rename fix.
+- Still owner-approved: cloud functions deploy (activates reinstall recognition and the requireParent order; then run `node tools/Check-ParentFunctions.mjs`), Windows 0.1.19.
+- Owner: update project instructions text ("never main, tell me the branch name") to match the new rule.
+
+## 2026-12-01 08:22 PKT checkpoint [claude] — Remove computer works again; Muid's stale entry removed
+
+- Owner redeployed `revokeDevice` from Cloud Shell with `PARENT_UID_ALLOWLIST` and `PARENT_WEB_ORIGINS` copied from `windowsParentRelease` (08:19 PKT). An in-place `gcloud run services update` failed first: the function's build image had been cleaned up, so changing a setting needs a redeploy from its stored source.
+- Checked live 08:21 PKT: a made-up device id now answers 404 device-not-found (was 503).
+- Owner chose on a card (30 Nov) to remove the stale entry: `TT-LBEG7QA…` "muidt" removed 08:21 PKT (answer: revoked). Muid now has one computer, `TT-DQ0JDJZ…` "Study Desktop", unchanged.
+- Still open: reinstall recognition is on tstop branch `claude/project-thread-50a1mo` (b7320fa), not merged or released (needs functions deploy, web 20261130.02, Windows 0.1.19). Live `requireParent` still checks sign-in first, so `tools/Check-ParentFunctions.mjs` gives a true result only after that functions deploy.
+
 ## 2026-12-01 07:10 PKT checkpoint [claude] — soak finding F31 added to fix list and catalogue
 
 - First read-only soak run on the live site (web 20261130.01) reported: from the whole-family view, clicking Apps & websites highlights the nav item but the page stays on Family with no message.
@@ -24,6 +77,16 @@ Last updated: 2026-12-01 [claude]
 - Proposed exit criteria (awaiting owner): no open critical or high; every case passed once on a frozen release candidate; 10 consecutive clean school days on both PCs; extension 0.5.5 live or website rules limited to YouTube; install, uninstall, reinstall, remove proven on both PCs; fresh-family test under 10 minutes; post-deploy probes green; rollback proven once.
 - Owner: confirm the exit criteria; approve which fix-list items to build (catalogue and mockup first for interface items); provide a test Google account for the real-service cases; merge tstop branch `claude/project-thread-d46xk4` and this registry branch.
 - Open: Windows parent screens not walked (need a test PC); five items to confirm on a real PC (V1 to V5 in the fix list).
+
+## 2026-11-30 07:15 PKT checkpoint [claude] — duplicate computer after reinstall and failed Remove: causes found, fixes on a branch (not deployed)
+
+- Owner reported two computers under Muid after a reinstall, and Remove computer saying "Not removed. Try again."
+- Remove cause (checked live 07:05 PKT from the owner's signed-in dashboard, with a non-existent device id, nothing removed): the deployed `revokeDevice` function answers 503 `parent-allowlist-not-configured`; it was deployed without `PARENT_UID_ALLOWLIST`. Other parent functions answer normally. Not caused by the frame or Recent changes edits.
+- Duplicate cause: a reinstall asks `beginChildEnrollment` for a new random device id and the parent approves it as a new computer; nothing tells the service it is the same PC. Muid's entries: stale `TT-LBEG7QA…` ("muidt", paired 29 Sep, last report 12 Nov 08:40 PKT) and current `TT-DQ0JDJZ…` ("Study Desktop", paired 12 Nov 09:54 PKT, reporting now). Bazil's earlier duplicate was already archived through Reconnect (22 Nov).
+- Fix: tstop branch `claude/project-thread-50a1mo` head b7320fa (on top of 5a94001 / PR #133), web UI 20261130.02. Windows sends a salted SHA-256 of MachineGuid + child SID; the service keeps `parentMachines/<parent>/<key>` and an approval from the same PC and child replaces the old entry (archived, history kept, app choices carried over, old enrollment retired). `requireParent` checks the allowlist before sign-in so a signed-out probe shows a misconfigured function; `tools/Check-ParentFunctions.mjs` (probe) and `tools/Repair-FunctionAllowlist.cjs` (owner Cloud Shell, report then `--apply`). Dashboard names the server cause. Also fixed: Rename or move edited the selected computer, not the clicked one (found by the rollout test thread).
+- Verified: functions 45/45, dashboard and tools 401/401 including the design-system check (no look changed; text only). Windows code not compiled here: needs the Windows verify run.
+- Owner: (1) run `node tools/Repair-FunctionAllowlist.cjs` then `--apply` in Cloud Shell, which makes Remove work on the live site without any release; (2) OK removing the stale `TT-LBEG7QA…` "muidt" entry; (3) merge/PR the branch; (4) releases needed for the reinstall fix: functions deploy, web 20261130.02, Windows 0.1.19 (recognition only from 0.1.19 on).
+- Open: ManarProjects trial runner ends 30 Nov midnight PKT.
 
 ## 2026-11-30 06:55 PKT checkpoint [claude] — parent sign-in fixed, web UI 20261130.01 live
 
