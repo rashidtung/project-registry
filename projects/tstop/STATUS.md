@@ -9,7 +9,7 @@ Last updated: 2026-12-01 [claude]
 - New tstop/tools/soak/regression.mjs (branch claude/project-thread-amyr9m, 7f5594a), read-only. SI-13 checks sign-in lands on Family and stays there (sampled every 0.2 s). UI-12 checks the computer picker is on top on all 5 tabs. Also covers the switcher (FA-10/FA-09/ST-01), FA-15, popups on top, and sideways scroll at desktop and phone width. In parent-sim it fails on the old build and passes on PR 141. Run-Soak.ps1 runs it once before the daily soak. Deployment to the PC is queued until it is back online.
 
 ### Open actions (soak)
-1. Rashid: merge tstop PR #138 and registry PR #21 (now also carries 7f5594a on the branch).
+1. Rashid: merge tstop PR #138 (its branch now also carries 7f5594a) and registry PR #21.
 2. Rashid: Fast Startup off and BIOS RTC alarm 06:50 on Muid's PC; optionally run Register-SoakTask.ps1 so the task runs while signed out.
 3. Rashid: a separate test Gmail for write tests; admin to enable Windows Sandbox for Windows app tests.
 
