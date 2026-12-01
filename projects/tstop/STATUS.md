@@ -2,6 +2,15 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 17:15 PKT checkpoint [claude] — two owner-found dashboard bugs fixed on tstop PR #141 (not yet published)
+
+- Rashid reported (16:55 PKT): after sign-in the dashboard opens Family then moves by itself to a computer's Today page (F33); the computer picker opens behind Apps & websites (F34, also Time limits and Settings).
+- Decision [claude, open to Rashid's correction]: every sign-in lands on Family and stays there; the first computer loads in the background.
+- Fix: tstop PR #141, web UI 20261201.05. F34 is web only; the picker look is unchanged (radius and shadow read from the catalogue component).
+- Why tests missed them: the simulated family answered instantly and no check watched the page after sign-in; the picker was only opened on Family and Today. Now the simulated family can answer with delay, and smoke has five new checks (SI-13, SI-14, UI-12, UI-13, UI-14; catalogue now 351 cases). Four of the five fail on live 20261201.04 and all pass on the fix. Smoke 20 of 20.
+- Soak test thread told to add both kinds of check to the daily runs.
+- Next: Windows check on PR #141, merge and web publish under the delegated rule, read back (browser choice card open with Rashid).
+
 ## 2026-12-01 14:00 PKT checkpoint [claude] — Windows 0.1.20 and web UI 20261201.04 published
 
 - Owner said "go ahead" for the Windows release (13:32 PKT). tstop PR #140 merged (dff53d7); "Publish approved pilot" run 46609187522 succeeded: release 0.1.20-65aeffc2eb0b, build 2026120102, channel clean-pilot, unsigned as before (sign=false).
