@@ -2,6 +2,17 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 17:20 PKT checkpoint [claude] — soak scope narrowed; daily regression pass for the two 1 Dec bugs
+
+- Day 1 morning soak (09:40–12:20 PKT): 156 loops / 780 tab visits, p95 under 0.5 s on all tabs, 0 console/server errors, page memory flat. Only failure was F31 (Apps stuck on whole-family view), fixed live in web 20261201.02. Afternoon and evening read-only runs started; Muid's PC went offline about 16:21 PKT, results pending.
+- Scope (owner, 1 Dec): the soak covers stability, speed, memory, hangs, the Tstop service, and regression re-checks after each release. The one-time look, wording and rules-logic review belongs to the "Audit Tstop for public release" thread. The daily screenshot review is dropped.
+- New tstop/tools/soak/regression.mjs (branch claude/project-thread-amyr9m, 7f5594a), read-only. SI-13 checks sign-in lands on Family and stays there (sampled every 0.2 s). UI-12 checks the computer picker is on top on all 5 tabs. Also covers the switcher (FA-10/FA-09/ST-01), FA-15, popups on top, and sideways scroll at desktop and phone width. In parent-sim it fails on the old build and passes on PR 141. Run-Soak.ps1 runs it once before the daily soak. Deployment to the PC is queued until it is back online.
+
+### Open actions (soak)
+1. Rashid: merge tstop PR #138 and registry PR #21 (now also carries 7f5594a on the branch).
+2. Rashid: Fast Startup off and BIOS RTC alarm 06:50 on Muid's PC; optionally run Register-SoakTask.ps1 so the task runs while signed out.
+3. Rashid: a separate test Gmail for write tests; admin to enable Windows Sandbox for Windows app tests.
+
 ## 2026-12-01 08:55 PKT checkpoint [claude] — daily read-only soak on Muid's PC: first findings; task ready for owner to start
 
 - Owner (06:52 PKT) allowed his own parent account for the soak. Implemented as read-only mode: the run opens and times every tab every 60 s and never saves, grants passes or removes computers. Write tests wait for a separate test family.
