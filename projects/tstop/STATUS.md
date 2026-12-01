@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 06:55 PKT checkpoint [claude] — soak tools installed on Muid's PC; trial run stopped safely
+
+- Muid's PC (muidpc, Windows 11 Pro build 26300, 16 GB) connected to Claude through Remote Control in the test login `riqba` (standard user, own Windows session; Muid's session and live Tstop untouched).
+- Owner approved ("go soak install", 06:47 PKT): Playwright 1.49.1 and Chromium 131 installed inside C:\Users\riqba\TStopSoak only (528 MB). 8 unit tests pass on the PC.
+- Trial run against https://soojha.com/tstop (no sign-in): page loads in 1.4 s, stops at the account guard ("signed in as nobody"), no data touched. Dashboard URL is /tstop without a trailing slash (/tstop/ is a 404).
+- Owner: create a separate test Gmail (riqbal@gmail.com owns the real family and is refused by the guard); turn on Windows Sandbox as administrator for the Windows app tests.
+
 ## 2026-12-01 06:30 PKT checkpoint [claude] — soak testing resumed; waiting for access to Muid's PC
 
 - Owner (06:19 PKT): test login now exists on Muid's PC; begin testing on one machine. Test basis: rollout catalogue (project files rollout-readiness/), 12 cases targeted at the daily soak (SI-01, IN-13, TD-01, TD-02, AP-14, WB-01, WB-02, CK-13, OF-15, MC-07, WR-18, WR-19); exit criteria include 10 clean school days on both PCs.
