@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 08:50 PKT checkpoint [claude] — new merge/publish rule; PR #135 merged; web UI 20261130.02 live
+
+- Owner decisions (1 Dec, card 08:23 PKT and message 08:23 PKT): Claude merges its own PRs and publishes the website without asking when the gate passes; Windows releases, cloud function deploys, rules deploys and real family data still need the owner each time. All GitHub work uses rashidtung, not ManarProjects. Written into tstop AGENTS.md ("Delegated merge and web publish"; runner section).
+- tstop PR #135 merged by Claude (main e7ee01f): reinstall recognition, diagnosable Remove failures, Rename or move fix, rules text. Hosted PR checks green; Windows check run 46568439439 on rashidtung green; local functions 45/45, dashboard and tools 402/402.
+- Web publish run 46569148876 (rashidtung release.yml, web only) green. Read back: soojha.com/tstop, tstop.web.app/tstop and the dashboard host all serve Web UI 20261130.02; soojha.com serves the new Remove message, approval message and Rename fix.
+- Still owner-approved: cloud functions deploy (activates reinstall recognition and the requireParent order; then run `node tools/Check-ParentFunctions.mjs`), Windows 0.1.19.
+- Owner: update project instructions text ("never main, tell me the branch name") to match the new rule.
+
 ## 2026-12-01 08:22 PKT checkpoint [claude] — Remove computer works again; Muid's stale entry removed
 
 - Owner redeployed `revokeDevice` from Cloud Shell with `PARENT_UID_ALLOWLIST` and `PARENT_WEB_ORIGINS` copied from `windowsParentRelease` (08:19 PKT). An in-place `gcloud run services update` failed first: the function's build image had been cleaned up, so changing a setting needs a redeploy from its stored source.
