@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 13:10 PKT checkpoint [claude] — web UI 20261201.02 read back; approved mockups built on PR #139 (not published)
+
+- Read-back done in the owner's Browser 1: soojha.com/tstop, tstop.web.app/tstop and the dashboard host all serve Web UI 20261201.02.
+- Built on tstop branch `claude/project-thread-d46xk4` (PR #139, web UI 20261201.03): catalogue gains the switched-off button component; F05 "Not enforced yet" for rules on non-YouTube websites; F06 first-setup card on Today with "Use starter limits" (2h 30m Mon to Thu, 4h 30m Fri to Sun, 06:00 to 21:15, new-app approval) and "Set my own"; F10 switched-off look, including Bypass on an offline computer.
+- Differences from the mockups: F06 step-3 buttons are off until the first report; F05 note keeps the browser line and its button.
+- Checks: dashboard and tool tests pass, simulated-family smoke 15/15, Windows check dispatched. Starter limits not proven on a real PC.
+- Waiting on owner: publish decision for PR #139 (side-by-sides in project files `rollout-readiness/built-2026-12-01/`); test Google account; OK for a Windows release.
+
 ## 2026-12-01 12:30 PKT checkpoint [claude] — critical and high fixes merged; web UI 20261201.02 published; three mockups approved
 
 - tstop PR #134 merged to main (7d564fb) under the delegated rule: F04, F07, F08, F10, F30, F31 plus the simulated-family test harness. Checks before merge: dashboard and tool suites, functions suite, simulated-family smoke 15/15, Windows check (run 46595575069) green.
