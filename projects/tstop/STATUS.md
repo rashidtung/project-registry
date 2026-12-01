@@ -2,6 +2,16 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 08:55 PKT checkpoint [claude] — daily read-only soak on Muid's PC: first findings; task ready for owner to start
+
+- Owner (06:52 PKT) allowed his own parent account for the soak. Implemented as read-only mode: the run opens and times every tab every 60 s and never saves, grants passes or removes computers. Write tests wait for a separate test family.
+- First signed-in runs (web 20261130.01): sign-in 1.9 s and survives reload (SI-01 pass); Family, Today, Time limits, Settings under 0.6 s over three rounds; page memory flat.
+- Finding: Apps & websites does nothing on the whole-family view (nav highlights, page stays on Family, no message, still stuck at 30 s); opens in about 0.5 s once a computer is selected. Sent to the rollout thread's fix list.
+- parentDevices holds an archived Bazil pairing (hidden by the dashboard; soak now skips it). muidt shows Not reporting since 12 Nov.
+- Owner chose daily runs for 3 weeks (to 22 Dec) and a BIOS power-on timer (PC on UPS). Owner: run `Register-SoakTask.ps1` as riqba at the PC (task runs without sign-in, wakes from sleep, deletes itself after 22 Dec; starts today's run), turn off Fast Startup, set BIOS ErP off and RTC alarm daily 06:50 (MSI PRO H610M-E).
+- Not recommended: auto sign-in of riqba (unrestricted account whose test browser is signed in to the parent dashboard).
+- tstop branch `claude/project-thread-amyr9m`: tools/soak (guards, read-only mode, per-tab ready checks, Run-Soak.ps1, Register-SoakTask.ps1); 9 unit tests pass.
+
 ## 2026-12-01 06:55 PKT checkpoint [claude] — soak tools installed on Muid's PC; trial run stopped safely
 
 - Muid's PC (muidpc, Windows 11 Pro build 26300, 16 GB) connected to Claude through Remote Control in the test login `riqba` (standard user, own Windows session; Muid's session and live Tstop untouched).
