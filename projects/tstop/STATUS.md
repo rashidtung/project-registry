@@ -2,6 +2,23 @@
 
 Last updated: 2026-11-30 [claude]
 
+## 2026-11-30 06:55 PKT checkpoint [claude] — parent sign-in fixed, web UI 20261130.01 live
+
+- Owner reported the parent dashboard would not sign in. Cause: Codex's "Remove Recent changes" (7547c2e, first published in web 20261129.01) took `#refresh` and `#events` out of index.html while app.js still set `$('refresh').onclick`; the error stopped app.js before the sign-in listener ran. Not caused by the frame change; rolling back would not have helped.
+- Fix: tstop 5a94001 (PR #133, unmerged) guards both elements; new test `portal-elements.test.mjs` fails if app.js uses an element index.html lacks. 395 of 395 tests pass.
+- Owner approved push and publish on a card. Windows verify run 46336225342 passed; web publish run 46337015488 live 06:49 PKT. Live page serves app.js 20261130.01 with no console error and a working Sign in button. Windows stays 0.1.18.
+- Owner: try signing in; merge tstop PR #133. PR checks on rashidtung/tstop fail in 2 s with no runner (account Actions billing, red on main too).
+- Open: Windows child window and PC-only view still on the old 192px frame; remove dormant chat code; ManarProjects trial runner ends 30 Nov midnight PKT.
+
+## 2026-11-29 22:35 PKT checkpoint [claude] — side menu and top bar (frame Option B) live, web UI 20261129.02
+
+- Owner chose frame Option B (76px icon rail) and asked to remove the Messages button (22:03 and 22:07 PKT), then said "ok publish" (22:11) and approved the push to the testing runner on a card (22:15).
+- Catalogue first: new chrome tokens (`--m-chromeink/-muted/-line/-on/-accent`), `.tc-rail`, `.tc-rail-item(-on)`, `.tc-rail-count`, `.tc-rail-line`; top bar on the tokens (brand 16px, logo 28px); `--m-navsel` and the outlined Messages item retired. Mockups: project files `frame-mocks-2026-11-29/`.
+- Rail labels are 14px, not the mockup's 12px: the Windows design check requires 14px button text (first verify run 46288601689 failed on it).
+- Messages: button hidden for parent and child, child "Ask parent" removed; chat code left dormant.
+- tstop branch `claude/project-thread-a26o6t` head 70beed8 (not merged). Windows verify run 46289365860 passed; web publish run 46289973262 published and read back both sites. Windows stays 0.1.18.
+- Open: owner to merge the branch; Windows child window and PC-only view still use the old 192px frame (outside the catalogue scope); remove dormant chat code later.
+
 ## 2026-11-30 06:25 PKT checkpoint [claude] — daily soak tests on Muid's PC: plan sent, awaiting owner answers
 
 - Owner wants the web dashboard and Windows app soak-tested daily for about a month before rollout, at $0, on Muid's PC, 07:00 to 13:00 PKT (02:00 to 08:00 UTC).
