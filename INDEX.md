@@ -34,7 +34,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 1 Dec 09:05 PKT: Windows 0.1.19 and web UI 20261201.01 published from rashidtung (channel read back). Functions deploy blocked: release identity has no Cloud Functions rights; owner to choose grant or Cloud Shell deploy. Reinstall recognition active only after that deploy. Claude merges own PRs and publishes web under the 1 Dec rule. | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-01 [claude] |
+| tstop | Tstop | Software | Active | 1 Dec: rashidtung Actions available; owner-approved web UI 20261201.01 and Windows 0.1.19 published. All 15 ManarProjects/tstop-testing Actions workflows removed; repo/history retained. Residual Manar WIF trust unverified; functions deploy blocked by cloudfunctions.functions.get. | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-01 [chatgpt] |
 | tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
 | tung-time | Tung Time | Software | Active | TBD | `Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SPL Office Work/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
