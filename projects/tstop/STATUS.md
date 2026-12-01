@@ -1,6 +1,12 @@
 # tstop — Tstop
 
-Last updated: 2026-11-30 [claude]
+Last updated: 2026-12-01 [claude]
+
+## 2026-12-01 06:30 PKT checkpoint [claude] — soak testing resumed; waiting for access to Muid's PC
+
+- Owner (06:19 PKT): test login now exists on Muid's PC; begin testing on one machine. Test basis: rollout catalogue (project files rollout-readiness/), 12 cases targeted at the daily soak (SI-01, IN-13, TD-01, TD-02, AP-14, WB-01, WB-02, CK-13, OF-15, MC-07, WR-18, WR-19); exit criteria include 10 clean school days on both PCs.
+- Muid's PC is not connected to Claude (only the office PC is). Asked the owner to connect the Claude desktop app in the test login (card), and for the Windows edition, the test Google account and whether the test login is a Tstop child.
+- tstop branch `claude/project-thread-amyr9m` a3b8f9f: soak guards, tab loop, SI-01 sign-in check, daily summary; 8 unit tests pass. Not yet run against the live service.
 
 ## 2026-11-30 06:55 PKT checkpoint [claude] — parent sign-in fixed, web UI 20261130.01 live
 
