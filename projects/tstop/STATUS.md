@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 09:05 PKT checkpoint [claude] — Windows 0.1.19 and web UI 20261201.01 published from rashidtung; functions deploy blocked on deploy rights
+
+- Owner approved the cloud functions deploy and Windows 0.1.19 (08:41 PKT, via the project chat).
+- tstop PR #136 merged (main 744d418): version bump, and a `functions_only` job in release.yml that copies live function settings into a temporary dotenv, deploys, deletes it and probes. Windows check run 46570606455 green. PR #137 merged: a refused settings read now stops the job.
+- Windows 0.1.19: release.yml run 46571369103 (rashidtung) green; channel clean-pilot release 0.1.19-9e76fd270217 (unsigned Authenticode, tstop-rsa-sha256 manifest). Read back 09:00 PKT through windowsParentRelease from the signed-in dashboard: version 0.1.19. Website on Web UI 20261201.01. Published is not installed: each PC updates at its next check.
+- Functions deploy NOT done: run 46571171362 stopped at the settings copy (tstop-release service account lacks `cloudfunctions.functions.get`); nothing deployed, live functions unchanged. Until the functions deploy, 0.1.19 sends its machine key but the live service ignores it, so a reinstall still adds a second computer.
+- Owner: choose a deploy route (grant the release identity deploy rights once, or deploy from Cloud Shell).
+
 ## 2026-12-01 08:50 PKT checkpoint [claude] — new merge/publish rule; PR #135 merged; web UI 20261130.02 live
 
 - Owner decisions (1 Dec, card 08:23 PKT and message 08:23 PKT): Claude merges its own PRs and publishes the website without asking when the gate passes; Windows releases, cloud function deploys, rules deploys and real family data still need the owner each time. All GitHub work uses rashidtung, not ManarProjects. Written into tstop AGENTS.md ("Delegated merge and web publish"; runner section).
