@@ -2,7 +2,6 @@
 
 Last updated: 2026-12-01 [claude]
 
-<<<<<<< HEAD
 ## 2026-12-01 07:10 PKT checkpoint [claude] — soak finding F31 added to fix list and catalogue
 
 - First read-only soak run on the live site (web 20261130.01) reported: from the whole-family view, clicking Apps & websites highlights the nav item but the page stays on Family with no message.
@@ -25,7 +24,7 @@ Last updated: 2026-12-01 [claude]
 - Proposed exit criteria (awaiting owner): no open critical or high; every case passed once on a frozen release candidate; 10 consecutive clean school days on both PCs; extension 0.5.5 live or website rules limited to YouTube; install, uninstall, reinstall, remove proven on both PCs; fresh-family test under 10 minutes; post-deploy probes green; rollback proven once.
 - Owner: confirm the exit criteria; approve which fix-list items to build (catalogue and mockup first for interface items); provide a test Google account for the real-service cases; merge tstop branch `claude/project-thread-d46xk4` and this registry branch.
 - Open: Windows parent screens not walked (need a test PC); five items to confirm on a real PC (V1 to V5 in the fix list).
-=======
+
 ## 2026-11-30 06:55 PKT checkpoint [claude] — parent sign-in fixed, web UI 20261130.01 live
 
 - Owner reported the parent dashboard would not sign in. Cause: Codex's "Remove Recent changes" (7547c2e, first published in web 20261129.01) took `#refresh` and `#events` out of index.html while app.js still set `$('refresh').onclick`; the error stopped app.js before the sign-in listener ran. Not caused by the frame change; rolling back would not have helped.
@@ -33,7 +32,6 @@ Last updated: 2026-12-01 [claude]
 - Owner approved push and publish on a card. Windows verify run 46336225342 passed; web publish run 46337015488 live 06:49 PKT. Live page serves app.js 20261130.01 with no console error and a working Sign in button. Windows stays 0.1.18.
 - Owner: try signing in; merge tstop PR #133. PR checks on rashidtung/tstop fail in 2 s with no runner (account Actions billing, red on main too).
 - Open: Windows child window and PC-only view still on the old 192px frame; remove dormant chat code; ManarProjects trial runner ends 30 Nov midnight PKT.
->>>>>>> origin/main
 
 ## 2026-11-29 22:35 PKT checkpoint [claude] — side menu and top bar (frame Option B) live, web UI 20261129.02
 
