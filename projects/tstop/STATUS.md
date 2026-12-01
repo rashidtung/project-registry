@@ -1,6 +1,19 @@
 # tstop — Tstop
 
-Last updated: 2026-12-01 [claude]
+Last updated: 2026-12-01 [chatgpt]
+
+## 2026-12-01 checkpoint [chatgpt] — rashidtung Actions restored; ManarProjects workflows retired
+
+- Verified GitHub Actions on rashidtung/tstop are available after the expected reset: PR checks 46572327942 and 46572493504 passed; release run 46571369103 passed. The existing owner-approved release from main 744d418 deployed web UI 20261201.01 and Windows 0.1.19; the release workflow completed website deployment and Windows channel publication/readback. This ChatGPT run did not publish a build.
+- Retired the temporary ManarProjects/tstop-testing Actions path: removed all 15 workflow definitions from its main branch, including temporary-hosting-access, preview deployment, windows-pilot, all request-windows dispatchers and the old Windows verification workflow. The repository and historical Actions runs remain. The workflow directory now returns 404 (empty); no new Manar runs appeared after retirement.
+- Google Cloud access still needing confirmation: rashidtung/tstop release.yml uses workload identity provider `projects/276337642092/locations/global/workloadIdentityPools/tstop-github/providers/github` to impersonate `tstop-release@tung-time-parent-control-34544.iam.gserviceaccount.com`. Manar workflow files are gone, but this runtime could not read the provider attribute condition or service-account IAM bindings. Verify ManarProjects/tstop-testing repository ID `1465046093` is excluded, while rashidtung/tstop repository ID `1449901768` remains allowed; remove any residual Manar principal binding if present.
+- GitHub Actions account/billing block is no longer observed: owner-repository PR and release runs succeeded. Separate Google Cloud IAM block remains: functions-only run 46571171362 received 403 `cloudfunctions.functions.get` while copying live function settings. The deploy step was skipped; no functions were changed. Reinstall recognition remains inactive until the approved functions deployment.
+- No trial renewal, spending-limit change, or new/unapproved build publication was made.
+
+### Open actions
+1. Verify the `tstop-github` provider condition and `tstop-release` service-account binding in Google Cloud; remove ManarProjects repository ID `1465046093` if still trusted.
+2. Resolve the minimum Cloud Functions read/deploy permissions for the approved functions-only workflow, or use the owner-controlled Cloud Shell route. After an approved deploy, run `node tools/Check-ParentFunctions.mjs` and verify reinstall recognition.
+
 
 ## 2026-12-01 09:05 PKT checkpoint [claude] — Windows 0.1.19 and web UI 20261201.01 published from rashidtung; functions deploy blocked on deploy rights
 
