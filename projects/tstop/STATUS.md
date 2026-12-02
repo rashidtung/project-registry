@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 16:00 PKT checkpoint [claude] — web UI 20261202.07 published (Family page centred)
+
+- Owner confirmed the Family-gap screenshot was the web dashboard. On wide screens Family filled the full width against the rail while other pages are max 1480 px and centred. tstop PR #157 merged by Claude (main 4b8173e), release run 46865826360 green. Catalogue Page frame rule added. Audit CLEAN FOR MERGE, 5 critical/high open.
+- Live read-back still blocked by two Google sign-in popups in the office PC browser pane.
+- Waiting on owner: did Muid get extra time on Monday (A10)?
+
 ## 2026-12-02 15:25 PKT checkpoint [claude] — web UI 20261202.05 and .06 published (M02 fixed; Usage browser line removed)
 
 - tstop PR #155 merged by Claude (main b096042), release run 46857268039 green: Apps rule choices no longer cut at 621 to 760 px (M02, high). Ledger entry removed. Release now blocked by 5 critical/high (was 6).
