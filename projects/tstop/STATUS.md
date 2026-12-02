@@ -2,6 +2,16 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 13:10 PKT checkpoint [claude] — web UI 20261202.03 live: computer status words (Monitoring on replaces Protected)
+
+- tstop PR #149 merged by Claude (main 62cebbe). Hosted check and Windows check green. Audit change run: CLEAN FOR MERGE, 5 critical/high open (was 6). Web publish run 46837564972 green. Live read-back not done: the office PC browser was not connected.
+- One status function (`Current/remote-dashboard/computer-status.mjs`, the approved catalogue table) now drives Family (the "Monitoring" column, filters and tiles), the top bar, the Today computer tile and the Settings tile. Six words: Tstop removed / Waiting for first report / No report since HH:MM / Check this PC + one reason / Limits paused / Monitoring on. The retired words are gone from the web pages. The separate "Protected" tile on Today is removed; the status is on the computer tile.
+- Closed: A01 (critical, D4.03 now proves all six rows on Family, Today and Settings), A23 (report age on the server clock, D6.02), A44 (a never-reported PC shows "Waiting for first report" with empty cells), A45 (each PC counted once per filter).
+- Trust rule applied: Windows 0.1.20 does not report browser check-in times or when a pause began, so no times are shown there. Row 5 reads "Until you resume" until the A34 Windows change. The catalogue was updated to say so.
+- The Windows app's own dashboard keeps its older words until the next Windows release (it does not receive the family status).
+- Screens: project files `release-audit-2026-12-01/status-words/`.
+- Next (Claude): A36 labels; A34 Windows change (owner confirms the version first).
+
 ## 2026-12-02 12:40 PKT checkpoint [claude] — web UI 20261202.02 live: Today uses the desktop layout at every width (A25)
 
 - Owner approved the phone and tablet Today mockup ("Approve and publish"). tstop PR #148 merged by Claude (main 81cdeeb): Today on phones and tablets shows the same cards in the same order as on a computer, one column below 1000 px; the older phone layout is gone. New smoke case UI-18 proves the order at 390, 768 and 1440 px. Side-by-sides in project files `release-audit-2026-12-01/a25-phone-today/`.
