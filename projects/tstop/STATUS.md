@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 14:35 PKT checkpoint [claude] — Windows 0.1.21 and web UI 20261202.04 published (A34: pause ends at midnight)
+
+- Owner approved Windows 0.1.21 at 14:05 PKT ("approve now, and I publish once all checks pass"). tstop PR #154 merged by Claude (main 86f6c67). Hosted check, Windows check and audit change run (51 passed, 22 expected fail, CLEAN FOR MERGE, 6 critical/high open) green. Release run 46850825161: website deployed and Windows 0.1.21 published to the clean-pilot channel (release 0.1.21-c3cc5ac95d9a).
+- Read back 14:35 PKT in the office PC's built-in browser: soojha.com/tstop, tstop.web.app/tstop and the dashboard host all serve Web UI 20261202.04 (which also confirms .02 and .03 went live).
+- Contents: a parent's pause now ends at the PC's next local midnight, and the PC reports when it began (a pause started under 0.1.20 still lasts until resumed). The web shows "Limits paused · since HH:MM · back on at midnight" and asks "Paused until midnight". The Windows app's own dashboard shows the computer status words. The phone/tablet Today layout reaches the PC app.
+- Both boys' PCs pick up 0.1.21 through automatic update. Not yet confirmed on the PCs.
+- Next (Claude): M02 (high, Apps rule buttons cut at 768 px), A29, A32, A36 labels.
+
 ## 2026-12-02 14:00 PKT checkpoint [claude] — release audit stage 2 begun: control and naming checks (tstop PRs #151 to #153)
 
 - Merged by Claude, each after a change run of CLEAN FOR MERGE (6 critical/high open) and a green hosted check; tools and documents only. Main d35adce.
