@@ -34,7 +34,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 2 Dec 09:05 PKT: web UI 20261202.01 live (audit fixes A35 offline 'left' removed, A26, A27, A31, A34 bypass asks first); Windows 0.1.20 on both PCs. Next: owner direction + catalogue approval on remaining audit items (A01-A11 vocabulary, A25, A34 expiry, A36), test Gmail, native windows review | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-02 [claude] |
+| tstop | Tstop | Software | Active | 2 Dec 10:35 PKT: release audit made mechanical (tstop PR #143: framework document, one-command runner, trust register, ledger; first run CLEAN FOR MERGE, 6 critical/high findings open). Web UI 20261202.01 live; Windows 0.1.20 on both PCs. Next: owner decision on exit criteria 9-14; test Gmail, Windows Sandbox, vocabulary approval (A01-A11); direction on A12, A21 rounding, A25, A34 expiry, A36; native windows review; Claude: audit framework stage 1 | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-02 [claude] |
 | tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
 | tung-time | Tung Time | Software | Active | TBD | `Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SPL Office Work/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |

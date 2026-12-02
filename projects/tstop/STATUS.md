@@ -2,6 +2,24 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 10:35 PKT checkpoint [claude] — release audit made mechanical: framework document and one-command runner (tstop PR #143)
+
+- Owner (2 Dec 08:27 PKT): the audit, until now the "soak test", must be mechanical and follow one framework document on every run; every fix, however small, ships as soon as it is ready.
+- tstop PR #143 merged by Claude (main ca8e7b0); hosted check green. Tools and documents only: no product code, no look change, no web publish, no Windows release.
+- Framework: tstop `docs/testing/RELEASE_AUDIT_FRAMEWORK.md` (14 steps per run, a stated source of truth for every kind of check, eight measured numbers in place of "99%", ledger of known failures, hold points, exit criteria, build order). Copy with the first run record in `D:\OneDrive\Documents\Codex\Tstop\release-audit-framework-2026-12-02\`. tstop `AGENTS.md` has a new "Release audit" section that binds agents to it: change run before every merge, NOT CLEAN blocks the merge, a ledger entry is deleted with its fix, a fault found by a person gets a failing check before its fix.
+- Runner: `NODE_PATH=$(npm root -g) node tools/audit/run.mjs` (about 5.5 minutes, cloud, simulated family, fixed test moment Wed 2 Dec 10:00 PKT). Trust register `docs/testing/TRUST_REGISTER.csv` (40 rows, 140 facts on the five main pages). Ledger `tools/audit/ledger.json`.
+- First runs on web UI 20261202.01: 53 checks, 39 pass, 14 fail and are each tied to a recorded finding, 0 unexplained; verdict "CLEAN FOR MERGE. Release is still blocked by 6 open critical or high finding(s)" (A01 critical; A03, A04, A10, A12, A25 high). It re-finds A01, A03, A04, A10, A12, A21, A23, A24, A25 with no human judgment. Runs on the same build before and after the fixed test moment are identical in every check and value. Pointed at four earlier builds it is not clean on each and stops on the faults live then (F03; F31; F33 and F34; A26, A27, A31, A34, A35).
+- The back-tests found two faults in the test tools, both fixed in the PR: simulated computers started switched off once the real time passed the fixed test moment; the pause-all case (TP-25) stopped the whole script on a build that does not ask, instead of failing by name. New framework rule 8.2.8: a check that cannot go on fails by name; a script that stops makes the run not clean.
+- New facts for the fix list: (1) A12 is not fully fixed: after sign-in Family still draws one computer as chosen, Apps, Time limits and Settings open it, and which one depends on the database key order. (2) The rounding fault A21 has three more places: Today "54m left" against Apps rows "55 min left"; used + left one minute short of the limit; "Games 1h 7m" + "Streaming 29m" beside a total of "1h 35m". (3) New low finding M01: an 18 px heading on Time limits and 18 px and 11.2 px symbols on Today are sizes the component catalogue does not contain.
+- The eight numbers today: facts proven 0 of 140 (79 have a check, 11 pass all their checks); catalogue cases run 25 of 356; back-test 18 of 47 recorded faults (38%, target 95%); mutation score 49% on the one module tried (target 85%); screens, controls and strings not yet measured; escapes counted from 2 Dec.
+- Exit criteria: the eight of 30 Nov are unchanged and still read "on one frozen release candidate" (the ten clean school days are counted after the freeze). Six more are proposed (9 every fact proven or removed, 10 coverage complete, 11 back-test 95% and mutation 85%, 12 three clean full runs on three days, 13 no escape in 10 school days, 14 final human check); decision card sent to the owner.
+
+### Open actions (release audit framework)
+1. Owner: decide on exit criteria 9 to 14 (card in the thread "Write the mechanical release audit framework").
+2. Owner: separate test Gmail, Windows Sandbox on the test PC and the vocabulary approval (actions 1, 2 and 5 of the consolidated list) unblock framework stages 4 and 5.
+3. Owner: direction on A12 (which computer, if any, is chosen after sign-in) and on one rounding rule for minutes (A21).
+4. Claude: framework stage 1 (give the layout sweep pass rules; wire it, the page-state script and the live probe into the runner; run catalogue cases one by one), then stage 2 (17 data, naming, looks and control checks). Every fix pull request carries the change run verdict line and deletes its ledger entry.
+
 ## 2026-12-02 09:05 PKT checkpoint [claude] — web UI 20261202.01 live: audit fixes A35, A26, A27, A31, A34 (confirmation)
 
 - tstop PR #142 merged (main 8e1c8e8); hosted checks and Windows check (run 46805334284) green; web publish run 46806269056 green. Read back 09:05 PKT in the office PC's built-in browser: soojha.com/tstop, tstop.web.app/tstop and the dashboard host all serve Web UI 20261202.01; soojha.com serves the A35 and A27 changes.
