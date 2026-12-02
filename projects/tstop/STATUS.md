@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-02 [claude]
 
-## 2026-12-02 08:40 PKT checkpoint [claude] — consolidated: one thread going forward; nothing merged is unreleased
+## 2026-12-02 08:25 PKT checkpoint [claude] — consolidated: one thread going forward; nothing merged is unreleased
 
 - Owner (2 Dec 08:20 PKT): one consolidated thread ("Consolidate Tstop work and roll out pending changes") from now on; both boys' PCs run Windows 0.1.20.
 - Live now: web UI 20261201.05 (tstop main cd1f0bd, PR #141; read back 1 Dec 17:30 PKT); Windows 0.1.20 (build 2026120102, ships web 20261201.04); cloud functions from main 19215cb (1 Dec 11:07 PKT).
