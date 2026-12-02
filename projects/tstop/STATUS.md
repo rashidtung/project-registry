@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 09:05 PKT checkpoint [claude] — web UI 20261202.01 live: audit fixes A35, A26, A27, A31, A34 (confirmation)
+
+- tstop PR #142 merged (main 8e1c8e8); hosted checks and Windows check (run 46805334284) green; web publish run 46806269056 green. Read back 09:05 PKT in the office PC's built-in browser: soojha.com/tstop, tstop.web.app/tstop and the dashboard host all serve Web UI 20261202.01; soojha.com serves the A35 and A27 changes.
+- A35: offline Today shows no "left"; the last-report day reads "<used> used at <time>", later days show no usage. A26: a newly opened page starts at its top. A27: rule choices fit on phones up to 620 px (621 to 760 px still tight, A28). A31: rail buttons named. A34: "Bypass all entertainment limits" asks "Give more access?" first (existing dialog); expiry and status wording still need owner direction.
+- No look change (no new component; layout widths and text only). Tests 387/387, functions 45/45, smoke 27/27; new checks TD-19, UI-15, UI-16, UI-17, TP-25 fail on 20261201.05 and pass on 20261202.01.
+- Windows: the shared pages in the Windows app carry A35, A26, A31 from the next Windows release; 0.1.20 stays. Bypass confirmation is web only.
+- Still need owner direction or catalogue approval: A25 (phone Today old layout), A28 to A30, A32 (contrast tokens), A34 expiry and status tile, A36 (Today vs Usage minutes), A01 to A11 vocabulary.
+
 ## 2026-12-02 08:25 PKT checkpoint [claude] — consolidated: one thread going forward; nothing merged is unreleased
 
 - Owner (2 Dec 08:20 PKT): one consolidated thread ("Consolidate Tstop work and roll out pending changes") from now on; both boys' PCs run Windows 0.1.20.
