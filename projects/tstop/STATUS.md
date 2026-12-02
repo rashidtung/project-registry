@@ -2,6 +2,15 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 14:00 PKT checkpoint [claude] — release audit stage 2 begun: control and naming checks (tstop PRs #151 to #153)
+
+- Merged by Claude, each after a change run of CLEAN FOR MERGE (6 critical/high open) and a green hosted check; tools and documents only. Main d35adce.
+- #151: C1.02 Escape closes every menu and question (finds M08, row menu); C1.03 no navigation button does nothing (finds A39, empty family Apps/Time; and F27 at 390 px).
+- #152: naming checks over every string of the 157 shipped program files: L3.01 no family name (finds F07, Windows preview text "Account: muidt"), L3.02 no personal pronoun (finds F26, "His weekly pass is active"), L3.03 no "not built"/"planned" text (finds F15).
+- #153: L3.04 no retired status word ("Protected", "Needs attention", "Unknown"...) on any page at 1440/390 px; fails on web UI 20261202.02, passes on .03.
+- Back-test 29 of 73 recorded faults (40%), was 25. Audit thread confirmed A28 was a false positive of the old sweep.
+- Remaining in stage 2: data checks (rows against saved rules, plan members, recounts, one definition of needs attention), looks (status colour table, one page frame, one row template per plan), each control lands on its target, every save confirms.
+
 ## 2026-12-02 13:25 PKT checkpoint [claude] — release audit stage 1: layout and accessibility checks in the one-command run (tstop PRs #147, #150)
 
 - tstop PR #147 (merged 11:17 PKT): each catalogue case runs on its own (rule 8.2.8); exit criteria 9 to 14 adopted by the owner (release needs all 14).
