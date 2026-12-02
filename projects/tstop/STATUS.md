@@ -60,6 +60,39 @@ Last updated: 2026-12-01 [claude]
 - Waiting on owner: approval of three mockups in project files `rollout-readiness/mockups-2026-12-01/` (F06 first-report setup card, F05 "Not enforced yet" for non-YouTube sites, F10 switched-off button look). Still needed: a test Google account.
 - Not done: no merge to main, no web publish, no Windows release, no cloud deploy.
 
+## 2026-12-01 17:20 PKT checkpoint [claude] — soak scope narrowed; daily regression pass for the two 1 Dec bugs
+
+- Day 1 morning soak (09:40–12:20 PKT): 156 loops / 780 tab visits, p95 under 0.5 s on all tabs, 0 console/server errors, page memory flat. Only failure was F31 (Apps stuck on whole-family view), fixed live in web 20261201.02. Afternoon and evening read-only runs started; Muid's PC went offline about 16:21 PKT, results pending.
+- Scope (owner, 1 Dec): the soak covers stability, speed, memory, hangs, the Tstop service, and regression re-checks after each release. The one-time look, wording and rules-logic review belongs to the "Audit Tstop for public release" thread. The daily screenshot review is dropped.
+- New tstop/tools/soak/regression.mjs (branch claude/project-thread-amyr9m, 7f5594a), read-only. SI-13 checks sign-in lands on Family and stays there (sampled every 0.2 s). UI-12 checks the computer picker is on top on all 5 tabs. Also covers the switcher (FA-10/FA-09/ST-01), FA-15, popups on top, and sideways scroll at desktop and phone width. In parent-sim it fails on the old build and passes on PR 141. Run-Soak.ps1 runs it once before the daily soak. Deployment to the PC is queued until it is back online.
+
+### Open actions (soak)
+1. Rashid: merge tstop PR #138 (its branch now also carries 7f5594a) and registry PR #21.
+2. Rashid: Fast Startup off and BIOS RTC alarm 06:50 on Muid's PC; optionally run Register-SoakTask.ps1 so the task runs while signed out.
+3. Rashid: a separate test Gmail for write tests; admin to enable Windows Sandbox for Windows app tests.
+
+## 2026-12-01 08:55 PKT checkpoint [claude] — daily read-only soak on Muid's PC: first findings; task ready for owner to start
+
+- Owner (06:52 PKT) allowed his own parent account for the soak. Implemented as read-only mode: the run opens and times every tab every 60 s and never saves, grants passes or removes computers. Write tests wait for a separate test family.
+- First signed-in runs (web 20261130.01): sign-in 1.9 s and survives reload (SI-01 pass); Family, Today, Time limits, Settings under 0.6 s over three rounds; page memory flat.
+- Finding: Apps & websites does nothing on the whole-family view (nav highlights, page stays on Family, no message, still stuck at 30 s); opens in about 0.5 s once a computer is selected. Sent to the rollout thread's fix list.
+- parentDevices holds an archived Bazil pairing (hidden by the dashboard; soak now skips it). muidt shows Not reporting since 12 Nov.
+- Owner chose daily runs for 3 weeks (to 22 Dec) and a BIOS power-on timer (PC on UPS). Owner: run `Register-SoakTask.ps1` as riqba at the PC (task runs without sign-in, wakes from sleep, deletes itself after 22 Dec; starts today's run), turn off Fast Startup, set BIOS ErP off and RTC alarm daily 06:50 (MSI PRO H610M-E).
+- Not recommended: auto sign-in of riqba (unrestricted account whose test browser is signed in to the parent dashboard).
+- tstop branch `claude/project-thread-amyr9m`: tools/soak (guards, read-only mode, per-tab ready checks, Run-Soak.ps1, Register-SoakTask.ps1); 9 unit tests pass.
+
+## 2026-12-01 06:55 PKT checkpoint [claude] — soak tools installed on Muid's PC; trial run stopped safely
+
+- Muid's PC (muidpc, Windows 11 Pro build 26300, 16 GB) connected to Claude through Remote Control in the test login `riqba` (standard user, own Windows session; Muid's session and live Tstop untouched).
+- Owner approved ("go soak install", 06:47 PKT): Playwright 1.49.1 and Chromium 131 installed inside C:\Users\riqba\TStopSoak only (528 MB). 8 unit tests pass on the PC.
+- Trial run against https://soojha.com/tstop (no sign-in): page loads in 1.4 s, stops at the account guard ("signed in as nobody"), no data touched. Dashboard URL is /tstop without a trailing slash (/tstop/ is a 404).
+- Owner: create a separate test Gmail (riqbal@gmail.com owns the real family and is refused by the guard); turn on Windows Sandbox as administrator for the Windows app tests.
+
+## 2026-12-01 06:30 PKT checkpoint [claude] — soak testing resumed; waiting for access to Muid's PC
+
+- Owner (06:19 PKT): test login now exists on Muid's PC; begin testing on one machine. Test basis: rollout catalogue (project files rollout-readiness/), 12 cases targeted at the daily soak (SI-01, IN-13, TD-01, TD-02, AP-14, WB-01, WB-02, CK-13, OF-15, MC-07, WR-18, WR-19); exit criteria include 10 clean school days on both PCs.
+- Muid's PC is not connected to Claude (only the office PC is). Asked the owner to connect the Claude desktop app in the test login (card), and for the Windows edition, the test Google account and whether the test login is a Tstop child.
+- tstop branch `claude/project-thread-amyr9m` a3b8f9f: soak guards, tab loop, SI-01 sign-in check, daily summary; 8 unit tests pass. Not yet run against the live service.
 ## 2026-12-01 checkpoint [chatgpt] — rashidtung Actions restored; ManarProjects workflows retired
 
 - Verified GitHub Actions on rashidtung/tstop are available after the expected reset: PR checks 46572327942 and 46572493504 passed; release run 46571369103 passed. The existing owner-approved release from main 744d418 deployed web UI 20261201.01 and Windows 0.1.19; the release workflow completed website deployment and Windows channel publication/readback. This ChatGPT run did not publish a build.
@@ -153,6 +186,13 @@ Last updated: 2026-12-01 [claude]
 - Messages: button hidden for parent and child, child "Ask parent" removed; chat code left dormant.
 - tstop branch `claude/project-thread-a26o6t` head 70beed8 (not merged). Windows verify run 46289365860 passed; web publish run 46289973262 published and read back both sites. Windows stays 0.1.18.
 - Open: owner to merge the branch; Windows child window and PC-only view still use the old 192px frame (outside the catalogue scope); remove dormant chat code later.
+
+## 2026-11-30 06:25 PKT checkpoint [claude] — daily soak tests on Muid's PC: plan sent, awaiting owner answers
+
+- Owner wants the web dashboard and Windows app soak-tested daily for about a month before rollout, at $0, on Muid's PC, 07:00 to 13:00 PKT (02:00 to 08:00 UTC).
+- Plan (Claude Doc, https://claude.ai/artifact/KxyJbip1zuo4UDUXuZSgug): separate test parent Google account (own family); Windows app under test inside Windows Sandbox with its own Tstop install paired to the test family; separate Windows user TstopSoak; hard stop 12:45/12:50 PKT. Muid's live install, rules and usage are never touched.
+- Finding: rashidtung/tstop Actions jobs are refused with "recent account payments have failed or your spending limit needs to be increased" (run 46290641613). Self-hosted minutes are free per GitHub docs, but one public report says self-hosted jobs are blocked under this lock too. Recommended trigger: Windows Task Scheduler (decision card open).
+- Owner: answer Windows edition and RAM, PC state at 07:00, test Google account and pilot invite, install approvals, runner choice. Nothing installed yet.
 
 ## 2026-11-29 22:10 PKT checkpoint [claude] — Windows 0.1.18 and web UI 20261129.01 published
 
