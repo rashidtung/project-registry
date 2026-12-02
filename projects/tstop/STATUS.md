@@ -2,6 +2,11 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 11:00 PKT checkpoint [claude] — release audit: fix list mapped into the framework, back-test recounted (tstop PRs #144, #145)
+
+- Audit thread (tstop PR #144, merged): trust register verdicts for the last 12 rows (proven T03, T07, T16; remove T40; fixable to proven T04, T06, T18, T24, T29, T32, T35, T39; "Checks complete" still no everywhere); appendix A rows for F04 to F32; new finding A43 (medium): the date line uses the parent's own browser date, not the family's day.
+- Recount (tstop PR #145, merged by Claude, main a7e74b0): appendix A now holds 73 recorded faults; Running 21, Outside 8, To build 34, Decision first 6, Waits 4. Back-test 20 of 73 (27%), was 18 of 47 (38%). By build stage: 40%, 85%, 86%, 94.5%, 100%. With the fix list included, the 95% target needs stage 5 (test Google account and Windows Sandbox). F11 and F29 were never used; F14 is V2, to confirm on a PC (catalogue case WB-10).
+
 ## 2026-12-02 10:35 PKT checkpoint [claude] — release audit made mechanical: framework document and one-command runner (tstop PR #143)
 
 - Owner (2 Dec 08:27 PKT): the audit, until now the "soak test", must be mechanical and follow one framework document on every run; every fix, however small, ships as soon as it is ready.
