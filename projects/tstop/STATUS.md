@@ -2,6 +2,20 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 13:25 PKT checkpoint [claude] — release audit stage 1: layout and accessibility checks in the one-command run (tstop PRs #147, #150)
+
+- tstop PR #147 (merged 11:17 PKT): each catalogue case runs on its own (rule 8.2.8); exit criteria 9 to 14 adopted by the owner (release needs all 14).
+- tstop PR #150 merged by Claude (main 386674e); hosted check green. Tools and documents only: no product code, no publish. Change run on the branch merged with main 62cebbe: 67 checks, 50 pass, 17 expected-fail, 0 unexplained, 0 out of date; "CLEAN FOR MERGE. Release is still blocked by 6 open critical or high finding(s)".
+- New layer (step 7, `tools/audit/checks/layout.mjs`): every main page at 390/768/1024/1440 px, light and dark, plus 15 page states at 1440 and 390 px. L1.01 to L1.07 (opens from navigation, text cut, off screen, sideways scroll, text over text, state reached, text under another element) and L4.01 to L4.03 (contrast, names, other WCAG 2.2 A/AA) with axe-core 4.14.1 (MPL-2.0, pinned, audit only, under the owner's approval of 11:20 PKT) inside every frame.
+- Calibration: L1.00 and L4.00 run the probe and axe-core on a page with planted faults first; checks are trusted only when both find exactly the planted faults (framework rule 8.2.9). The page clock is paused while a view is read; two runs gave identical results subject by subject.
+- Ledger entries may now name subjects (one entry per finding); an unnamed failing subject or a named subject that no longer fails makes the run not clean.
+- Findings: F27, A29, A30, A32 now caught mechanically; A27, A31, A34 also re-found by the new checks on 20261201.05. A28 not reproduced on any build (headings hide on phones, wrap at 768 px). New: M02 high (Apps rule choices "Bloc…"/"Alwa…" at 768 px; the A27 fix covers only 620 px and below), M03 to M07 medium (day buttons' spoken names; Time limits list role; Usage scroll area not keyboard-reachable; row menu button target size; never-reported Today step 3 covered at 390 px), M08 low (row menu does not close with Escape; check to build). Web UI 20261202.03's new words fall under A29 ("Monitoring on" cut at 390 px) and A32 (amber warning on the teal tint, 4.43:1).
+- Back-test 25 of 73 recorded faults (34%), was 21.
+
+### Open actions (release audit framework, update)
+1. Claude: framework stage 2 (data, naming, looks and control checks, including Escape closes every menu).
+2. Fix candidates from stage 1: M02 (high) first; A29, A30, A32, M03 to M07 with catalogue approval where the look changes.
+
 ## 2026-12-02 13:10 PKT checkpoint [claude] — web UI 20261202.03 live: computer status words (Monitoring on replaces Protected)
 
 - tstop PR #149 merged by Claude (main 62cebbe). Hosted check and Windows check green. Audit change run: CLEAN FOR MERGE, 5 critical/high open (was 6). Web publish run 46837564972 green. Live read-back not done: the office PC browser was not connected.
