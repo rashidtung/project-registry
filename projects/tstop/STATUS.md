@@ -2,6 +2,20 @@
 
 Last updated: 2026-12-01 [claude]
 
+## 2026-12-01 17:30 PKT checkpoint [claude] — pre-release audit Phase 1: not ready, 2 critical and 11 high
+
+- Owner asked for one comprehensive pre-release audit (2 to 3 weeks, phased), with a governing rule: information shown that cannot be proven correct must not be shown. "Protected" is to be replaced (antivirus language).
+- Phase 1 (live, read-only, real family, Windows Chrome): report in project files `release-audit-2026-12-01/Tstop-release-audit-phase1.md` and `D:\OneDrive\Documents\Codex\Tstop\release-audit-2026-12-01\`.
+- "72 need a decision" explained: the Apps tile counts every website Muid visited (71 + Discord row); real pending decisions 0 (Bazil 54 shown, 3 real).
+- Critical: "Protected" shown while Bazil's account is Administrator and browsers show "awaiting first connection" (A01); browser extension status vs recorded YouTube time after 0.1.20 (A02, verify on PC).
+- Known bugs explained: picker behind Apps/Time/Settings (stacked iframes, A13); sign-in selects devices[0] = Muid (A12).
+- Untested until a separate test Gmail exists (plus allow-list functions redeploy): everything that saves, and all PC-side behaviour.
+
+### Open actions
+1. Owner: create a separate test Gmail for Phase 3.
+2. Owner: approve the vocabulary proposal and fix direction for A01 to A13 (catalogue and mockups first).
+3. Claude: Phase 1 remainder (Usage, dialogs, phone widths), then Phase 2 on the simulated family.
+
 ## 2026-12-01 17:30 PKT checkpoint [claude] — web UI 20261201.05 published: sign-in stays on Family, computer picker on top
 
 - tstop PR #141 merged (main cd1f0bd) after all checks incl. Windows passed; web-only publish run 46644536761 succeeded.
