@@ -1,6 +1,26 @@
 # tstop — Tstop
 
-Last updated: 2026-12-01 [claude]
+Last updated: 2026-12-02 [claude]
+
+## 2026-12-02 08:40 PKT checkpoint [claude] — consolidated: one thread going forward; nothing merged is unreleased
+
+- Owner (2 Dec 08:20 PKT): one consolidated thread ("Consolidate Tstop work and roll out pending changes") from now on; both boys' PCs run Windows 0.1.20.
+- Live now: web UI 20261201.05 (tstop main cd1f0bd, PR #141; read back 1 Dec 17:30 PKT); Windows 0.1.20 (build 2026120102, ships web 20261201.04); cloud functions from main 19215cb (1 Dec 11:07 PKT).
+- Merged but not released: none for the web (main = live .05). For Windows, the only product change since 0.1.20 is PR #141, whose PC copy is a regenerated embed with no behaviour change on the PC (the picker fix is skipped inside the Windows app). No Windows release is needed; next Windows release goes out with the first PC-side fix.
+- tstop PR #138 (daily soak tools, tools/soak only, no product code) merged by Claude 2 Dec (main 09d88ac): hosted check green, components 5/5, soak 9/9, functions 45/45, tracked tests 381 pass / 4 fail (the 4 are soojha-build tests that need the generated `Current/soojha-site`, failing identically on main).
+- Registry PRs #15, #21 and #23 folded into this one consolidated registry update (their checkpoints kept below).
+- Open tstop PRs not from Claude, untouched since 18 to 28 Nov: #125 (codex, Recent changes heading), #109 (pin release actions), #105 (device write rules), #89 (app discovery), #60 (closing times / extra time scope). Owner to keep or close.
+
+### Open actions (consolidated, supersedes the lists below)
+1. Owner: decide direction on audit findings A01 to A13 and approve the vocabulary/catalogue proposal ("Protected" replacement, "Need a decision" count, inconsistent counts). No UI fix is built before that approval.
+2. Owner: separate test Gmail (pilot allow-list then needs a functions redeploy in Cloud Shell). Blocks audit Phase 3, soak write tests and the F06 / starter-limits proofs.
+3. Owner: native windows review on 0.1.20 (limit card, app approval pop-up, parent password window).
+4. Owner, when ready: reinstall test on Muid's login (on hold at his request).
+5. Owner: Muid's PC Fast Startup off and BIOS wake 06:50; enable Windows Sandbox (admin) for Windows app tests.
+6. Owner: offline-queue design discussion (5 questions, 28 Nov; draft patch in project files offline-changes/).
+7. Owner: keep or close stale tstop PRs #125, #109, #105, #89, #60.
+8. Owner/Cloud: verify `tstop-github` WIF provider excludes ManarProjects repo id 1465046093; functions deploy rights for release.yml (Cloud Shell route in use).
+9. Claude: audit Phase 1 remainder (Usage, dialogs, phone widths), then Phase 2 on the simulated family; daily soak continues to 22 Dec.
 
 ## 2026-12-01 17:30 PKT checkpoint [claude] — pre-release audit Phase 1: not ready, 2 critical and 11 high
 
