@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 12:40 PKT checkpoint [claude] — web UI 20261202.02 live: Today uses the desktop layout at every width (A25)
+
+- Owner approved the phone and tablet Today mockup ("Approve and publish"). tstop PR #148 merged by Claude (main 81cdeeb): Today on phones and tablets shows the same cards in the same order as on a computer, one column below 1000 px; the older phone layout is gone. New smoke case UI-18 proves the order at 390, 768 and 1440 px. Side-by-sides in project files `release-audit-2026-12-01/a25-phone-today/`.
+- The first Windows check failed: the bypass button was 32 px tall at phone width (Windows UI check needs 44 px). Fixed in the same PR with a phone-only 44 px rule. Windows check run 46824690723 green; audit runner on the final head: CLEAN FOR MERGE, 6 critical/high open (D6.04 still expected to fail until the status words land).
+- Web publish run 46825658455 green; Firebase reported release complete on tstop and the dashboard host at 11:38 PKT. Live read-back not yet done: the office PC browser was not reachable from the cloud at the time.
+- Windows still 0.1.20 on both PCs; this change reaches the Windows app only with the next Windows release.
+- Next (Claude): status words build (catalogue PR #146 approved: "Monitoring on" and the six states, with A44, A45 and the midnight text on row 5); A36 labels ("Counted against limit", "Time on screen"); A34 Windows part (bypass ends at midnight; owner to confirm the Windows version before release).
+
 ## 2026-12-02 11:00 PKT checkpoint [claude] — release audit: fix list mapped into the framework, back-test recounted (tstop PRs #144, #145)
 
 - Audit thread (tstop PR #144, merged): trust register verdicts for the last 12 rows (proven T03, T07, T16; remove T40; fixable to proven T04, T06, T18, T24, T29, T32, T35, T39; "Checks complete" still no everywhere); appendix A rows for F04 to F32; new finding A43 (medium): the date line uses the parent's own browser date, not the family's day.
