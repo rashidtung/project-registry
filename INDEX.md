@@ -34,7 +34,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 1 Dec 11:10 PKT: cloud functions deployed from main 19215cb (owner, Cloud Shell); all parent routes check out; reinstall recognition live with Windows 0.1.19. Pairing from soojha.com fixed (two functions were on pre-19-Nov code). Next: reinstall test on a real PC after the soak window (12:45 PKT). | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-01 [claude] |
+| tstop | Tstop | Software | Active | 2 Dec: one consolidated thread. Live: web UI 20261201.05, Windows 0.1.20 on both PCs; nothing merged is unreleased (soak tools PR #138 merged, tools only). Next: owner direction + catalogue approval on audit A01-A13, test Gmail, native windows review | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-02 [claude] |
 | tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
 | tung-time | Tung Time | Software | Active | TBD | `Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SPL Office Work/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
