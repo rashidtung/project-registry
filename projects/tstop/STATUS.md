@@ -1,6 +1,64 @@
 # tstop — Tstop
 
-Last updated: 2026-12-01 [chatgpt]
+Last updated: 2026-12-01 [claude]
+
+## 2026-12-01 17:30 PKT checkpoint [claude] — web UI 20261201.05 published: sign-in stays on Family, computer picker on top
+
+- tstop PR #141 merged (main cd1f0bd) after all checks incl. Windows passed; web-only publish run 46644536761 succeeded.
+- Read back in Rashid's Windows Chrome (he picked it on a card): soojha.com/tstop, tstop.web.app/tstop and tung-time-parent-control-34544.web.app all serve 20261201.05 with both fixes.
+- Live signed-in check, read-only (navigation only, no rule touched): the dashboard stayed on Family for 6 s after load; on Apps & websites, Time limits and Settings all 6 picker rows were the top thing on screen (0 covered).
+- Soak thread added SI-13 and UI-12 to the daily run (tstop branch claude/project-thread-amyr9m); first live run when Muid's PC is back online.
+- New governing rule from Rashid (17:14 PKT): information that cannot be made 100% correct must not be shown. The trust audit of displayed values is owned by the thread "Audit Tstop for public release"; its findings come to this thread as fixes.
+- Open: prove F04, F06, F30, F07 on a real PC (0.1.20); F32; owner: test Google account, merge registry PR #15.
+
+## 2026-12-01 17:15 PKT checkpoint [claude] — two owner-found dashboard bugs fixed on tstop PR #141 (not yet published)
+
+- Rashid reported (16:55 PKT): after sign-in the dashboard opens Family then moves by itself to a computer's Today page (F33); the computer picker opens behind Apps & websites (F34, also Time limits and Settings).
+- Decision [claude, open to Rashid's correction]: every sign-in lands on Family and stays there; the first computer loads in the background.
+- Fix: tstop PR #141, web UI 20261201.05. F34 is web only; the picker look is unchanged (radius and shadow read from the catalogue component).
+- Why tests missed them: the simulated family answered instantly and no check watched the page after sign-in; the picker was only opened on Family and Today. Now the simulated family can answer with delay, and smoke has five new checks (SI-13, SI-14, UI-12, UI-13, UI-14; catalogue now 351 cases). Four of the five fail on live 20261201.04 and all pass on the fix. Smoke 20 of 20.
+- Soak test thread told to add both kinds of check to the daily runs.
+- Next: Windows check on PR #141, merge and web publish under the delegated rule, read back (browser choice card open with Rashid).
+
+## 2026-12-01 14:00 PKT checkpoint [claude] — Windows 0.1.20 and web UI 20261201.04 published
+
+- Owner said "go ahead" for the Windows release (13:32 PKT). tstop PR #140 merged (dff53d7); "Publish approved pilot" run 46609187522 succeeded: release 0.1.20-65aeffc2eb0b, build 2026120102, channel clean-pilot, unsigned as before (sign=false).
+- Read back in the owner's Browser 1: all three sites serve Web UI 20261201.04, release 0.1.20.
+- 0.1.20 carries the PC-side confirmation guard for more time (F30), neutral wording (F07) and today's shared screens. Published is not installed: each PC takes it on its next update.
+- All approved critical and high fix-list items are now released. Remaining for rollout readiness: prove F04, F06 starter limits, F30 and F07 on a real PC (needs the test Google account or a soak-thread check after the PCs update), reinstall re-test, extension 0.5.5 in stores, medium and low findings not yet approved (incl. new F32).
+
+## 2026-12-01 13:25 PKT checkpoint [claude] — approved mockups published as web UI 20261201.03
+
+- Owner chose "Publish when checks are green" (13:10 PKT). tstop PR #139 merged to main (b78a6c9); web-only publish run 46604620986 succeeded.
+- Read back in the owner's Browser 1: soojha.com/tstop, tstop.web.app/tstop and the dashboard host serve Web UI 20261201.03 with the first-setup card and the "Not enforced yet" label.
+- Live on the web now: F04, F05 label, F06 setup card, F08, F10, F31, web part of F30. Waiting for a Windows release (owner approval): F30 PC guard, F07 wording; the Windows app also shows the new shared screens only after that release.
+- Fix-list doc has a status table and a new medium finding F32 (Time limits row keeps the unsaved value after "Keep current rule").
+- Not proven on a real PC: starter limits, F04 switches. Still needed from owner: test Google account; OK for a Windows release; merge registry PR #15.
+
+## 2026-12-01 13:10 PKT checkpoint [claude] — web UI 20261201.02 read back; approved mockups built on PR #139 (not published)
+
+- Read-back done in the owner's Browser 1: soojha.com/tstop, tstop.web.app/tstop and the dashboard host all serve Web UI 20261201.02.
+- Built on tstop branch `claude/project-thread-d46xk4` (PR #139, web UI 20261201.03): catalogue gains the switched-off button component; F05 "Not enforced yet" for rules on non-YouTube websites; F06 first-setup card on Today with "Use starter limits" (2h 30m Mon to Thu, 4h 30m Fri to Sun, 06:00 to 21:15, new-app approval) and "Set my own"; F10 switched-off look, including Bypass on an offline computer.
+- Differences from the mockups: F06 step-3 buttons are off until the first report; F05 note keeps the browser line and its button.
+- Checks: dashboard and tool tests pass, simulated-family smoke 15/15, Windows check dispatched. Starter limits not proven on a real PC.
+- Waiting on owner: publish decision for PR #139 (side-by-sides in project files `rollout-readiness/built-2026-12-01/`); test Google account; OK for a Windows release.
+
+## 2026-12-01 12:30 PKT checkpoint [claude] — critical and high fixes merged; web UI 20261201.02 published; three mockups approved
+
+- tstop PR #134 merged to main (7d564fb) under the delegated rule: F04, F07, F08, F10, F30, F31 plus the simulated-family test harness. Checks before merge: dashboard and tool suites, functions suite, simulated-family smoke 15/15, Windows check (run 46595575069) green.
+- Web UI 20261201.02 published from main by "Publish approved pilot" web-only run 46597087263 (success). Read-back on soojha.com, tstop.web.app and the dashboard host is pending: the cloud workspace cannot reach those hosts and the owner has to pick a browser.
+- The Windows parts (F30 guard on the PC, F07 neutral wording) are in main but reach PCs only with the next Windows release, which needs owner approval. No functions or rules deploy.
+- Owner approved all three mockups at 12:28 PKT (F06 first-report setup card, F05 "Not enforced yet" label, F10 switched-off buttons). Next: catalogue update, build, show built screens beside the mockups before publishing.
+- Still needed from owner: test Google account; browser choice for the read-back; OK for a Windows release.
+
+## 2026-12-01 12:00 PKT checkpoint [claude] — approved critical and high fixes built on a branch (not merged, not published)
+
+- Owner approved all critical and high fix-list items on 1 Dec ("approve critical and high"), including F31.
+- Built and pushed on tstop branch `claude/project-thread-d46xk4` (PR #134): F04 (Settings switches send, confirm in their row, or say why not), F31 (family view opens a named computer or says why), F08 (Apps & websites saves every change by itself and recovers from a rejected change), F10 (offline computer says why time pass and bypass are off), F30 (more time is confirmed on dashboard and PC), F07 (no hard-coded child name in the Windows program). F01 to F03 were already fixed on main by the duplicate-computer thread.
+- New defect found while fixing F04: turning App limits off while New apps approval is on is refused by the rules, but the dashboard asked the parent to confirm and then dropped it silently. New defect found while fixing F30: on a family whose rules were never edited on the timeline, the first increase in time was sent with no confirmation.
+- Checks: dashboard tests 353 pass, components gate passes, simulated-family smoke 15 of 15. Windows source changes (F30, F07) are not proven until the "Verify and build Windows pilot" run on the branch finishes (started 11:57 PKT).
+- Waiting on owner: approval of three mockups in project files `rollout-readiness/mockups-2026-12-01/` (F06 first-report setup card, F05 "Not enforced yet" for non-YouTube sites, F10 switched-off button look). Still needed: a test Google account.
+- Not done: no merge to main, no web publish, no Windows release, no cloud deploy.
 
 ## 2026-12-01 checkpoint [chatgpt] — rashidtung Actions restored; ManarProjects workflows retired
 
@@ -45,6 +103,29 @@ Last updated: 2026-12-01 [chatgpt]
 - Checked live 08:21 PKT: a made-up device id now answers 404 device-not-found (was 503).
 - Owner chose on a card (30 Nov) to remove the stale entry: `TT-LBEG7QA…` "muidt" removed 08:21 PKT (answer: revoked). Muid now has one computer, `TT-DQ0JDJZ…` "Study Desktop", unchanged.
 - Still open: reinstall recognition is on tstop branch `claude/project-thread-50a1mo` (b7320fa), not merged or released (needs functions deploy, web 20261130.02, Windows 0.1.19). Live `requireParent` still checks sign-in first, so `tools/Check-ParentFunctions.mjs` gives a true result only after that functions deploy.
+
+## 2026-12-01 07:10 PKT checkpoint [claude] — soak finding F31 added to fix list and catalogue
+
+- First read-only soak run on the live site (web 20261130.01) reported: from the whole-family view, clicking Apps & websites highlights the nav item but the page stays on Family with no message.
+- On the simulated family the same click opens Apps for the first computer while the top bar still says "Family" (rules of one child shown without that child being chosen).
+- Recorded as F31 (high) in the fix list; catalogue cases FA-15 and FA-16 added (346 cases; tstop 15ee878 on `claude/project-thread-d46xk4`). Fix list now 28 findings: 3 critical, 8 high. Nothing built.
+
+## 2026-11-30 08:15 PKT checkpoint [claude] — rollout exit criteria confirmed (all eight)
+
+- Owner chose "Confirm all eight criteria" on a card (08:15 PKT). Rollout is approved only when, on one frozen release candidate: (1) no open critical or high finding; (2) every catalogue case passed once, all 200 critical and high cases pass, a failed medium or low case needs written owner acceptance; (3) 10 consecutive clean school days on both PCs; (4) extension 0.5.5 live in both stores or website rules limited to YouTube; (5) install, uninstall, reinstall and remove leave exactly one entry then none on both PCs; (6) fresh-family test under 10 minutes with a new Google account; (7) post-deploy probes pass; (8) rollback proven once for Windows and web.
+- Still needed from owner: a test Google account for the real-service cases; approval of which fix-list items to build.
+- tstop PR #134 check did not run (GitHub Actions billing lock, job ended in 1 second with no log); same suites pass locally (395 of 395, functions 36 of 36).
+
+## 2026-11-30 07:35 PKT checkpoint [claude] — parent experience review, fix list and test catalogue delivered (nothing built)
+
+- Owner approved parts 1 and 2 of the rollout plan (06:55 PKT): a parent-experience review on a test family and a functional test catalogue. He then gave the calibration example (06:57 PKT): duplicate computer after reinstall and "Not removed. Try again."
+- Method: live dashboard code (web UI 20261130.01, tstop 5a94001) run in headless Chromium against a simulated family and simulated PCs. No real family data read or changed. Harness: tstop `tools/parent-sim` on branch `claude/project-thread-d46xk4` (fb60842, not merged).
+- Fix list: 27 findings (3 critical, 7 high, 13 medium, 4 low) with screenshots and a proposed change each; Claude Doc "Tstop parent experience review and fix list". Critical: remove computer fails (F01), reinstall duplicates the computer (F02), Rename or move writes the selected computer's child and name onto another computer (F03). F01 to F03 are being fixed in thread "Fix duplicate computer and failed removal" (tstop branch `claude/project-thread-50a1mo`).
+- New high findings: first Settings switch change after opening the dashboard is dropped silently (F04); website rules beyond YouTube are not enforced until extension 0.5.5 is in the stores (F05); a new family starts with no limits and no guidance (F06); "Muid" is hard-coded in Windows program text (F07); two save models on Apps & websites (F08); offline computer shows Bypass as the main action (F10); PC-side loosening guard does not cover added minutes or wider hours (F30).
+- Test catalogue: 344 cases (72 critical, 128 high, 108 medium, 36 low; 269 automated, 75 manual) in tstop `docs/testing/TEST_CATALOGUE.csv` and project files `rollout-readiness/Tstop-test-catalogue.xlsx`. 57 cases fail today against the fix list; 29 passed on the simulated family.
+- Proposed exit criteria (awaiting owner): no open critical or high; every case passed once on a frozen release candidate; 10 consecutive clean school days on both PCs; extension 0.5.5 live or website rules limited to YouTube; install, uninstall, reinstall, remove proven on both PCs; fresh-family test under 10 minutes; post-deploy probes green; rollback proven once.
+- Owner: confirm the exit criteria; approve which fix-list items to build (catalogue and mockup first for interface items); provide a test Google account for the real-service cases; merge tstop branch `claude/project-thread-d46xk4` and this registry branch.
+- Open: Windows parent screens not walked (need a test PC); five items to confirm on a real PC (V1 to V5 in the fix list).
 
 ## 2026-11-30 07:15 PKT checkpoint [claude] — duplicate computer after reinstall and failed Remove: causes found, fixes on a branch (not deployed)
 
