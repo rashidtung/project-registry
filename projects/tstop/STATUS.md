@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 15:25 PKT checkpoint [claude] — web UI 20261202.05 and .06 published (M02 fixed; Usage browser line removed)
+
+- tstop PR #155 merged by Claude (main b096042), release run 46857268039 green: Apps rule choices no longer cut at 621 to 760 px (M02, high). Ledger entry removed. Release now blocked by 5 critical/high (was 6).
+- tstop PR #156 merged by Claude (main 08ff402), release run 46858997924 green: the Usage page no longer prints the PC's own browser coverage text ("Chrome: not currently reporting ..."), which could contradict "Monitoring on". Catalogue rule added: browser check-ins are shown only through the computer status and the Settings browser words.
+- Both PRs: audit CLEAN FOR MERGE, suites 414/414, design-system check 5/5. Live read-back not done: the office PC browser pane has two Google sign-in popups open, which block page scripts.
+- Owner reported at 14:36 to 14:44 PKT: (1) Muid's Monday week row "2h 52m / 2h 30m" — matches open A10 (base limit shown on a day with extra time); asked whether Muid had extra time Monday. (2) The Usage page is not on the design template; it needs a mockup, then a rebuild. (3) Family page sits flush against the rail in his screenshot; the web build has the normal gap at 1024 and 1440 px, so it is probably the Windows app; asked him to confirm.
+- Next (Claude): A10 fix once owner answers, Usage page mockup, A29, A32, A36.
+
 ## 2026-12-02 14:35 PKT checkpoint [claude] — Windows 0.1.21 and web UI 20261202.04 published (A34: pause ends at midnight)
 
 - Owner approved Windows 0.1.21 at 14:05 PKT ("approve now, and I publish once all checks pass"). tstop PR #154 merged by Claude (main 86f6c67). Hosted check, Windows check and audit change run (51 passed, 22 expected fail, CLEAN FOR MERGE, 6 critical/high open) green. Release run 46850825161: website deployed and Windows 0.1.21 published to the clean-pilot channel (release 0.1.21-c3cc5ac95d9a).

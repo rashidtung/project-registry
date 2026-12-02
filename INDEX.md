@@ -34,7 +34,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 2 Dec 14:35 PKT: Windows 0.1.21 published (pause ends at midnight, status words in the PC app) with web UI 20261202.04 (read back on all three sites). Audit CLEAN FOR MERGE, 6 critical/high open. Next: confirm 0.1.21 reached both PCs; Claude M02, A29, A32, A36; owner: test Gmail, Windows Sandbox, direction on A12 and A21 rounding, native windows review | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-02 [claude] |
+| tstop | Tstop | Software | Active | 2 Dec 15:25 PKT: web UI 20261202.06 published (M02 Apps buttons at 768 px fixed; Usage page stops printing PC browser coverage text). Windows 0.1.21 out since 14:35. Audit CLEAN FOR MERGE, 5 critical/high open. Next: owner to confirm Monday extra time (A10) and source of the Family-gap screenshot; Claude Usage page mockup, A29, A32, A36; confirm 0.1.21 on both PCs | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-02 [claude] |
 | tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
 | tung-time | Tung Time | Software | Active | TBD | `Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SPL Office Work/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
