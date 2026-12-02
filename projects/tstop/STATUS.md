@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-02 [claude]
 
+## 2026-12-02 16:55 PKT checkpoint [claude] — A10 fixed: web 20261202.08, Windows 0.1.22 with web .09 published
+
+- A10 traced on live data (read only, owner's office Chrome): Muid's Monday "2h 52m / 2h 30m" had no parent grant; his weekly pass was redeemed this week. The PC kept a day's extra time only locally.
+- Owner approved (card 16:22 PKT): web .08 (PR #158, run 46873366751) shows only "2h 52m used" on an over-limit day when extra time is not reported; catalogue section "Day used and limit" added; ledger A10 removed.
+- Owner approved Windows 0.1.22 on a card (16:50 PKT). PR #159 merged (main 5a50a98), release run 46875284865 green: website 20261202.09 and Windows pilot. The PC now reports ExtraMinutes per day (archived at midnight); rows read "used / real limit · incl. Xm extra". Days before 0.1.22 stay "used" only.
+- Audit CLEAN FOR MERGE, 4 critical/high open. Live read-back of .09 and both PCs on 0.1.22 not yet confirmed.
+- Next (Claude): Usage page mockup, A29, A32, A36.
+
 ## 2026-12-02 16:00 PKT checkpoint [claude] — web UI 20261202.07 published (Family page centred)
 
 - Owner confirmed the Family-gap screenshot was the web dashboard. On wide screens Family filled the full width against the rail while other pages are max 1480 px and centred. tstop PR #157 merged by Claude (main 4b8173e), release run 46865826360 green. Catalogue Page frame rule added. Audit CLEAN FOR MERGE, 5 critical/high open.
