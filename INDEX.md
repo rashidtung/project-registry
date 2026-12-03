@@ -34,7 +34,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 3 Dec 11:48 PKT: child view mockup approved as shown (read-only child window: Today, Apps, Time); build after the release audit; child status pipe exposes more than needed (audit finding). 2 Dec: Windows 0.1.22 + web 20261202.09 published. Next: confirm 0.1.22 on both PCs; Usage page mockup, A29, A32, A36 | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-03 [claude] |
+| tstop | Tstop | Software | Active | 3 Dec 12:35 PKT: Windows smoothness fix ready (PR #172: no blank frames on tab switch or unlock, 0 faults vs 17-19 on current release); awaiting owner approval for Windows 0.1.23. 11:48 PKT: child view mockup approved (build after the release audit; child status pipe exposes more than needed). Next: confirm 0.1.22 on both PCs; Usage page mockup, A29, A32, A36 | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-03 [claude] |
 | tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
 | tung-time | Tung Time | Software | Active | TBD | `Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SPL Office Work/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
