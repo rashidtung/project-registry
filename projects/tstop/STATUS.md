@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-03 [claude]
 
+## 2026-12-03 11:25 PKT checkpoint [claude] — web UI 20261203.05 published: A25 and A46; audit CLEAN, no open critical or high finding
+
+- tstop PR #171 merged by Claude (main a012312), release run 47048514143 green. A25 (owner card): Family child header on two lines below 900 px, so a phone shows the same facts as a desktop. A46 (owner card "drop now, tag later"): day row lists top apps by name only; Fable 5.2 traced the cause (two PC records). A47 fixed as a side effect of A04.
+- Audit: 64 pass, 12 expected fail, 0 out of date; CLEAN with no open critical/high finding in the checks that ran. Release verdict still needs phase 3 (real PC on test account) and phase 4 (catalogue cases on frozen candidate).
+- Live read-back of .05 pending: Browser 1 (Windows) stopped responding at 11:20 PKT.
+- Open (Claude): A46 PC-side per-plan app minutes (next Windows release); verify whether today's plan parts are stale (activity history uploads daily); A50, A45 residual, A43; Fable low points from the A04 review.
+
 ## 2026-12-03 10:50 PKT checkpoint [claude] — web UI 20261203.04 live: A03 and A04 fixed (same counts on Family, Today and Apps)
 
 - tstop PR #170 merged by Claude (main 1467766), release run 47044067922 green. Apps tiles count only rows a parent can find (A03); Family and Today show the Apps tile counts, including a change still waiting for the computer (A04). Numbers only, no look change.
