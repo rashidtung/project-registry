@@ -41,6 +41,43 @@ Last updated: 2026-12-03 [claude]
 - Finding for the audit ledger (exists today): the PC service's status reply to the child's Windows account includes UndoRules, AuditOnly, browser states and the app approval list. Writes are already parent-only. Fix with the build: a child projection for non-parent callers.
 - A list of today's blocks needs a Windows change (the PC keeps only the latest block). Web/phone child view (child accounts, database child role) is phase 2, only if wanted.
 - Next: build after the public release audit closes.
+## 2026-12-03 11:25 PKT checkpoint [claude] — web UI 20261203.05 published: A25 and A46; audit CLEAN, no open critical or high finding
+
+- tstop PR #171 merged by Claude (main a012312), release run 47048514143 green. A25 (owner card): Family child header on two lines below 900 px, so a phone shows the same facts as a desktop. A46 (owner card "drop now, tag later"): day row lists top apps by name only; Fable 5.2 traced the cause (two PC records). A47 fixed as a side effect of A04.
+- Audit: 64 pass, 12 expected fail, 0 out of date; CLEAN with no open critical/high finding in the checks that ran. Release verdict still needs phase 3 (real PC on test account) and phase 4 (catalogue cases on frozen candidate).
+- Live read-back of .05 pending: Browser 1 (Windows) stopped responding at 11:20 PKT.
+- Open (Claude): A46 PC-side per-plan app minutes (next Windows release); verify whether today's plan parts are stale (activity history uploads daily); A50, A45 residual, A43; Fable low points from the A04 review.
+
+## 2026-12-03 10:50 PKT checkpoint [claude] — web UI 20261203.04 live: A03 and A04 fixed (same counts on Family, Today and Apps)
+
+- tstop PR #170 merged by Claude (main 1467766), release run 47044067922 green. Apps tiles count only rows a parent can find (A03); Family and Today show the Apps tile counts, including a change still waiting for the computer (A04). Numbers only, no look change.
+- Fable 5.2 review before merge: 3 medium points (waiting changes on Family, malformed data breaking the page, recount cost) all fixed in the PR; low points recorded in report section 13.
+- Read back live (Browser 1, read only): Muid's Study Desktop shows 14 on a time plan, 1 blocked, 9 always allowed on Family, Today and Apps; "Need a decision" 1 (was 72).
+- Audit CLEAN FOR MERGE (63 pass, 13 expected fail); 1 high open: A25 (Family child header on phones). Owner decision card posted for the two-line phone header; built and waiting.
+
+## 2026-12-03 10:25 PKT checkpoint [claude] — web UI 20261203.03 live: A12 built (never a computer the parent did not choose)
+
+- tstop PR #169 merged by Claude (main 3d88137), release run 47039625690 green. After sign-in the computer last chosen on this browser opens; one computer opens itself; otherwise none is chosen and pages about one computer open the computer list. Database order no longer used. Catalogue section "Which computer is open".
+- First Fable 5.2 critical-point pass (owner instruction 08:45 PKT): independent review before merge found 4 gaps; all fixed in the PR.
+- Read back live (Browser 1, Windows, read only): 20261203.03 served; no computer chosen; Apps opens the computer list.
+- Audit CLEAN FOR MERGE; 3 high open (A03, A04, A25). Next (Claude): A03/A04 counts, A25 phone facts.
+
+## 2026-12-03 09:40 PKT checkpoint [claude] — web UI 20261203.01 and .02 live: minutes rule (A21), page head spacing (A49)
+
+- Owner decisions on cards (08:30 PKT): A21 minutes rule = used rounds down, left = limit minus used shown, parts add up to the total; A12 = after sign-in open the computer last chosen on this browser, a new browser asks first.
+- tstop PR #167 merged by Claude (main 586d8ee), release run 47031595001 green: web UI 20261203.01, one minutes rule on every page, catalogue section "Minutes", ledger D1.01/D1.03/D3.01/D3.02 removed.
+- Owner report (08:44 PKT): Today's tile spacing differs from the other tabs. Measured at 1440 px: tiles at 143 px on Today against 136 on Family, 134 on Apps/Time and 132 on Settings. tstop PR #168 merged (main e17b558), release run 47034343084 green: web UI 20261203.02 puts title and tiles at the same height on every page through the component file; new audit check L2.02; Appendix A A49, A50 (Apps/Time row 15 px short of the right edge, to build).
+- Read back live (Browser 1, Windows, read only): soojha.com serves 20261203.02; title 66 px and tiles 135 px on Family, Today, Apps and Settings; Muid's Today "10m of 2h 30m · 2h 20m left".
+- Audit on each change: CLEAN FOR MERGE, 4 high open (A03, A04, A12, A25). Next (Claude): A12 build.
+- Owner asked (08:45 PKT) that Fable 5.2 be used at the audit's critical points before 11 Dec (free resets lapse).
+
+## 2026-12-03 08:40 PKT checkpoint [claude] — release audit resumed: baseline on main, live read-back
+
+- Audit on main 8840eda (web 20261202.09, Windows 0.1.22): 52 passed, 21 expected fail, 0 unexplained; CLEAN FOR MERGE; 4 high open (A03, A04, A12, A25). A01 and A10 closed. A cloud container now needs `npm ci` in tools/audit as well as in enrollment-service/functions, or the layout layer fails by name.
+- Live, read only (Browser 1, Windows, chosen by owner 3 Dec): soojha.com serves 20261202.09; Muid's PC reports 0.1.22; Bazil's row reads "Check this PC · Bazil's account is an administrator" (A01 fixed live).
+- Simulated family: A44 fixed (never-reported PC reads "Waiting for first report"); A45 fixed except a low residual.
+- New: A21 has another place ("Computer use 11m" against "Computer use today: 10m" on one page); A46 medium (category 7m against its top site 10m, to trace); A43 extended (date line in two formats); A47 low ("Eadesktop"). Report section 11, copied to OneDrive.
+- Owner decision cards (3 Dec): one minutes rule (A21), which computer opens after sign-in (A12).
 
 ## 2026-12-02 16:55 PKT checkpoint [claude] — A10 fixed: web 20261202.08, Windows 0.1.22 with web .09 published
 
