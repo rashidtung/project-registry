@@ -3,6 +3,15 @@
 Last updated: 2026-12-03 [claude]
 
 
+## 2026-12-03 12:35 PKT checkpoint [claude]: Windows smoothness fix ready (W01-W03), awaiting Windows release approval
+
+- Owner reported jitter and a white flash on Windows tab switches and after the parent password. Root causes: W01 high, a new WebView2 per overlay tab with no background colour, with the old page destroyed first (1 to 3 blank frames per switch); W02 medium, window placement applied after the window was shown; W03 medium, dashboard revealed in stages. The new check also found the rail stayed on Apps while Time limits was shown.
+- tstop PR #172: pages start on the theme canvas; overlay pages are swapped in only after they have painted; placement is applied before first draw; the password dialog stays until the dashboard is drawn. New check windows-smoothness.yml (tests/SmoothnessCapture.cs, tools/Measure-WindowsSmoothness.ps1) records real frames on a GitHub Windows runner, base vs branch, light and dark, and fails any blank frame. Base: 17 to 19 faults per theme; branch: 0.
+- Fable 5.2 review: 1 high, 4 medium, all fixed. Audit runner CLEAN; PR checks, smoothness capture and the full Windows check are green.
+- Evidence: project files windows-smoothness-2026-12-03/.
+- Waiting on owner: approve Windows 0.1.23 release (card in thread "Audit Windows app smoothness").
+- Next (Claude): release on approval; the soak thread adds the capture to the morning soak on Muid's PC (light only, prebuilt exe; needs owner approval for the WebView2 files on that PC).
+
 ## 2026-12-03 11:48 PKT checkpoint [claude]: child view mockup approved (build after the release audit)
 
 - Owner chose "Approve as shown" on the card for the read-only child view mockup. Project files `child-view-mock-2026-12-03/` (copy in Documents/Codex/Tstop). Catalogue unchanged: existing components only.
