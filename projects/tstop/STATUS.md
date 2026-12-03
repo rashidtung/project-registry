@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-03 [claude]
 
+## 2026-12-03 10:25 PKT checkpoint [claude] — web UI 20261203.03 live: A12 built (never a computer the parent did not choose)
+
+- tstop PR #169 merged by Claude (main 3d88137), release run 47039625690 green. After sign-in the computer last chosen on this browser opens; one computer opens itself; otherwise none is chosen and pages about one computer open the computer list. Database order no longer used. Catalogue section "Which computer is open".
+- First Fable 5.2 critical-point pass (owner instruction 08:45 PKT): independent review before merge found 4 gaps; all fixed in the PR.
+- Read back live (Browser 1, Windows, read only): 20261203.03 served; no computer chosen; Apps opens the computer list.
+- Audit CLEAN FOR MERGE; 3 high open (A03, A04, A25). Next (Claude): A03/A04 counts, A25 phone facts.
+
 ## 2026-12-03 09:40 PKT checkpoint [claude] — web UI 20261203.01 and .02 live: minutes rule (A21), page head spacing (A49)
 
 - Owner decisions on cards (08:30 PKT): A21 minutes rule = used rounds down, left = limit minus used shown, parts add up to the total; A12 = after sign-in open the computer last chosen on this browser, a new browser asks first.
