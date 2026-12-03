@@ -3,6 +3,15 @@
 Last updated: 2026-12-03 [claude]
 
 
+## 2026-12-03 12:35 PKT checkpoint [claude]: Windows smoothness fix ready (W01-W03), awaiting Windows release approval
+
+- Owner reported jitter and a white flash on Windows tab switches and after the parent password. Root causes: W01 high, a new WebView2 per overlay tab with no background colour, with the old page destroyed first (1 to 3 blank frames per switch); W02 medium, window placement applied after the window was shown; W03 medium, dashboard revealed in stages. The new check also found the rail stayed on Apps while Time limits was shown.
+- tstop PR #172: pages start on the theme canvas; overlay pages are swapped in only after they have painted; placement is applied before first draw; the password dialog stays until the dashboard is drawn. New check windows-smoothness.yml (tests/SmoothnessCapture.cs, tools/Measure-WindowsSmoothness.ps1) records real frames on a GitHub Windows runner, base vs branch, light and dark, and fails any blank frame. Base: 17 to 19 faults per theme; branch: 0.
+- Fable 5.2 review: 1 high, 4 medium, all fixed. Audit runner CLEAN; PR checks, smoothness capture and the full Windows check are green.
+- Evidence: project files windows-smoothness-2026-12-03/.
+- Waiting on owner: approve Windows 0.1.23 release (card in thread "Audit Windows app smoothness").
+- Next (Claude): release on approval; the soak thread adds the capture to the morning soak on Muid's PC (light only, prebuilt exe; needs owner approval for the WebView2 files on that PC).
+
 ## 2026-12-03 11:48 PKT checkpoint [claude]: child view mockup approved (build after the release audit)
 
 - Owner chose "Approve as shown" on the card for the read-only child view mockup. Project files `child-view-mock-2026-12-03/` (copy in Documents/Codex/Tstop). Catalogue unchanged: existing components only.
@@ -10,6 +19,17 @@ Last updated: 2026-12-03 [claude]
 - Finding for the audit ledger (exists today): the PC service's status reply to the child's Windows account includes UndoRules, AuditOnly, browser states and the app approval list. Writes are already parent-only. Fix with the build: a child projection for non-parent callers.
 - A list of today's blocks needs a Windows change (the PC keeps only the latest block). Web/phone child view (child accounts, database child role) is phase 2, only if wanted.
 - Next: build after the public release audit closes.
+
+## 2026-12-03 15:30 PKT checkpoint [claude] — privacy fixes merged, web published; one combined deploy with owner
+
+- Owner approved all six fix groups and "Deploy now via Cloud Shell". tstop PR #173 merged (main 5ff811d) after hosted checks, Windows checks and the release audit (CLEAN). It contains: new database rules (S01: a computer reads/writes only while its enrolment is active and can add itself only to its enrolled owner's list; M3/M5 closed fields); rules emulator tests SR-01..SR-16 in pr-checks (S02; SR-11/SR-12 fail on the old rules); deletion on Remove, a deleteAccount endpoint and a daily retention prune at 03:00 UTC (S03, M1, M4, M6); token revocation for removed/replaced PCs (M2); hashed enrolment rate keys; child status snapshot no longer carries undo rules (S19, ships with the next Windows release); report-only CSP header.
+- Web published from main 5ff811d (release.yml web_only, run 47085280589, both hosting sites "release complete"). Live read-back not possible from the cloud (hosts blocked).
+- One combined Cloud Shell deploy owns all function changes: project files `tstop-release/deploy-tstop.sh` (privacy fixes + reconnect fix PR #180 + test-parent invitation; keeps the live allowlist). invite-test-parent.sh and deploy-privacy-fixes.sh are retired. Only one thread may issue a functions deploy script at a time.
+
+### Open actions (privacy and security)
+1. Owner: run `bash deploy-tstop.sh` in Cloud Shell and report "deployed" (rules + 16 functions + daily cleanup). The first cleanup permanently deletes data of computers removed more than 30 days ago.
+2. Claude after deploy: confirm both PCs still report; enforce the CSP after a clean read-back; change the Remove dialog text (history is now deleted); catalogue mockups for Delete account and the child "what your parent can see" notice.
+3. Owner: operator name and contact for the privacy page (S06); publisher signing enrolment (S04); decide website-name minimisation (S16); one-hour privacy-lawyer review.
 
 ## 2026-12-03 11:50 PKT checkpoint [claude] — privacy and security review for public release (research only)
 
