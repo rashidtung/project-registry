@@ -3,6 +3,18 @@
 Last updated: 2026-12-03 [claude]
 
 
+## 2026-12-03 16:05 PKT checkpoint [claude]: Windows 0.1.24 merged (tstop PR #177), release awaiting owner approval
+
+- Windows 0.1.23 + web .07 were published 3 Dec 12:46 PKT (release 0.1.23-a73681438c0e).
+- PR #177 (merged, main 28b59b1) holds the owner-approved parent unlock drop-down, the Update now results and the compact Windows Today. New catalogue components: tc-popover, tc-input-error, tc-field-msg, tc-status.
+- It also fixes W04 (blank Settings frame), FX02 (service restarts on failure), FX16 (lockout message) and FC02 (critical: app lists went blank once the activity summary passed 95 KB). The soak capture now runs without admin and exits 4 on setup failure.
+- The Today count tiles are held back on Windows until they match the web counts exactly (A04, trust rule); this is planned for 0.1.25.
+- Checks: audit CLEAN (64 pass, 12 expected fail); Windows build run 47088364259 green; smoothness capture 0 faults in light and dark.
+- The version bump (0.1.24, web 20261203.13) is prepared on tstop branch claude/project-thread-8m6i3t (594f318).
+- Waiting on the owner: release approval (card in the thread "Audit Windows app smoothness").
+- FC04: the reconnect function will send the loosening confirmations (the audit thread owns this; it needs a function deploy approval).
+- Next for 0.1.25: FX03, FX01, then FX13 to FX15, the native count tiles, and mockups for FX19 to FX21 and FX26.
+
 ## 2026-12-03 12:35 PKT checkpoint [claude]: Windows smoothness fix ready (W01-W03), awaiting Windows release approval
 
 - Owner reported jitter and a white flash on Windows tab switches and after the parent password. Root causes: W01 high, a new WebView2 per overlay tab with no background colour, with the old page destroyed first (1 to 3 blank frames per switch); W02 medium, window placement applied after the window was shown; W03 medium, dashboard revealed in stages. The new check also found the rail stayed on Apps while Time limits was shown.
@@ -19,6 +31,18 @@ Last updated: 2026-12-03 [claude]
 - Finding for the audit ledger (exists today): the PC service's status reply to the child's Windows account includes UndoRules, AuditOnly, browser states and the app approval list. Writes are already parent-only. Fix with the build: a child projection for non-parent callers.
 - A list of today's blocks needs a Windows change (the PC keeps only the latest block). Web/phone child view (child accounts, database child role) is phase 2, only if wanted.
 - Next: build after the public release audit closes.
+
+## 2026-12-03 16:30 PKT checkpoint [claude] — privacy fixes live
+
+- Owner ran the combined Cloud Shell deploy (16:10 PKT): new database rules, 16 functions from e11e464 (main 7152e03 with reconnect fix PR #180, plus PR #173), test parent invited, daily cleanup 03:00 UTC. Owner confirmed both family PCs show "Monitoring on" afterwards.
+- tstop PR #181 merged (main 5b830be, audit CLEAN): Menu > Account and data with Delete account (typed confirmation, Google re-sign-in after 10 minutes); Remove dialog now says history is deleted and the PC keeps its last rules (old text "stops following your rules" was false); catalogue "Confirm dialog" section. Web UI 20261203.12 live, read back (deleteAccount answers 401 signed out).
+- Owner created the "Protect main" ruleset (PR required, 0 approvals, check must pass, no force-push or deletion), verified via API.
+
+### Open actions (privacy and security)
+1. Claude: enforce the Content-Security-Policy (now report-only) after a signed-in read-back with no violations.
+2. Owner: operator name and contact for the privacy page (S06); publisher signing enrolment (S04); website-name minimisation decision (S16); privacy-lawyer review.
+3. Child "What your parent can see" notice (approved) ships with the child view Windows build after the audit.
+4. New request (16:28 PKT): a framework for acknowledging and managing alerts (Bazil's PC administrator-account alert stays after acknowledgement). Separate thread.
 
 ## 2026-12-03 15:30 PKT checkpoint [claude] — privacy fixes merged, web published; one combined deploy with owner
 
