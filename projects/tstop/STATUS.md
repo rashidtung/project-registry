@@ -32,6 +32,40 @@ Last updated: 2026-12-03 [claude]
 - A list of today's blocks needs a Windows change (the PC keeps only the latest block). Web/phone child view (child accounts, database child role) is phase 2, only if wanted.
 - Next: build after the public release audit closes.
 
+## 2026-12-03 16:30 PKT checkpoint [claude] — privacy fixes live
+
+- Owner ran the combined Cloud Shell deploy (16:10 PKT): new database rules, 16 functions from e11e464 (main 7152e03 with reconnect fix PR #180, plus PR #173), test parent invited, daily cleanup 03:00 UTC. Owner confirmed both family PCs show "Monitoring on" afterwards.
+- tstop PR #181 merged (main 5b830be, audit CLEAN): Menu > Account and data with Delete account (typed confirmation, Google re-sign-in after 10 minutes); Remove dialog now says history is deleted and the PC keeps its last rules (old text "stops following your rules" was false); catalogue "Confirm dialog" section. Web UI 20261203.12 live, read back (deleteAccount answers 401 signed out).
+- Owner created the "Protect main" ruleset (PR required, 0 approvals, check must pass, no force-push or deletion), verified via API.
+
+### Open actions (privacy and security)
+1. Claude: enforce the Content-Security-Policy (now report-only) after a signed-in read-back with no violations.
+2. Owner: operator name and contact for the privacy page (S06); publisher signing enrolment (S04); website-name minimisation decision (S16); privacy-lawyer review.
+3. Child "What your parent can see" notice (approved) ships with the child view Windows build after the audit.
+4. New request (16:28 PKT): a framework for acknowledging and managing alerts (Bazil's PC administrator-account alert stays after acknowledgement). Separate thread.
+
+## 2026-12-03 15:30 PKT checkpoint [claude] — privacy fixes merged, web published; one combined deploy with owner
+
+- Owner approved all six fix groups and "Deploy now via Cloud Shell". tstop PR #173 merged (main 5ff811d) after hosted checks, Windows checks and the release audit (CLEAN). It contains: new database rules (S01: a computer reads/writes only while its enrolment is active and can add itself only to its enrolled owner's list; M3/M5 closed fields); rules emulator tests SR-01..SR-16 in pr-checks (S02; SR-11/SR-12 fail on the old rules); deletion on Remove, a deleteAccount endpoint and a daily retention prune at 03:00 UTC (S03, M1, M4, M6); token revocation for removed/replaced PCs (M2); hashed enrolment rate keys; child status snapshot no longer carries undo rules (S19, ships with the next Windows release); report-only CSP header.
+- Web published from main 5ff811d (release.yml web_only, run 47085280589, both hosting sites "release complete"). Live read-back not possible from the cloud (hosts blocked).
+- One combined Cloud Shell deploy owns all function changes: project files `tstop-release/deploy-tstop.sh` (privacy fixes + reconnect fix PR #180 + test-parent invitation; keeps the live allowlist). invite-test-parent.sh and deploy-privacy-fixes.sh are retired. Only one thread may issue a functions deploy script at a time.
+
+### Open actions (privacy and security)
+1. Owner: run `bash deploy-tstop.sh` in Cloud Shell and report "deployed" (rules + 16 functions + daily cleanup). The first cleanup permanently deletes data of computers removed more than 30 days ago.
+2. Claude after deploy: confirm both PCs still report; enforce the CSP after a clean read-back; change the Remove dialog text (history is now deleted); catalogue mockups for Delete account and the child "what your parent can see" notice.
+3. Owner: operator name and contact for the privacy page (S06); publisher signing enrolment (S04); decide website-name minimisation (S16); one-hour privacy-lawyer review.
+
+## 2026-12-03 11:50 PKT checkpoint [claude] — privacy and security review for public release (research only)
+
+- Owner asked (3 Dec 11:39 PKT) how to present Tstop credibly as secure and privacy-minimal. Code review of tstop main a012312 plus an independent Fable 5.2 review. No code changed, nothing deployed.
+- Proven strengths: the PC opens no network port (outbound HTTPS only; local pipes reject remote clients); the dashboard can send only six command kinds, checked by the rules and on the PC; the extension has no network code and reports hostnames only; no analytics or ad SDKs; signed update manifests; Google encryption in transit and at rest.
+- Release blockers: S01 rules let any device token add a computer to another parent's list (and, with an empty parentUid, show fake status); S02 no database rules tests (the CI step runs a script that does not exist); S03 no retention or deletion (Remove leaves all data; commands never pruned); S04 Windows binaries not Authenticode-signed; S06 published privacy policy is the old Tung Time extension page. Also M1 de-invited parents keep access, M2 retired PCs never revoked, S19 child snapshot exposes UndoRules (from the child-view thread).
+- Outputs: `D:\OneDrive\Documents\Codex\Tstop\privacy-security-2026-12-03\` (review with 19 S and 12 M findings, fix grouping; draft public privacy and security page with [needs] markers). Audit thread lists S01, S03, S19 as release blockers.
+
+### Open actions (privacy and security)
+1. Owner: approve the fix plan (rules PR + tests, functions PR for deletion/retention/revocation, Windows child snapshot, web CSP, repo protection). Rules and function deploys need approval each time.
+2. Owner: operator name and contact for the privacy page; publisher signing enrolment; decide on website-name minimisation (S16); one-hour privacy-lawyer review.
+
 ## 2026-12-02 16:55 PKT checkpoint [claude] — A10 fixed: web 20261202.08, Windows 0.1.22 with web .09 published
 
 - A10 traced on live data (read only, owner's office Chrome): Muid's Monday "2h 52m / 2h 30m" had no parent grant; his weekly pass was redeemed this week. The PC kept a day's extra time only locally.
