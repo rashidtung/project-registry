@@ -11,6 +11,17 @@ Last updated: 2026-12-03 [claude]
 - A list of today's blocks needs a Windows change (the PC keeps only the latest block). Web/phone child view (child accounts, database child role) is phase 2, only if wanted.
 - Next: build after the public release audit closes.
 
+## 2026-12-03 11:50 PKT checkpoint [claude] — privacy and security review for public release (research only)
+
+- Owner asked (3 Dec 11:39 PKT) how to present Tstop credibly as secure and privacy-minimal. Code review of tstop main a012312 plus an independent Fable 5.2 review. No code changed, nothing deployed.
+- Proven strengths: the PC opens no network port (outbound HTTPS only; local pipes reject remote clients); the dashboard can send only six command kinds, checked by the rules and on the PC; the extension has no network code and reports hostnames only; no analytics or ad SDKs; signed update manifests; Google encryption in transit and at rest.
+- Release blockers: S01 rules let any device token add a computer to another parent's list (and, with an empty parentUid, show fake status); S02 no database rules tests (the CI step runs a script that does not exist); S03 no retention or deletion (Remove leaves all data; commands never pruned); S04 Windows binaries not Authenticode-signed; S06 published privacy policy is the old Tung Time extension page. Also M1 de-invited parents keep access, M2 retired PCs never revoked, S19 child snapshot exposes UndoRules (from the child-view thread).
+- Outputs: `D:\OneDrive\Documents\Codex\Tstop\privacy-security-2026-12-03\` (review with 19 S and 12 M findings, fix grouping; draft public privacy and security page with [needs] markers). Audit thread lists S01, S03, S19 as release blockers.
+
+### Open actions (privacy and security)
+1. Owner: approve the fix plan (rules PR + tests, functions PR for deletion/retention/revocation, Windows child snapshot, web CSP, repo protection). Rules and function deploys need approval each time.
+2. Owner: operator name and contact for the privacy page; publisher signing enrolment; decide on website-name minimisation (S16); one-hour privacy-lawyer review.
+
 ## 2026-12-02 16:55 PKT checkpoint [claude] — A10 fixed: web 20261202.08, Windows 0.1.22 with web .09 published
 
 - A10 traced on live data (read only, owner's office Chrome): Muid's Monday "2h 52m / 2h 30m" had no parent grant; his weekly pass was redeemed this week. The PC kept a day's extra time only locally.
