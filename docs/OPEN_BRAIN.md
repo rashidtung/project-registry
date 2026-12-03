@@ -31,6 +31,8 @@ Note: the key travels in the URL, so it shows in Supabase edge logs. That is acc
 
 Use the full URL `https://qxpvwwvuwwjtrxndhmlc.supabase.co/functions/v1/open-brain-mcp?key=<MCP_ACCESS_KEY>`.
 
+Main client: **Claude**. Planned next: **Gemini**. Codex is not in active use (2026-12-03) and is kept below for reference only.
+
 **Claude (claude.ai web, desktop and mobile, one setup covers all)**
 1. claude.ai > Settings > Connectors > Add custom connector.
 2. Name `Open Brain`, URL = full URL above. No OAuth fields. Add.
@@ -38,18 +40,18 @@ Use the full URL `https://qxpvwwvuwwjtrxndhmlc.supabase.co/functions/v1/open-bra
 
 **Claude Code (CLI)**: `claude mcp add --transport http --scope user open-brain "<full URL>"`
 
-**Codex** (already connected on the office PC, confirmed in logs 2026-12-02). In `~/.codex/config.toml`:
+**Gemini (future)**
+- Gemini CLI: in `~/.gemini/settings.json` add
+  ```json
+  { "mcpServers": { "open-brain": { "httpUrl": "<full URL>" } } }
+  ```
+- The Gemini web app does not take custom MCP servers; use Slack capture, or Gemini CLI for search.
+
+**Codex (reference only)**: was connected on the office PC (last used 2026-12-02). Config in `~/.codex/config.toml`:
 ```toml
 [mcp_servers.open-brain]
 url = "<full URL>"
 ```
-Repeat on the Mac (per-machine setting).
-
-**Gemini CLI**: in `~/.gemini/settings.json`:
-```json
-{ "mcpServers": { "open-brain": { "httpUrl": "<full URL>" } } }
-```
-The Gemini web app does not take custom MCP servers; use Slack capture or Gemini CLI.
 
 ## How to use
 
