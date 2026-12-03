@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-03 [claude]
 
+## 2026-12-03 16:15 PKT checkpoint [claude] — test parent invited; test dashboard opens with an empty family
+
+- Owner ran the single combined Cloud Shell deploy (privacy thread's `deploy-tstop.sh`) at 16:10 PKT: new rules, 16 functions from commit e11e464, daily cleanup, test parent added to the allowlist and its pilot entry stored.
+- `invite-test-parent.sh` is retired (stub, changes nothing). Function deploys are issued only by the privacy and security thread.
+- Read back 16:13 PKT, read-only: the test account (rashidatatung@gmail.com) opens soojha.com/tstop on Family with "0 children · 0 computers".
+- Next (owner): enable Windows Sandbox as admin on Muid's PC and pair a Sandbox Tstop install under the riqba login to the test account. Then Claude proves F04, F06, F30, F07 and removal there. Sandbox cannot prove restart, reinstall or overnight cases.
+
 ## 2026-12-03 08:45 PKT checkpoint [claude] — test parent account named; invitation waits on one Cloud Shell run
 
 - Rashid named rashidatatung@gmail.com as the test parent account (2 Dec 20:43 PKT). It signs in at soojha.com but is not invited. riqbal@gmail.com is only the Windows test login on Muid's PC.
