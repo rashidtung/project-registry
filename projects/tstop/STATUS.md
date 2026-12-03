@@ -1,6 +1,15 @@
 # tstop — Tstop
 
-Last updated: 2026-12-02 [claude]
+Last updated: 2026-12-03 [claude]
+
+
+## 2026-12-03 11:48 PKT checkpoint [claude]: child view mockup approved (build after the release audit)
+
+- Owner chose "Approve as shown" on the card for the read-only child view mockup. Project files `child-view-mock-2026-12-03/` (copy in Documents/Codex/Tstop). Catalogue unchanged: existing components only.
+- Scope: the child's own Tstop window on the PC, rebuilt on the catalogue frame with Today, Apps and Time. Shown: time left by plan, closing time, weekly pass and ask for more time, last block with its reason, the whole week, every app's rule (always allowed included). Hidden: computer status reasons, undecided apps, alerts, sign-ins, edit controls, Family/siblings, Settings. While paused: "Limits paused until midnight", no time-left figure.
+- Finding for the audit ledger (exists today): the PC service's status reply to the child's Windows account includes UndoRules, AuditOnly, browser states and the app approval list. Writes are already parent-only. Fix with the build: a child projection for non-parent callers.
+- A list of today's blocks needs a Windows change (the PC keeps only the latest block). Web/phone child view (child accounts, database child role) is phase 2, only if wanted.
+- Next: build after the public release audit closes.
 
 ## 2026-12-02 16:55 PKT checkpoint [claude] — A10 fixed: web 20261202.08, Windows 0.1.22 with web .09 published
 
