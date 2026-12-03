@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-03 [claude]
 
+## 2026-12-03 10:50 PKT checkpoint [claude] — web UI 20261203.04 live: A03 and A04 fixed (same counts on Family, Today and Apps)
+
+- tstop PR #170 merged by Claude (main 1467766), release run 47044067922 green. Apps tiles count only rows a parent can find (A03); Family and Today show the Apps tile counts, including a change still waiting for the computer (A04). Numbers only, no look change.
+- Fable 5.2 review before merge: 3 medium points (waiting changes on Family, malformed data breaking the page, recount cost) all fixed in the PR; low points recorded in report section 13.
+- Read back live (Browser 1, read only): Muid's Study Desktop shows 14 on a time plan, 1 blocked, 9 always allowed on Family, Today and Apps; "Need a decision" 1 (was 72).
+- Audit CLEAN FOR MERGE (63 pass, 13 expected fail); 1 high open: A25 (Family child header on phones). Owner decision card posted for the two-line phone header; built and waiting.
+
 ## 2026-12-03 10:25 PKT checkpoint [claude] — web UI 20261203.03 live: A12 built (never a computer the parent did not choose)
 
 - tstop PR #169 merged by Claude (main 3d88137), release run 47039625690 green. After sign-in the computer last chosen on this browser opens; one computer opens itself; otherwise none is chosen and pages about one computer open the computer list. Database order no longer used. Catalogue section "Which computer is open".
