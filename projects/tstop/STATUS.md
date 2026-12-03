@@ -1,6 +1,15 @@
 # tstop — Tstop
 
-Last updated: 2026-12-02 [claude]
+Last updated: 2026-12-03 [claude]
+
+## 2026-12-03 08:45 PKT checkpoint [claude] — test parent account named; invitation waits on one Cloud Shell run
+
+- Rashid named rashidatatung@gmail.com as the test parent account (2 Dec 20:43 PKT). It signs in at soojha.com but is not invited. riqbal@gmail.com is only the Windows test login on Muid's PC.
+- Decisions by Rashid: invite it (card, 2 Dec 20:46 PKT); the sign-in function stores an invited parent's pilot entry (card, 3 Dec 08:14 PKT). Built in tstop PRs #160 to #164, main 8840eda: the parent allowlist is now the one invitation list once deployed.
+- GitHub Actions cannot finish an invitation: the release account may not look up accounts, write the database or deploy functions. Five runs deployed nothing. Functions deploys stay in Cloud Shell (owner choice, 1 Dec).
+- Waiting on owner: run `invite-test-parent.sh` (project files `tstop-release/`) in Cloud Shell, then say "invited".
+- Then: confirm the dashboard opens for the test account with an empty family; pair a Windows Sandbox Tstop install under the test login on Muid's PC (Sandbox still to be enabled as admin). The audit thread waits on these steps.
+- Tests: smoke cases PA-11 and PA-13 (first-setup card, starter limits) added, tstop PR #165 merged (main 865ca64). Audit 54 passed, CLEAN FOR MERGE, 4 critical or high open.
 
 ## 2026-12-02 16:55 PKT checkpoint [claude] — A10 fixed: web 20261202.08, Windows 0.1.22 with web .09 published
 
