@@ -34,7 +34,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 3 Dec 08:40 PKT: release audit resumed; main CLEAN FOR MERGE with 4 high open (A03, A04, A12, A25); A01 fixed live; owner cards on minutes rule (A21) and computer after sign-in (A12). | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-03 [claude] |
+| tstop | Tstop | Software | Active | 3 Dec 09:40 PKT: web UI 20261203.02 live (minutes rule A21; title and tiles aligned on every page, A49); audit CLEAN FOR MERGE, 4 high open (A03, A04, A12, A25). Next: A12 (last chosen computer per browser). | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-03 [claude] |
 | tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
 | tung-time | Tung Time | Software | Active | TBD | `Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SPL Office Work/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |

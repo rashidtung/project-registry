@@ -2,6 +2,15 @@
 
 Last updated: 2026-12-03 [claude]
 
+## 2026-12-03 09:40 PKT checkpoint [claude] — web UI 20261203.01 and .02 live: minutes rule (A21), page head spacing (A49)
+
+- Owner decisions on cards (08:30 PKT): A21 minutes rule = used rounds down, left = limit minus used shown, parts add up to the total; A12 = after sign-in open the computer last chosen on this browser, a new browser asks first.
+- tstop PR #167 merged by Claude (main 586d8ee), release run 47031595001 green: web UI 20261203.01, one minutes rule on every page, catalogue section "Minutes", ledger D1.01/D1.03/D3.01/D3.02 removed.
+- Owner report (08:44 PKT): Today's tile spacing differs from the other tabs. Measured at 1440 px: tiles at 143 px on Today against 136 on Family, 134 on Apps/Time and 132 on Settings. tstop PR #168 merged (main e17b558), release run 47034343084 green: web UI 20261203.02 puts title and tiles at the same height on every page through the component file; new audit check L2.02; Appendix A A49, A50 (Apps/Time row 15 px short of the right edge, to build).
+- Read back live (Browser 1, Windows, read only): soojha.com serves 20261203.02; title 66 px and tiles 135 px on Family, Today, Apps and Settings; Muid's Today "10m of 2h 30m · 2h 20m left".
+- Audit on each change: CLEAN FOR MERGE, 4 high open (A03, A04, A12, A25). Next (Claude): A12 build.
+- Owner asked (08:45 PKT) that Fable 5.2 be used at the audit's critical points before 11 Dec (free resets lapse).
+
 ## 2026-12-03 08:40 PKT checkpoint [claude] — release audit resumed: baseline on main, live read-back
 
 - Audit on main 8840eda (web 20261202.09, Windows 0.1.22): 52 passed, 21 expected fail, 0 unexplained; CLEAN FOR MERGE; 4 high open (A03, A04, A12, A25). A01 and A10 closed. A cloud container now needs `npm ci` in tools/audit as well as in enrollment-service/functions, or the layout layer fails by name.
