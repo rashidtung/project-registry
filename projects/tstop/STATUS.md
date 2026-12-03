@@ -1,6 +1,14 @@
 # tstop — Tstop
 
-Last updated: 2026-12-02 [claude]
+Last updated: 2026-12-03 [claude]
+
+## 2026-12-03 08:40 PKT checkpoint [claude] — release audit resumed: baseline on main, live read-back
+
+- Audit on main 8840eda (web 20261202.09, Windows 0.1.22): 52 passed, 21 expected fail, 0 unexplained; CLEAN FOR MERGE; 4 high open (A03, A04, A12, A25). A01 and A10 closed. A cloud container now needs `npm ci` in tools/audit as well as in enrollment-service/functions, or the layout layer fails by name.
+- Live, read only (Browser 1, Windows, chosen by owner 3 Dec): soojha.com serves 20261202.09; Muid's PC reports 0.1.22; Bazil's row reads "Check this PC · Bazil's account is an administrator" (A01 fixed live).
+- Simulated family: A44 fixed (never-reported PC reads "Waiting for first report"); A45 fixed except a low residual.
+- New: A21 has another place ("Computer use 11m" against "Computer use today: 10m" on one page); A46 medium (category 7m against its top site 10m, to trace); A43 extended (date line in two formats); A47 low ("Eadesktop"). Report section 11, copied to OneDrive.
+- Owner decision cards (3 Dec): one minutes rule (A21), which computer opens after sign-in (A12).
 
 ## 2026-12-02 16:55 PKT checkpoint [claude] — A10 fixed: web 20261202.08, Windows 0.1.22 with web .09 published
 
