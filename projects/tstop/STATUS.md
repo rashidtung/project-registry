@@ -3,6 +3,16 @@
 Last updated: 2026-12-03 [claude]
 
 
+## 2026-12-03 17:20 PKT checkpoint [claude]: activity model live (web .12); alerts framework approved and built (PR #183)
+
+- Activity model (owner-approved): one list of activities, managed only on Apps (+ and ⋯ Rename / Move / Delete); Time has Shared time and Individual time. tstop PR #182 merged (main bd02f9c); audit CLEAN; published and read back live as web UI 20261203.12.
+- Alerts: owner reported that Bazil's administrator-account alert never clears. Root causes: the top-bar count had no acknowledge; OK on Today was local to one browser; "Check this PC" showed only the first reason, so an admin account could hide a Tstop problem (trust fault).
+- Alerts framework approved by the owner (3 Dec 16:41 PKT, option A: acknowledgements saved in the parent account). Proposal and mockups: project files release-audit-2026-12-01/alerts-framework/ (OneDrive Documents/Codex/Tstop/alerts-framework-2026-12-03).
+- tstop PR #183 (web UI 20261203.14): one alert list per computer; Seen for events, Accept for the admin account and App limits off (parent-only database record, SR-17); no time-outs; catalogue Alerts section; audit D4.05. Audit CLEAN; Fable review found 6 issues, all fixed.
+- Order: merge #183, then a rules-only Cloud Shell deploy (privacy thread builds it; needs owner approval), then publish web .14.
+- Known limit: an accepted condition that ends and returns while no dashboard is open stays accepted (shown as accepted); a full fix needs the PC to report when a condition started (Windows release).
+- Rules loosened is not counted as an alert (it is the parent's own change); Keep it now syncs through the same record.
+
 ## 2026-12-03 16:05 PKT checkpoint [claude]: Windows 0.1.24 merged (tstop PR #177), release awaiting owner approval
 
 - Windows 0.1.23 + web .07 were published 3 Dec 12:46 PKT (release 0.1.23-a73681438c0e).
