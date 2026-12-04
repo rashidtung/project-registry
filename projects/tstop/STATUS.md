@@ -5,6 +5,14 @@ Last updated: 2026-12-04 [claude]
 
 
 
+## 2026-12-04 21:35 PKT checkpoint [claude]: fresh install on Muid's reset PC; approved install flow to be built, release candidate 13 Dec
+
+- Muid's PC was reset; the owner installed 0.1.23 from soojha.com like a new parent. It paired (new computer "Muid — Study Computer"), but the owner judged the experience jittery and unprofessional.
+- Review against the approved 28 Nov install and pairing mockups (8 screens): they were never built. Review doc: https://claude.ai/artifact/3jeJYKfcvWnh7j9R13SBHz. Findings A61 (no default plan offered at install; download page wording), A62 (installer download 4-9 min through the function, no progress), A63 (install and pairing flow not as approved; plan button did nothing visible).
+- Owner decision (card 16:30 UTC): build the approved flow into Windows 0.1.25; release candidate 13 Dec (was 11), soak 14-16 Dec, go/no-go 17 Dec, invites ~18 Dec.
+- Web: FW07 live (20261204.06, tstop PR #189). PR #190 (web .07: recommended plan on the setup card, download progress) in checks; audit clean.
+- Waiting on owner: functions deploy for fast download (A62); "send Muid's old plan" to the new PC; email invitations (A60) for his brother as the first new family. Old Muid entry TT-DQ0J stays until he removes it. Install guide drafted (Claude Doc).
+
 ## 2026-12-04 14:35 PKT checkpoint [claude]: Android v1 scope decided (apps and websites); company Play account
 
 - Rashid: v1 needs full Windows parity, apps and websites (YouTube, TikTok, Instagram in app or browser), so Accessibility is in the first Play submission. Play account to be under a company.
