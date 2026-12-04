@@ -5,6 +5,14 @@ Last updated: 2026-12-04 [claude]
 
 
 
+## 2026-12-04 22:05 PKT checkpoint [claude]: Muid's old plan restored; A64 rule saves refused since 3 Dec (web fix live, rules deploy pending); first-install film
+
+- Owner said "send Muid's old plan": the old PC's rules were sent to "Muid — Study Computer" (the expired 20 Nov exception was dropped). The PC applied them at 21:39 PKT and its report matches the old rules exactly.
+- A64 (critical): the database rules deployed on 3 Dec do not allow `changesJson` on a command, and every dashboard rule save sends it, so every save since 3 Dec ~16:15 PKT was refused. This is why "Use starter limits" did nothing. Fix in tstop PR #191 (main b30e107): web 20261204.08 resends a refused save without the change record (Recent changes misses those saves); `Current/database.rules.json` accepts `changesJson` (emulator tests pass). The rules deploy is with the privacy thread (rules-only Cloud Shell script); it needs owner approval.
+- Web 20261204.07 (recommended plan on the setup card, download progress; PR #190) published. Web .08 publishing.
+- First-install film: a new workflow (windows-first-install.yml) runs the real installer on a clean GitHub Windows runner and films every screen. The 0.1.23 film shows a blank first paint, 7.5 s of empty desktop after Install, a blank white window, then two overlapping windows before pairing. Sheet in project files first-install-film-2026-12-04/. Every 0.1.25 build will be filmed against the 28 Nov mockups.
+- Waiting on owner: rules-only deploy (A64), functions deploy for fast download (A62), email invitations (A60).
+
 ## 2026-12-04 21:35 PKT checkpoint [claude]: fresh install on Muid's reset PC; approved install flow to be built, release candidate 13 Dec
 
 - Muid's PC was reset; the owner installed 0.1.23 from soojha.com like a new parent. It paired (new computer "Muid — Study Computer"), but the owner judged the experience jittery and unprofessional.
