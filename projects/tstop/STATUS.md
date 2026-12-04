@@ -3,6 +3,15 @@
 Last updated: 2026-12-04 [claude]
 
 
+
+## 2026-12-04 14:30 PKT checkpoint [claude]: Android app plan and mockup proposed (no build yet)
+
+- Rashid asked to start the Android child app on Google Play, same look as Windows, rolled out fast.
+- Proposal: Kotlin native app showing the catalogue pages in a WebView (identical look; design-system check unchanged); v1 = apps only, limits per phone, exact minutes from usage access, time's-up screen, persistent notification; websites (Accessibility) v1.1; shared PC+phone budget v2 (leases).
+- Play facts checked 4 Dec: new personal accounts need 12 testers x 14 days closed test (organisation account exempt, needs D-U-N-S); isMonitoringTool=child_monitoring + persistent notification; no device-admin uninstall blocking; target API 36; privacy policy S06 must be fixed before submission. Fee USD 25 once; Play App Signing, no certificate cost.
+- Files: project files android-app-2026-12-04/ (plan + mockup), copy in OneDrive Documents/Codex/Tstop/android-app-2026-12-04.
+- Waiting on Rashid: v1 scope card, account type (personal/organisation), Muid's phone OS and model, test phone, 12 testers, mockup approval.
+
 ## 2026-12-04 14:21 PKT checkpoint [claude]: child Usage page approved (build with the child view)
 
 - Rashid asked that the Usage detail be available to the child. Mockup: project files `child-view-mock-2026-12-03/usage-2026-12-04/` (pictures and `Child-usage-addendum-2026-12-04.md`). Same Usage page as the parent's, for the child's own PC only: no records switch, no Review button, no delay line. It now shows the computer use total and chat visits, which the 3 Dec child proposal had hidden.
