@@ -1,7 +1,14 @@
 # tstop — Tstop
 
-Last updated: 2026-12-03 [claude]
+Last updated: 2026-12-04 [claude]
 
+
+## 2026-12-04 07:05 PKT checkpoint [claude]: alerts framework live (web .14)
+
+- The owner ran deploy-rules.sh (4 Dec). The alertAcks rule was checked live from his signed-in dashboard: deleting a key that does not exist is now allowed, where the old rules refused it. Nothing was changed.
+- Web UI 20261203.14 was published from main 0ee3046 and read back live on soojha.com/tstop.
+- Family now shows the top bar "⚠ 2 alerts". One PC shows "Check this PC · Administrator account · Edge not checked in since Tstop started"; the Edge problem was hidden behind the administrator reason before. The other PC is not reporting.
+- Next: the owner can Accept the administrator account on Today. That PC's Edge check-in needs fixing (not acceptable by design).
 
 ## 2026-12-03 17:20 PKT checkpoint [claude]: activity model live (web .12); alerts framework approved and built (PR #183)
 
