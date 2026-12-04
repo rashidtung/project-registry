@@ -5,10 +5,13 @@ This repository is the single master index of Rashid's projects. It applies equa
 ## Locations
 
 - Registry (this repo): GitHub `rashidtung/project-registry`. Office PC clone: `C:\Users\rashid.iqbal\project-registry`. Never clone it inside OneDrive.
-- Project files: OneDrive. Paths in INDEX.md are relative to the OneDrive root:
+- Project files: OneDrive, under one root folder named `SI` (`SI/Office/<project>`, `SI/Personal/<project>`). Paths in INDEX.md are relative to the OneDrive root:
   - Office PC: `D:\OneDrive`
   - Mac: `~/OneDrive` (Finder shows it as `OneDrive`)
-- iCloud Drive is not a project location.
+- `SI` marks everything Rashid works on with AI tools. If the storage provider changes, the whole `SI` folder moves as one unit and only the root paths above change. Never create a project folder on OneDrive outside `SI`.
+- Migration into `SI` is pending owner approval (plan: `docs/SI_MIGRATION_PLAN.md`). A row whose path does not yet start with `SI/` has not moved; use the path as written and do not move it yourself.
+- iCloud Drive holds only projects the owner has pinned there (personal material). Their `Files location` is written `iCloud: <path>`, relative to the iCloud Drive root. A pinned project stays on iCloud permanently: no `SI` folder, never moved or copied to another drive. If iCloud Drive is not available on the machine in use, say so and stop; do not work on a copy elsewhere.
+- A project lives on exactly one drive. Never keep working copies of the same project on both.
 - Registry clone on the Mac: `~/dev/project-registry`. When an instruction names a Windows path (`C:\Users\rashid.iqbal\...`, `D:\OneDrive\...`), use the equivalent location on the Mac.
 
 ## Both machines, always
@@ -17,6 +20,32 @@ Rashid works on every project from either his Mac or his office PC. Anything you
 - Project files go in OneDrive; registry, skills and code go in GitHub and are pushed before the session ends. Unpushed commits or files saved only on one machine (local Documents, Desktop, temp folders, `~/.codex`, `~/.claude`) count as not saved.
 - Code work on a branch is pushed at every checkpoint, even if unfinished.
 - If something can only be set up per machine (app settings, global instruction files, scheduled tasks), keep its master copy in this repo under `docs/` and tell Rashid it must also be applied on the other machine.
+
+## Where generated files go
+
+Applies to every tool and every file produced for a project (documents, spreadsheets, drawings, exports, scripts). Decided 2026-12-04.
+
+Each project has folders in three roles:
+
+- **Primary** — exactly one: the `Files location` in INDEX.md. Default destination.
+- **Routed** — optional: a folder that receives one named document type (e.g. BOQs, correspondence).
+- **Reference** — optional: source material. Read only; never write here.
+
+Routed and reference folders are listed under a `Folders` heading in the project's status location (`refs.md` for `repo` projects, the pack's AGENTS.md for `OneDrive pack` projects). No list means the primary folder is the only one.
+
+Resolve the destination in this order:
+
+1. The owner's explicit instruction in the session.
+2. A routed folder that matches the document type.
+3. The primary folder, following its existing subfolder structure and any folder rules in its own AGENTS.md.
+4. If the right place is still unclear, ask once, then record the answer under `Folders` so it is not asked again.
+
+Rules:
+
+- Never write to a folder that is not registered for the project. No registered folder, or `No folder found`: ask before saving.
+- A deliverable is not delivered while it exists only in a chat, a tool sandbox, Downloads, Desktop, Documents or a tool's own folder (`Documents/Claude`, `Documents/Codex`, `outputs`).
+- State the saved path in the reply.
+- iCloud-pinned projects follow the same rules inside their iCloud folder.
 
 ## Where project status lives
 
