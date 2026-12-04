@@ -19,6 +19,14 @@ Last updated: 2026-12-04 [claude]
 - Files: project files android-app-2026-12-04/ (plan + mockup), copy in OneDrive Documents/Codex/Tstop/android-app-2026-12-04.
 - Waiting on Rashid: v1 scope card, account type (personal/organisation), Muid's phone OS and model, test phone, 12 testers, mockup approval.
 
+## 2026-12-04 15:35 PKT checkpoint [claude]: private Windows release targeted for ~18 Dec; clock faults fixed in code
+
+- Owner timeline (4 Dec): private release of the Windows app to invited families in about 2 weeks (~18 Dec); Android and iOS later. Owner chose "Unsigned, with an install guide" for that release (signing decided before the public release).
+- Plan: web faults this week; one Windows release candidate on 11 Dec (Fable review); freeze and soak 12 to 16 Dec, including a clean-machine install; go or no-go 17 Dec. The Windows smoothness thread keeps FC07 and 0.1.25 (merged to main by 10 Dec); 0.1.24 is merged and still awaits the owner's release approval.
+- Live: web 20261204.02 (tstop PR #185: FW19, FW20, FW22) read back on soojha.com/tstop. tstop PR #186 merged (FC06, FC08: times judged on the server clock on web and PC; web 20261204.03); the PC side reaches computers with the next Windows release. Fable review of #186: 1 high and 1 medium fixed before merge; residual clock items logged as A59.
+- Risks to 18 Dec: unsigned installer (guide to write); clean-machine install and pairing unproven (needs Windows Sandbox on Muid's PC, owner); Edge not checking in on the reporting PC; Windows release approvals.
+- Child Usage page approved (4 Dec 14:21 PKT), built with the child view after the release audit (not in the 18 Dec release).
+
 ## 2026-12-04 14:21 PKT checkpoint [claude]: child Usage page approved (build with the child view)
 
 - Rashid asked that the Usage detail be available to the child. Mockup: project files `child-view-mock-2026-12-03/usage-2026-12-04/` (pictures and `Child-usage-addendum-2026-12-04.md`). Same Usage page as the parent's, for the child's own PC only: no records switch, no Review button, no delay line. It now shows the computer use total and chat visits, which the 3 Dec child proposal had hidden.
