@@ -1,3 +1,3 @@
 # procurement — References
 
-OneDrive folder: `SPL Office Work/Procurement and Commercial`
+OneDrive folder: `SI/Office/Procurement and Commercial`

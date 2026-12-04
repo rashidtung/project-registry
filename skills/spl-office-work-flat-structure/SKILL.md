@@ -1,20 +1,20 @@
 ﻿---
 name: spl-office-work-flat-structure
-description: Enforce Rashid Iqbal's permanent two-level folder standard for all file-management, organization, cleanup, migration, extraction, export, and artifact-creation work inside D:\iCloudDrive\SP Laptop\SPL Office Work. Use whenever a task may create, move, rename, sort, save, unpack, or reorganize folders or files anywhere in that tree.
+description: Enforce Rashid Iqbal's permanent two-level folder standard for all file-management, organization, cleanup, migration, extraction, export, and artifact-creation work inside D:\OneDrive\SI\Office. Use whenever a task may create, move, rename, sort, save, unpack, or reorganize folders or files anywhere in that tree.
 ---
 
 # SPL Office Work Two-Level Structure
 
 ## Apply the non-negotiable rule
 
-Treat `D:\iCloudDrive\SP Laptop\SPL Office Work` as the office-work root.
+Treat `D:\OneDrive\SI\Office` as the office-work root.
 
 - Keep the established category folders directly under the root.
 - Allow one additional folder layer inside each category to divide the work by project, site, client, activity, or another useful unit.
 - Allow multiple work-division folders within a category when needed.
 - Never create a folder inside a work-division folder.
 - Keep files directly inside either the category folder or its work-division folders.
-- Treat every directory deeper than `SPL Office Work\Category\Work Division` as a violation.
+- Treat every directory deeper than `SI\Office\Category\Work Division` as a violation.
 
 ## Handle conflicts
 
@@ -22,7 +22,7 @@ If an operation, application, template, archive, or file format requires deeper 
 
 1. Stop before creating a third folder level beneath the office-work root.
 2. Offer a flat-file alternative within the relevant work-division folder.
-3. Otherwise propose a location outside `SPL Office Work` and obtain Rashid's approval before using it.
+3. Otherwise propose a location outside `SI\Office` and obtain Rashid's approval before using it.
 4. Never silently make a deeper exception inside the office-work root.
 
 ## Rework content safely

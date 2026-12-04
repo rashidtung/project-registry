@@ -6,17 +6,17 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| pitco-parco-shams-1 | PITCO/PARCO — Project Shams Phase I | Consulting | Active | TBD | `SPL Office Work/PITCO PARCO` | OneDrive pack (PROJECT_CONTEXT, DECISION_REGISTER, DOCUMENT_REGISTER, OPEN_ACTIONS); conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
-| cci-fsd-2-4mw | Coca-Cola Faisalabad 2.4 MW | EPC | Active | Review 15–20 Oct office-PC sections recovered into CURRENT_HANDOVER.md and PROJECT_MEMORY.md; re-file into date order. | `SPL Office Work/Coca Cola Fsd 2.4MW` | OneDrive pack (PROJECT_MEMORY, CURRENT_HANDOVER); conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
-| bsp-4-8mw | Bulleh Shah 4.8 MW | EPC | Active | TBD | `SPL Office Work/BSP - Bulleh Shah` | repo | 2026-11-26 |
-| spl-eng-audit | SPL Engineering Audit | Internal | Active | Review CCI four-sheet Rev 03 (comments by sheet and fault label). | `SPL Office Work/SPL Engineering Audit` | OneDrive pack (AGENTS, START HERE) | 2026-11-28 [claude] |
-| email-for-llm | EMAIL for LLM | Internal | Active | Open Brain contacts loaded 2026-12-04 (1,264 rows, search_contacts by any cue); iCloud contacts cleaned (973). Next: second-pass fixes (duplicates, a few wrong companies), nightly refresh of contacts. Pending: CD KHI BESS reply to Ehsan. | `SPL Office Work/EMAIL for LLM` | OneDrive pack (AGENTS, PROJECT_STATUS) | 2026-12-04 [claude] |
-| bess | BESS — evaluations and proposals | EPC | Active | TBD | `SPL Office Work/BESS` | repo | 2026-11-26 |
-| pitco | PITCO consultancy portfolio (Danddot Cement, FE Hydrogen, Geothermal, Green Ammonia, HNML, QPQ, Telco Towers) | Consulting | Active | TBD | `SPL Office Work/PITCO` | repo | 2026-11-26 |
-| procurement | Procurement and Commercial | Internal | Active | TBD | `SPL Office Work/Procurement and Commercial` | repo | 2026-11-26 |
-| shams-zoho-mail | Shams Zoho Mail Connector | Internal | Review | TBD | `Desktop/Shams-Zoho-Mail-Connector` | repo | 2026-11-26 |
-| bufc-korangi-bess | BUFC Korangi BESS Study | EPC | Review | TBD | `Documents/Open Brain/BUFC Korangi BESS Study` | repo | 2026-11-26 |
-| skeleton-bess-review | Skeleton BESS technical review | EPC | Review | TBD | `Documents/Technical Reviews/Skeleton BESS` | repo | 2026-11-26 |
+| pitco-parco-shams-1 | PITCO/PARCO — Project Shams Phase I | Consulting | Active | TBD | `SI/Office/PITCO PARCO` | OneDrive pack (PROJECT_CONTEXT, DECISION_REGISTER, DOCUMENT_REGISTER, OPEN_ACTIONS); conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
+| cci-fsd-2-4mw | Coca-Cola Faisalabad 2.4 MW | EPC | Active | Review 15–20 Oct office-PC sections recovered into CURRENT_HANDOVER.md and PROJECT_MEMORY.md; re-file into date order. | `SI/Office/Coca Cola Fsd 2.4MW` | OneDrive pack (PROJECT_MEMORY, CURRENT_HANDOVER); conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
+| bsp-4-8mw | Bulleh Shah 4.8 MW | EPC | Active | TBD | `SI/Office/BSP - Bulleh Shah` | repo | 2026-11-26 |
+| spl-eng-audit | SPL Engineering Audit | Internal | Active | Review CCI four-sheet Rev 03 (comments by sheet and fault label). | `SI/Office/SPL Engineering Audit` | OneDrive pack (AGENTS, START HERE) | 2026-11-28 [claude] |
+| email-for-llm | EMAIL for LLM | Internal | Active | Open Brain contacts loaded 2026-12-04 (1,264 rows, search_contacts by any cue); iCloud contacts cleaned (973). Next: second-pass fixes (duplicates, a few wrong companies), nightly refresh of contacts. Pending: CD KHI BESS reply to Ehsan. | `SPL Office Work/EMAIL for LLM` (move to `SI/Office/EMAIL for LLM` pending: folder was locked on 2026-12-04) | OneDrive pack (AGENTS, PROJECT_STATUS) | 2026-12-04 [claude] |
+| bess | BESS — evaluations and proposals | EPC | Active | TBD | `SI/Office/BESS` | repo | 2026-11-26 |
+| pitco | PITCO consultancy portfolio (Danddot Cement, FE Hydrogen, Geothermal, Green Ammonia, HNML, QPQ, Telco Towers) | Consulting | Active | TBD | `SI/Office/PITCO` | repo | 2026-11-26 |
+| procurement | Procurement and Commercial | Internal | Active | TBD | `SI/Office/Procurement and Commercial` | repo | 2026-11-26 |
+| shams-zoho-mail | Shams Zoho Mail Connector | Internal | Review | TBD | `SI/Office/Shams-Zoho-Mail-Connector` | repo | 2026-11-26 |
+| bufc-korangi-bess | BUFC Korangi BESS Study | EPC | Review | TBD | `SI/Office/BUFC Korangi BESS Study` | repo | 2026-11-26 |
+| skeleton-bess-review | Skeleton BESS technical review | EPC | Review | TBD | `SI/Office/Skeleton BESS` | repo | 2026-11-26 |
 | sanofi-phase-3 | Sanofi Phase 3 | EPC | Review | TBD | `No folder found` | repo | 2026-11-26 |
 | metro-nepra | Metro Pakistan — NEPRA concurrence | Consulting | Review | TBD | `No folder found` | repo | 2026-11-26 |
 
@@ -24,21 +24,21 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | Folder | Purpose |
 |---|---|
-| `SPL Office Work/Company (SPL)` | Governance, contracts, financial models, HR, HSE, procurement |
-| `SPL Office Work/O&M` | Checklists, commissioning, monitoring, PR trackers, performance reports |
-| `SPL Office Work/Asset Tracker` | Fleet PR tracker |
-| `SPL Office Work/Technical Library` | Datasheets, design tools, standards, research |
-| `SPL Office Work/99 Archive` | Legacy locations; not current records |
+| `SI/Office/Company (SPL)` | Governance, contracts, financial models, HR, HSE, procurement |
+| `SI/Office/O&M` | Checklists, commissioning, monitoring, PR trackers, performance reports |
+| `SI/Office/Asset Tracker` | Fleet PR tracker |
+| `SI/Office/Technical Library` | Datasheets, design tools, standards, research |
+| `SI/Office/99 Archive` | Legacy locations; not current records |
 
 ## Personal
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 4 Dec 15:35 PKT: private Windows release targeted ~18 Dec (unsigned, install guide); web 20261204.02 live (FW19/20/22); FC06/FC08 clock fixes merged (PR #186). Next: FW18 and remaining web faults, Windows RC 11 Dec. 4 Dec 14:35 PKT: Android app v1 = apps and websites (owner); Play account under a company (D-U-N-S up to 30 days); awaiting entity name, phone details and mockup approval. 4 Dec 14:21 PKT: child Usage page approved, built with the child view after the release audit. 4 Dec 12:15 PKT: Usage page rebuilt from the catalogue (web 20261204.01, PR #184); Today keeps app names only (owner, 5b); new finding A58. 4 Dec 07:05 PKT: alerts framework live (web .14). Next: Windows release for alert lines and Usage; Edge not checking in on the reporting PC. | Code: GitHub `rashidtung/tstop`; review outputs: `Documents/Codex/Tstop` | repo | 2026-12-04 [claude] |
-| tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
-| tung-time | Tung Time | Software | Active | TBD | `Tung Time Final Package` | repo | 2026-11-26 |
-| manar | MANAR Projects | Consulting | Active | TBD | `SPL Office Work/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
+| tstop | Tstop | Software | Active | 4 Dec 15:35 PKT: private Windows release targeted ~18 Dec (unsigned, install guide); web 20261204.02 live (FW19/20/22); FC06/FC08 clock fixes merged (PR #186). Next: FW18 and remaining web faults, Windows RC 11 Dec. 4 Dec 14:35 PKT: Android app v1 = apps and websites (owner); Play account under a company (D-U-N-S up to 30 days); awaiting entity name, phone details and mockup approval. 4 Dec 14:21 PKT: child Usage page approved, built with the child view after the release audit. 4 Dec 12:15 PKT: Usage page rebuilt from the catalogue (web 20261204.01, PR #184); Today keeps app names only (owner, 5b); new finding A58. 4 Dec 07:05 PKT: alerts framework live (web .14). Next: Windows release for alert lines and Usage; Edge not checking in on the reporting PC. | Code: GitHub `rashidtung/tstop`; review outputs: `SI/Personal/Tstop` | repo | 2026-12-04 [claude] |
+| tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `SI/Personal/Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
+| tung-time | Tung Time | Software | Active | TBD | `SI/Personal/Tung Time Final Package` | repo | 2026-11-26 |
+| manar | MANAR Projects | Consulting | Active | TBD | `SI/Personal/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
 | canada-immigration | Canada Family Immigration | Personal | Active | TBD | `Documents/Canada Family Immigration` | OneDrive pack (AGENTS) | 2026-11-26 |
 | stock-investments | Stock Investments | Personal | Active | Await HBL AMC closure confirmation; signed application and renewed CNIC emailed 30 Nov; revised letter PDF sent separately without CNIC attachment; confirm permitted funding for Malaysia investment and second-home options. | `Documents/Stock Investments` | repo | 2026-11-30 [codex] |
-| ai-master-class | AI Master Class (folder empty) | Personal | Review | TBD | `SPL Office Work/AI Master Class` | repo | 2026-11-26 |
+| ai-master-class | AI Master Class (folder empty) | Personal | Review | TBD | `SI/Personal/AI Master Class` | repo | 2026-11-26 |
 | tax-returns | Tax Returns (personal income tax and wealth records) | Personal | Active | TY2027 intake: bank closures documented. Open checks (Rashid): self-verify closure of three accounts; share NayaPay Nov statement. Details in FY27 START HERE. | `Tax Returns` | OneDrive pack (AGENTS, NAMING, per-person TAX_CONTEXT and FY START HERE) | 2026-11-30 [claude] |

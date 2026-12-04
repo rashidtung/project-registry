@@ -1,3 +1,3 @@
 # shams-zoho-mail — References
 
-OneDrive folder: `Desktop/Shams-Zoho-Mail-Connector`
+OneDrive folder: `SI/Office/Shams-Zoho-Mail-Connector`

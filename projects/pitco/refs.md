@@ -1,3 +1,3 @@
 # pitco — References
 
-OneDrive folder: `SPL Office Work/PITCO`
+OneDrive folder: `SI/Office/PITCO`

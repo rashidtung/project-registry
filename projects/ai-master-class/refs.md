@@ -1,3 +1,3 @@
 # ai-master-class — References
 
-OneDrive folder: `SPL Office Work/AI Master Class`
+OneDrive folder: `SI/Personal/AI Master Class`

@@ -1,11 +1,19 @@
 # SI migration plan
 
 Last updated: 2026-12-04 [claude]
-Status: APPROVED by owner 2026-12-04 — moves 1–9 scheduled for 17:00 PKT the same day. Rows 10–12 stay in place until the owner chooses SI/Personal or iCloud.
+Status: EXECUTED 2026-12-04 ~16:57 PKT from the office PC, except as noted below.
 
 Decision (owner, 2026-12-04): all projects move under one `SI` root on OneDrive; iCloud holds only projects the owner pins there.
 
-## Proposed moves (paths relative to the OneDrive root)
+## Result
+
+- Moved as planned: rows 2–9, and every item of `SPL Office Work` except one.
+- Row 1 ran item by item instead of as one folder move, because `SPL Office Work/EMAIL for LLM` was locked by a running process. That folder is still at `SPL Office Work/EMAIL for LLM`; move it to `SI/Office/EMAIL for LLM` once whatever holds it is closed, then remove the empty `SPL Office Work` folder.
+- Rows 10–12 not moved: owner has not yet chosen SI/Personal or iCloud.
+- Old paths still written inside project packs (not edited; review per project): `SI/Office/Coca Cola Fsd 2.4MW` (AGENTS.md, CURRENT_HANDOVER.md, SHARED_LEARNINGS.md and older copies), `SI/Office/PITCO PARCO` (DOCUMENT_REGISTER.md, OPEN_ACTIONS.md, PROJECT_CONTEXT.md), `SI/Office/PROJECT_HANDOVER_REGISTRY.md`, `SI/Office/PROJECT_INDEX.md`.
+- Still to do by hand on both machines: re-point Claude and Codex project shortcuts to the new folders.
+
+## Planned moves (paths relative to the OneDrive root)
 
 | # | From | To | Note |
 |---|---|---|---|

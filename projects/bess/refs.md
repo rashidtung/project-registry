@@ -1,3 +1,3 @@
 # bess — References
 
-OneDrive folder: `SPL Office Work/BESS`
+OneDrive folder: `SI/Office/BESS`

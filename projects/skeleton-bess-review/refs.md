@@ -1,3 +1,3 @@
 # skeleton-bess-review — References
 
-OneDrive folder: `Documents/Technical Reviews/Skeleton BESS`
+OneDrive folder: `SI/Office/Skeleton BESS`

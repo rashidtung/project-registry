@@ -1,3 +1,3 @@
 # bufc-korangi-bess — References
 
-OneDrive folder: `Documents/Open Brain/BUFC Korangi BESS Study`
+OneDrive folder: `SI/Office/BUFC Korangi BESS Study`

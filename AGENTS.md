@@ -9,7 +9,7 @@ This repository is the single master index of Rashid's projects. It applies equa
   - Office PC: `D:\OneDrive`
   - Mac: `~/OneDrive` (Finder shows it as `OneDrive`)
 - `SI` marks everything Rashid works on with AI tools. If the storage provider changes, the whole `SI` folder moves as one unit and only the root paths above change. Never create a project folder on OneDrive outside `SI`.
-- Migration into `SI` is approved and scheduled for 2026-12-04 17:00 PKT (plan: `docs/SI_MIGRATION_PLAN.md`). A row whose path does not yet start with `SI/` has not moved; use the path as written and do not move it yourself.
+- Migration into `SI` ran on 2026-12-04 (record: `docs/SI_MIGRATION_PLAN.md`). A row whose path does not start with `SI/` has not moved yet; use the path as written and do not move it yourself.
 - iCloud Drive holds only projects the owner has pinned there (personal material). Their `Files location` is written `iCloud: <path>`, relative to the iCloud Drive root. A pinned project stays on iCloud permanently: no `SI` folder, never moved or copied to another drive. If iCloud Drive is not available on the machine in use, say so and stop; do not work on a copy elsewhere.
 - A project lives on exactly one drive. Never keep working copies of the same project on both.
 - Registry clone on the Mac: `~/dev/project-registry`. When an instruction names a Windows path (`C:\Users\rashid.iqbal\...`, `D:\OneDrive\...`), use the equivalent location on the Mac.
@@ -85,7 +85,7 @@ Chats have no reliable end. Update the status location and INDEX.md:
 Claude projects and Codex projects are shortcuts only. A project exists when it has a row in INDEX.md, and it is closed when that row says Closed. Never treat an app's project list as authoritative.
 
 - **Register** ("register project X at <folder>"): confirm the folder exists; assign a permanent ID; add the INDEX.md row under Office or Personal; create `projects/<id>/` from `_template` unless the folder already has a context pack; commit. Then tell the user the shortcuts to create: a Claude project named `<id>` from the folder, and a Codex project for the same folder.
-- **Close** ("close project X"): set Status to Closed with today's date and a one-line closing note in the status location; commit. Ask before moving the folder to `SPL Office Work/99 Archive` (Office) or an archive folder chosen by the user (Personal); never delete. Then tell the user which Claude and Codex entries to remove.
+- **Close** ("close project X"): set Status to Closed with today's date and a one-line closing note in the status location; commit. Ask before moving the folder to `SI/Office/99 Archive` (Office) or an archive folder chosen by the user (Personal); never delete. Then tell the user which Claude and Codex entries to remove.
 - **Guard**: at session start, if the working folder is not in INDEX.md, or its row is Closed, warn the user before doing any work and offer to register or reopen it.
 - **Tidy** ("tidy my projects"): compare INDEX.md with the folders on disk and report, in one short table: rows whose folder is missing; Active rows with no update in 30 days; project-like folders not in the index; and Closed rows whose folder has not been archived. Change nothing without approval.
 
