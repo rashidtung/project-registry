@@ -3,6 +3,11 @@
 Last updated: 2026-12-04 [claude]
 
 
+## 2026-12-04 14:21 PKT checkpoint [claude]: child Usage page approved (build with the child view)
+
+- Rashid asked that the Usage detail be available to the child. Mockup: project files `child-view-mock-2026-12-03/usage-2026-12-04/` (pictures and `Child-usage-addendum-2026-12-04.md`). Same Usage page as the parent's, for the child's own PC only: no records switch, no Review button, no delay line. It now shows the computer use total and chat visits, which the 3 Dec child proposal had hidden.
+- Owner chose "Approve, build with child view" (4 Dec 14:21 PKT). Build waits for the release audit, together with the child window rebuild; the child projection over the local pipe carries computer activity days and apps only, which also closes the child pipe data-exposure finding. Needs a Windows release (owner approval at that time).
+
 ## 2026-12-04 12:15 PKT checkpoint [claude]: Usage page rebuilt from the catalogue (web UI 20261204.01 live)
 
 - Rashid asked why Today's top apps lost their minutes (his son noticed) and said Usage ("All apps & history") was off-template. Reason given: A46/A51 (app minutes and plan totals come from two PC records). He chose names only on Today (5b) after seeing the clash in a mockup, and approved the Usage mockup (4 Dec 11:04 PKT).
