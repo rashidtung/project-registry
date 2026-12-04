@@ -9,7 +9,7 @@ This repository is the single master index of Rashid's projects. It applies equa
   - Office PC: `D:\OneDrive`
   - Mac: `~/OneDrive` (Finder shows it as `OneDrive`)
 - `SI` marks everything Rashid works on with AI tools. If the storage provider changes, the whole `SI` folder moves as one unit and only the root paths above change. Never create a project folder on OneDrive outside `SI`.
-- Migration into `SI` is pending owner approval (plan: `docs/SI_MIGRATION_PLAN.md`). A row whose path does not yet start with `SI/` has not moved; use the path as written and do not move it yourself.
+- Migration into `SI` is approved and scheduled for 2026-12-04 17:00 PKT (plan: `docs/SI_MIGRATION_PLAN.md`). A row whose path does not yet start with `SI/` has not moved; use the path as written and do not move it yourself.
 - iCloud Drive holds only projects the owner has pinned there (personal material). Their `Files location` is written `iCloud: <path>`, relative to the iCloud Drive root. A pinned project stays on iCloud permanently: no `SI` folder, never moved or copied to another drive. If iCloud Drive is not available on the machine in use, say so and stop; do not work on a copy elsewhere.
 - A project lives on exactly one drive. Never keep working copies of the same project on both.
 - Registry clone on the Mac: `~/dev/project-registry`. When an instruction names a Windows path (`C:\Users\rashid.iqbal\...`, `D:\OneDrive\...`), use the equivalent location on the Mac.

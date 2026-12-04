@@ -1,7 +1,7 @@
 # SI migration plan
 
 Last updated: 2026-12-04 [claude]
-Status: PROPOSED — nothing has been moved. Owner approval required before any step.
+Status: APPROVED by owner 2026-12-04 — moves 1–9 scheduled for 17:00 PKT the same day. Rows 10–12 stay in place until the owner chooses SI/Personal or iCloud.
 
 Decision (owner, 2026-12-04): all projects move under one `SI` root on OneDrive; iCloud holds only projects the owner pins there.
 
