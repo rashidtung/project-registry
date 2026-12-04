@@ -4,6 +4,13 @@ Last updated: 2026-12-04 [claude]
 
 
 
+
+## 2026-12-04 14:35 PKT checkpoint [claude]: Android v1 scope decided (apps and websites); company Play account
+
+- Rashid: v1 needs full Windows parity, apps and websites (YouTube, TikTok, Instagram in app or browser), so Accessibility is in the first Play submission. Play account to be under a company.
+- Company route: D-U-N-S free from Dun & Bradstreet (up to 30 days), registration document matching the D-U-N-S name, representative ID, payments profile matching exactly, USD 25. The 12-tester closed test is stated for personal accounts only. Plan section 9 (project files android-app-2026-12-04/).
+- Waiting on Rashid: registered entity name for D-U-N-S, Muid's phone OS/model, spare test phone, mockup approval.
+
 ## 2026-12-04 14:30 PKT checkpoint [claude]: Android app plan and mockup proposed (no build yet)
 
 - Rashid asked to start the Android child app on Google Play, same look as Windows, rolled out fast.
