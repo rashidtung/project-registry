@@ -3,6 +3,13 @@
 Last updated: 2026-12-04 [claude]
 
 
+## 2026-12-04 12:15 PKT checkpoint [claude]: Usage page rebuilt from the catalogue (web UI 20261204.01 live)
+
+- Rashid asked why Today's top apps lost their minutes (his son noticed) and said Usage ("All apps & history") was off-template. Reason given: A46/A51 (app minutes and plan totals come from two PC records). He chose names only on Today (5b) after seeing the clash in a mockup, and approved the Usage mockup (4 Dec 11:04 PKT).
+- Built and live: tstop PR #184 (main 2282ec4), web UI 20261204.01, read back on soojha.com/tstop. Usage uses catalogue parts only (new day-bar rows), "1h 4m" minutes, one name for unlisted apps, no stale browser banner; delay line follows the dashboard's reporting judgement. New audit check D4.06; trust register T42-T45; audit CLEAN; Fable review found 8 issues, all fixed. M05 fixed.
+- New finding A58 (Activity records vs Today one-minute plan figure difference; pre-existing, undecided). The Usage change reaches the Windows parent window with the next Windows release.
+- Live family: the reporting PC's last report was 07:25 PKT; Chrome stopped and Edge never connected at that report.
+
 ## 2026-12-04 07:05 PKT checkpoint [claude]: alerts framework live (web .14)
 
 - The owner ran deploy-rules.sh (4 Dec). The alertAcks rule was checked live from his signed-in dashboard: deleting a key that does not exist is now allowed, where the old rules refused it. Nothing was changed.
