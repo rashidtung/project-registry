@@ -1,9 +1,22 @@
 # tstop — Tstop
 
-Last updated: 2026-12-04 [claude]
+Last updated: 2026-12-05 [claude]
 
 
 
+
+## 2026-12-05 10:55 PKT checkpoint [claude]: company and umbrella brand name chosen — Mufeedo
+
+- Rashid chose **Mufeedo** (from Arabic/Urdu *mufeed*, "useful") as the company and umbrella brand name. It replaces Soojha/soojha.com as the umbrella; Tstop stays a product name. Company to be registered as "Mufeedo (Private) Limited" (or SMC-Private) with SECP, then D-U-N-S, then the company Google Play account.
+- Checks on 5 Dec 2026: mufeedo.com free (Verisign RDAP, rechecked 10:55 PKT) and mufeedo.app free (Google Registry); SECP name search clear (Mufeed 1: Sitara Mufeed Enterprises; Mufid 0); USPTO MUFEEDO and MUFEED no results; Google Play no Mufeedo app (a few "Mufeed" Arabic-learning apps); no sanctions or negative association found. WIPO search did not complete; Pakistan IPO not searched online.
+- Risks: mufeed.com is owned by Mufeed Company (Saudi listed events firm); mofeedo.com and mufido.com are held by others, and mofeed.com redirects to a scam page, so the name should always be shown written. Nothing bought or registered by Claude.
+- Shortlist and every round of checks: project files brand-naming/Tstop-brand-name-shortlist-2026-11-26.md.
+
+### Open actions (naming)
+1. Owner: register mufeedo.com and mufeedo.app today (standard price).
+2. Owner: SECP name reservation and incorporation of Mufeedo (Private) Limited.
+3. Owner: D-U-N-S application with the exact SECP legal name and address; then Google Play company account with the same name and address on the payments profile.
+4. Lawyer: WIPO Global Brand Database and Pakistan IPO trademark search before filing a trademark.
 
 ## 2026-12-04 22:05 PKT checkpoint [claude]: Muid's old plan restored; A64 rule saves refused since 3 Dec (web fix live, rules deploy pending); first-install film
 
