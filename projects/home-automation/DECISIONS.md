@@ -5,3 +5,5 @@
 | 2026-12-06 | Build the app by coding directly on the Mac; no Firebase. Runtime fully local: SolarPulse serves the app on the home WiFi | Firebase Studio closed to new workspaces 2026-06-22 and shuts down 2027-03-22; cloud hosting conflicts with the LAN-only, low-latency goal. Rashid chose this option |
 | 2026-12-06 | Project ID `home-automation`; code in private GitHub repo `rashidtung/home-automation` | Rashid's instruction; registry rule that code lives in GitHub |
 | 2026-12-06 | Add a TV-lounge wall touch panel as a household HMI (view open to all, limited control scope) | Rashid's requirement |
+| 2026-12-06 | Deploy server changes and the app together (no interim restart) | Rashid's choice |
+| 2026-12-06 | Design: Control room look (dark, technical) on phones; Calm home look (plain words, light by day, dim at night) on the lounge wall panel | Rashid's choice from three directions |
