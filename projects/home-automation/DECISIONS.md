@@ -15,3 +15,6 @@
 ## 2026-12-06 — Air conditioning tab [claude]
 - Rashid asked for an Air conditioning tab. Added as tab 4 (#/aircon). The 5 Gree units are not on the LAN, so each shows "Not connected" until SolarPulse publishes `aircon.units` in /status.
 - Path to connect: Gree+ app WiFi binding, fixed IPs, one-time local bind (Gree local UDP protocol, e.g. greeclimate), read inside the single 60 s SolarPulse poll. No AC control without Rashid's OK.
+
+## 2026-12-06 — Heater: tubes first [claude]
+- Rashid: the geyser is an evacuated-tube solar unit; sun heats it directly. Chose 'Tubes first, late top-up': no element before 14:00; 14:00-15:30 element top-up to 50 °C on solar surplus only if measured tube rise won't reach 50 °C by 16:30; stop on first reading of grid import or battery draw.
