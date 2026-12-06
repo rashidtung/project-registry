@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-06 11:30 PKT [claude]
 
-> 2026-12-06 11:47 PKT: SolarPulse restarted 11:46 on 19bffaa (tubes-first heater rule, Settings WiFi device search, Dashboard meter card). Healthy, no errors; meter totals import 6597.9 / export 2258.7 kWh. Backups *.bak-2026-12-06-settings / -tubes kept for rollback.
+> 2026-12-06 12:35 PKT: Heater safety fixes live 12:31 (cd076be): grid carries non-solar heats (guard raises on-grid min SoC to current SoC, releases after; approved by Rashid), element off after 5 min missing inverter data, stop writes unthrottled/unbudgeted, lost off-write not a hand press. Backups *.bak-2026-12-06-safety. Editable tariff rates in Settings (work/tariff.json) + billing window 21st-20th on Dashboard (17b534f) deploying. Mon 05:00 = first heater-hold run.
 
 ## Current state
 
@@ -28,6 +28,8 @@ Last updated: 2026-12-06 11:30 PKT [claude]
 | 9 | Installable Mac app (DMG): Swift WKWebView + menu-bar shell | Claude | | Built 2026-12-06: ~/dev/home-automation/macos/dist/Home-0.1.0.dmg; Rashid to install and test. Unsigned (right-click Open first time), this Mac only |
 | 11 | Settings: WiFi device search + Dashboard meter card | Claude/Rashid | | Live 2026-12-06 11:46 |
 | 12 | Heater 'tubes first' rule (no element before 14:00; 14:00-15:30 top-up to 50 °C only if tube rise won't reach it by 16:30; stop on first grid/battery draw) | Claude/Rashid | | Approved 2026-12-06, live 2026-12-06 11:46 (backup geyser_logic.py.bak-2026-12-06-tubes) |
+| 13 | Review safety fixes 1,2,5,10 | Claude | | Live 2026-12-06 12:31 |
+| 14 | Peak/off-peak rates from Rashid -> Settings › Electricity rates | Rashid | | Open |
 | 10 | Air conditioning tab (5 Gree units) | Claude | | Tab built 2026-12-06 (not-connected state). Next: Rashid binds units to home WiFi in Gree+ app, fixed IPs, names rooms; then local read in the 60 s poll; control only after Rashid's OK |
 | 7 | Give weekend hot-water times (placeholders in use) | Rashid | | Open |
 | 8 | Verify first live weekday morning heater run (Mon 2026-12-07 05:00) and first solar-surplus run | Claude/Rashid | 2026-12-07 | Open |

@@ -18,3 +18,6 @@
 
 ## 2026-12-06 — Heater: tubes first [claude]
 - Rashid: the geyser is an evacuated-tube solar unit; sun heats it directly. Chose 'Tubes first, late top-up': no element before 14:00; 14:00-15:30 element top-up to 50 °C on solar surplus only if measured tube rise won't reach 50 °C by 16:30; stop on first reading of grid import or battery draw.
+
+## 2026-12-06 — Grid carries the element [claude]
+- Rashid: no battery for the water-heater element. Approved new automatic inverter write: before morning/floor/manual heats the discharge guard sets on-grid min SoC (battery_discharge_depth) to current SoC; releases to 50% after. Not for the afternoon solar top-up. Off-grid never. Release exempt from the 24/day budget. Plus review fixes 1, 2, 5.
