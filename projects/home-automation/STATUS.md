@@ -2,6 +2,8 @@
 
 Last updated: 2026-12-06 [claude]
 
+> 2026-12-06 11:10 PKT: SolarPulse restarted on the new code at 10:12 PKT (listening 0.0.0.0:8787, poll loop and heater logic running, no new errors). One app with Tstop tabs on top (Dashboard, Solar, Heating) is live in web/. Next: measure Mac load; Rashid to approve the DMG approach.
+
 ## Current state
 
 - Home automation for Rashid's house, built on SolarPulse, the Python service on the MacBook (`~/.solarpulse-monitor`, launchd `com.rashidiqbal.goodwe-mobile-alerts`). SolarPulse reads the GoodWe GW12K-ET inverter and the Tuya solar water-heater controller over the LAN every 60 s, runs the battery discharge guard and the water-heater logic (live since 2026-12-06 08:27 PKT), and sends Pushover alerts.
@@ -22,7 +24,8 @@ Last updated: 2026-12-06 [claude]
 | 6a | Phone Now screen (Control room look) + lounge wall panel (Calm home look) + pairing page | Claude | | Built on branch `claude/lan-server` (app/ source, solarpulse/web/ build); checked against sample data |
 | 6b | Deploy server + app together to the Mac and restart SolarPulse | Claude/Rashid | | Files swapped in 2026-12-06 10:10 PKT (backup `bridge/solar_bridge.py.bak-2026-12-06-lan`; tests pass on the Mac venv). Restart awaits Rashid running `launchctl kickstart -k gui/$(id -u)/com.rashidiqbal.goodwe-mobile-alerts` (Mac permission check blocked Claude) |
 | 6d | Tabs (Home, Solar, Heating) built and copied into ~/.solarpulse-monitor/web (live after the restart) | Claude | | Done 2026-12-06 |
-| 6c | Pair phones and the wall panel via http://localhost:8787/pair on the Mac; allow Python incoming connections if macOS asks (firewall is on) | Rashid | | Open |
+| 6c | Pair devices via http://localhost:8787/pair on the Mac; allow Python incoming connections if macOS asks (firewall is on) | Rashid | | Open |
+| 9 | Installable Mac app (DMG): Swift WKWebView + menu-bar shell | Claude | | Proposed, awaiting approval |
 | 7 | Give weekend hot-water times (placeholders in use) | Rashid | | Open |
 | 8 | Verify first live weekday morning heater run (Mon 2026-12-07 05:00) and first solar-surplus run | Claude/Rashid | 2026-12-07 | Open |
 

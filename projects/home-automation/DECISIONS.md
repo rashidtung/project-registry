@@ -9,3 +9,5 @@
 | 2026-12-06 | Design: Control room look (dark, technical) on phones; Calm home look (plain words, light by day, dim at night) on the lounge wall panel | Rashid's choice from three directions |
 | 2026-12-06 | App restyled on the Tstop template (tokens, Inter, cards, tiles, buttons from rashidtung/tstop tstop-components.css), replacing the Control room / Calm home looks | Rashid: "use the template I finalized for Tstop" |
 | 2026-12-06 | Phone app is tabbed like Tstop: Home (common dashboard), Solar, Heating; each future system gets its own tab. Lounge panel stays the dashboard view | Rashid's instruction |
+| 2026-12-06 | Focus on ONE app first: Tstop tabs along the top (Dashboard, then a tab per system); phone and lounge-panel variants later | Rashid |
+| 2026-12-06 | End state: installable Mac app (DMG). Recommended: native Swift WKWebView + menu-bar shell over SolarPulse; Electron rejected for load | Rashid's goal; Claude's recommendation, not yet approved |
