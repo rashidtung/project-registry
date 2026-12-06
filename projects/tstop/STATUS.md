@@ -1,9 +1,18 @@
 # tstop — Tstop
 
-Last updated: 2026-12-04 [claude]
+Last updated: 2026-12-06 [claude]
 
 
 
+
+## 2026-12-06 10:25 PKT checkpoint [claude]: Halspot rebrand built and held; cutover plan
+
+- Owner asked to revise the soojha.com site to the new company name Halspot (Tstop stays the product). Legal name not printed until SECP approves.
+- Inventory done (repo + live DNS): soojha.com is Firebase Hosting site `tstop` (DNS only, no email); halspot.com is on the same Cloudflare account with no records. Installed PCs call the functions host directly, so they keep working; soojha.com is only in two parent links.
+- tstop PR #193 (draft, held): website, sign-in, pairing and QR text and hosts to Halspot / halspot.com; functions allow halspot.com (soojha.com kept); Windows links and installer Publisher for 0.1.25. Text only, no look change. Tests pass (470 + 56).
+- Recommendation: land before the 0.1.25 RC (13 Dec), domain live by 10 Dec; if owner steps miss 11 Dec, 0.1.25 ships fully as Soojha (no half rename).
+- Plan: project files halspot-rebrand-2026-12-06/ (copy OneDrive SI/Personal/Tstop/halspot-rebrand-2026-12-06).
+- Waiting on owner: approve website wording; Firebase custom domain halspot.com + Cloudflare records (grey cloud); Auth authorised domains; OAuth client redirect URI; functions deploy with the new origins (fold into next combined script); then soojha.com set to redirect.
 
 ## 2026-12-04 22:05 PKT checkpoint [claude]: Muid's old plan restored; A64 rule saves refused since 3 Dec (web fix live, rules deploy pending); first-install film
 
