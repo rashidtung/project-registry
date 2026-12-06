@@ -20,7 +20,8 @@ Last updated: 2026-12-06 [claude]
 | 5 | Put SolarPulse code under git in the repo (exclude `work/` data, `pushover.env`, Tuya keys) | Claude | | Done 2026-12-06 (main) |
 | 6 | Phase 1: LAN bind + subnet check, owner/panel tokens, static serving, `/events` live updates | Claude | | Built on branch `claude/lan-server`, 48 new tests pass |
 | 6a | Phone Now screen (Control room look) + lounge wall panel (Calm home look) + pairing page | Claude | | Built on branch `claude/lan-server` (app/ source, solarpulse/web/ build); checked against sample data |
-| 6b | Deploy server + app together to the Mac and restart SolarPulse | Claude | | Awaiting Rashid's go (decided 2026-12-06: one deploy, not two) |
+| 6b | Deploy server + app together to the Mac and restart SolarPulse | Claude/Rashid | | Files swapped in 2026-12-06 10:10 PKT (backup `bridge/solar_bridge.py.bak-2026-12-06-lan`; tests pass on the Mac venv). Restart awaits Rashid running `launchctl kickstart -k gui/$(id -u)/com.rashidiqbal.goodwe-mobile-alerts` (Mac permission check blocked Claude) |
+| 6c | Pair phones and the wall panel via http://localhost:8787/pair on the Mac; allow Python incoming connections if macOS asks (firewall is on) | Rashid | | Open |
 | 7 | Give weekend hot-water times (placeholders in use) | Rashid | | Open |
 | 8 | Verify first live weekday morning heater run (Mon 2026-12-07 05:00) and first solar-surplus run | Claude/Rashid | 2026-12-07 | Open |
 

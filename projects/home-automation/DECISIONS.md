@@ -7,3 +7,4 @@
 | 2026-12-06 | Add a TV-lounge wall touch panel as a household HMI (view open to all, limited control scope) | Rashid's requirement |
 | 2026-12-06 | Deploy server changes and the app together (no interim restart) | Rashid's choice |
 | 2026-12-06 | Design: Control room look (dark, technical) on phones; Calm home look (plain words, light by day, dim at night) on the lounge wall panel | Rashid's choice from three directions |
+| 2026-12-06 | App restyled on the Tstop template (tokens, Inter, cards, tiles, buttons from rashidtung/tstop tstop-components.css), replacing the Control room / Calm home looks | Rashid: "use the template I finalized for Tstop" |
