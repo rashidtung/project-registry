@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-06 11:30 PKT [claude]
 
-> 2026-12-06 12:35 PKT: Heater safety fixes live 12:31 (cd076be): grid carries non-solar heats (guard raises on-grid min SoC to current SoC, releases after; approved by Rashid), element off after 5 min missing inverter data, stop writes unthrottled/unbudgeted, lost off-write not a hand press. Backups *.bak-2026-12-06-safety. Editable tariff rates in Settings (work/tariff.json) + billing window 21st-20th on Dashboard (17b534f) deploying. Mon 05:00 = first heater-hold run.
+> 2026-12-06 12:45 PKT: Live since 12:39 (af55f96): Boost/Cancel immediate; viewer-driven 10 s light inverter reads while Dashboard/Solar visible (ONE-DAY TRIAL from 6 Dec: review drop stats in /status polling + daily log line on 7 Dec; auto-stops on 3/20 failures; rollback echo off > work/fast_poll_mode); utility meter registers estimated from Sep 2026 bill (work/meter_baseline.json overrides). Rates from Sep bill saved (MDI 3.6304). Heater safety fixes live 12:31. Pending small fix 5b0... (state swap keeps heater/polling blocks) committed, deploy at next restart.
 
 ## Current state
 
@@ -29,7 +29,8 @@ Last updated: 2026-12-06 11:30 PKT [claude]
 | 11 | Settings: WiFi device search + Dashboard meter card | Claude/Rashid | | Live 2026-12-06 11:46 |
 | 12 | Heater 'tubes first' rule (no element before 14:00; 14:00-15:30 top-up to 50 °C only if tube rise won't reach it by 16:30; stop on first grid/battery draw) | Claude/Rashid | | Approved 2026-12-06, live 2026-12-06 11:46 (backup geyser_logic.py.bak-2026-12-06-tubes) |
 | 13 | Review safety fixes 1,2,5,10 | Claude | | Live 2026-12-06 12:31 |
-| 14 | Peak/off-peak rates from Rashid -> Settings › Electricity rates | Rashid | | Open |
+| 14 | Rates from Sep 2026 bill | Claude | | Done 2026-12-06 (MDI 3.6304; FPA/QTR adj vary monthly, not modelled) |
+| 15 | Fast-read trial review (drops at 10 s vs 60 s) | Claude/Rashid | 2026-12-07 | Open |
 | 10 | Air conditioning tab (5 Gree units) | Claude | | Tab built 2026-12-06 (not-connected state). Next: Rashid binds units to home WiFi in Gree+ app, fixed IPs, names rooms; then local read in the 60 s poll; control only after Rashid's OK |
 | 7 | Give weekend hot-water times (placeholders in use) | Rashid | | Open |
 | 8 | Verify first live weekday morning heater run (Mon 2026-12-07 05:00) and first solar-surplus run | Claude/Rashid | 2026-12-07 | Open |
