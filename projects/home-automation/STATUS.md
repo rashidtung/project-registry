@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-06 18:40 PKT [claude]
+Last updated: 2026-12-06 19:15 PKT [claude]
+
+> 2026-12-06 19:15 PKT: r28 (f7065a9) self-installed unattended 19:03 (34 s). Rashid: no siren, plain notification; grid watch every 30 s (his choice), 10 s only while a phone screen is open (~2 reads/min, 0 failures). Mac window gives desktop grid notice (needs his Allow) and opens at login.
 
 > 2026-12-06 18:40 PKT: r25 live (self-installed 18:35): 10 s grid watch (Rashid's choice) + siren push retried until sent (internet drops in power cuts: 2 of 7 outages lost on 6 Dec); alarms banner + 24 h list; boost 40-60°C; one-glance Dashboard; UI text to Rashid's writing rules. r26 (window at login) released. FileVault on: after restart, log in once. Open: router on backup circuit?
 
