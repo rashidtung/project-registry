@@ -14,14 +14,15 @@ Last updated: 2026-12-06 [claude]
 | # | Action | Owner | Due | Status |
 |---|---|---|---|---|
 | 1 | Approve the app plan (architecture, Now screen, wall panel, control protection) | Rashid | | Open |
-| 2 | Create private GitHub repo `rashidtung/home-automation` (Claude's session cannot create repos) | Rashid | | Open |
-| 3 | Grant Claude folder access to `~/.solarpulse-monitor` and OneDrive `SI/Personal` | Rashid | | Open |
+| 2 | Create private GitHub repo `rashidtung/home-automation` | Rashid | | Done 2026-12-06 |
+| 3 | Grant Claude folder access to `~/.solarpulse-monitor` (done) and OneDrive `SI/Personal` (open) | Rashid | | Partly done |
 | 4 | Create OneDrive folder `SI/Personal/Home Automation`; save plan copy there | Claude | | Blocked by 3 |
-| 5 | Put SolarPulse code under git in the repo (exclude `work/` data, `pushover.env`, Tuya keys) | Claude | | Blocked by 2, 3 |
-| 6 | Phase 1: LAN bind + subnet check, owner/panel tokens, static serving, `/events` live updates | Claude | | Not started |
+| 5 | Put SolarPulse code under git in the repo (exclude `work/` data, `pushover.env`, Tuya keys) | Claude | | Done 2026-12-06 (main) |
+| 6 | Phase 1: LAN bind + subnet check, owner/panel tokens, static serving, `/events` live updates | Claude | | Built on branch `claude/lan-server`, 48 new tests pass; staged at `~/.solarpulse-monitor/next/`; deploy awaits Rashid's go |
 | 7 | Give weekend hot-water times (placeholders in use) | Rashid | | Open |
 | 8 | Verify first live weekday morning heater run (Mon 2026-12-07 05:00) and first solar-surplus run | Claude/Rashid | 2026-12-07 | Open |
 
 ## Blockers
 
-- Folder access to the Mac and repo creation (actions 2, 3).
+- Phase 1 deploy (restart of the live service, LAN port opened) awaits Rashid's go.
+- OneDrive `SI/Personal` folder access (action 4).
