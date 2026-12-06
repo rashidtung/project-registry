@@ -25,7 +25,7 @@ Last updated: 2026-12-06 [claude]
 | 6b | Deploy server + app together to the Mac and restart SolarPulse | Claude/Rashid | | Files swapped in 2026-12-06 10:10 PKT (backup `bridge/solar_bridge.py.bak-2026-12-06-lan`; tests pass on the Mac venv). Restart awaits Rashid running `launchctl kickstart -k gui/$(id -u)/com.rashidiqbal.goodwe-mobile-alerts` (Mac permission check blocked Claude) |
 | 6d | Tabs (Home, Solar, Heating) built and copied into ~/.solarpulse-monitor/web (live after the restart) | Claude | | Done 2026-12-06 |
 | 6c | Pair devices via http://localhost:8787/pair on the Mac; allow Python incoming connections if macOS asks (firewall is on) | Rashid | | Open |
-| 9 | Installable Mac app (DMG): Swift WKWebView + menu-bar shell | Claude | | Proposed, awaiting approval |
+| 9 | Installable Mac app (DMG): Swift WKWebView + menu-bar shell | Claude | | Approved 2026-12-06; building |
 | 7 | Give weekend hot-water times (placeholders in use) | Rashid | | Open |
 | 8 | Verify first live weekday morning heater run (Mon 2026-12-07 05:00) and first solar-surplus run | Claude/Rashid | 2026-12-07 | Open |
 
