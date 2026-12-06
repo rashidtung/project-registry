@@ -1,9 +1,35 @@
 # tstop — Tstop
 
-Last updated: 2026-12-04 [claude]
+Last updated: 2026-12-06 [claude]
 
 
 
+
+## 2026-12-06 09:00 PKT checkpoint [claude]: company and umbrella brand name changed — Halspot (supersedes Mufeedo)
+
+- Rashid chose **Halspot** ("lets go with halspot", 6 Dec 08:56 PKT). *Hal* (حل, हल) = solution in Urdu, Arabic and Hindi; "the place for solutions". Two syllables, plain spelling. Company to be "Halspot (Private) Limited" (or SMC-Private). Supersedes the 5 Dec Mufeedo decision; Tstop stays a product name.
+- Checks on 6 Dec 2026: halspot.com free (Verisign RDAP, rechecked 08:56 PKT) and halspot.app free (Google Registry); SECP name search clear (Halspot, Hal Spot); USPTO HALSPOT no results; Google Play no results. Readings: no negative reading found; Hindi हल also means plough (harmless); bare "HAL" evokes HAL 9000 / Hindustan Aeronautics but the compound reads as one word. WIPO and Pakistan IPO not searched.
+- Rejected on the way (6 Dec): Soojkit (sooj = swelling), Faizkit, Fazekit (fazekit.com taken), Halkit (halkit.com held at Namecheap to 2031, not for sale). Alternative noted: Halkits (.com free, SECP clear).
+- Nothing bought or registered by Claude. Shortlist: project files brand-naming/Tstop-brand-name-shortlist-2026-11-26.md.
+
+### Open actions (naming) — replace the 5 Dec list
+1. DONE 6 Dec 2026: halspot.com registered at Cloudflare Registrar (owner account, Active, auto-renew on, expires 6 Dec 2027). halspot.app not registered (optional).
+2. Owner: SECP name reservation and incorporation of Halspot (Private) Limited; Claude drafts once owner answers: shareholders/SMC, directors, registered address, authorised capital, business line, eServices email and mobile.
+3. Owner: D-U-N-S with the exact SECP legal name and address; then Google Play company account with the same name and address.
+4. Lawyer: WIPO Global Brand Database and Pakistan IPO trademark search before filing.
+
+## 2026-12-05 10:55 PKT checkpoint [claude]: company and umbrella brand name chosen — Mufeedo (SUPERSEDED 6 Dec by Halspot)
+
+- Rashid chose **Mufeedo** (from Arabic/Urdu *mufeed*, "useful") as the company and umbrella brand name. It replaces Soojha/soojha.com as the umbrella; Tstop stays a product name. Company to be registered as "Mufeedo (Private) Limited" (or SMC-Private) with SECP, then D-U-N-S, then the company Google Play account.
+- Checks on 5 Dec 2026: mufeedo.com free (Verisign RDAP, rechecked 10:55 PKT) and mufeedo.app free (Google Registry); SECP name search clear (Mufeed 1: Sitara Mufeed Enterprises; Mufid 0); USPTO MUFEEDO and MUFEED no results; Google Play no Mufeedo app (a few "Mufeed" Arabic-learning apps); no sanctions or negative association found. WIPO search did not complete; Pakistan IPO not searched online.
+- Risks: mufeed.com is owned by Mufeed Company (Saudi listed events firm); mofeedo.com and mufido.com are held by others, and mofeed.com redirects to a scam page, so the name should always be shown written. Nothing bought or registered by Claude.
+- Shortlist and every round of checks: project files brand-naming/Tstop-brand-name-shortlist-2026-11-26.md.
+
+### Open actions (naming)
+1. Owner: register mufeedo.com and mufeedo.app today (standard price).
+2. Owner: SECP name reservation and incorporation of Mufeedo (Private) Limited.
+3. Owner: D-U-N-S application with the exact SECP legal name and address; then Google Play company account with the same name and address on the payments profile.
+4. Lawyer: WIPO Global Brand Database and Pakistan IPO trademark search before filing a trademark.
 
 ## 2026-12-04 22:05 PKT checkpoint [claude]: Muid's old plan restored; A64 rule saves refused since 3 Dec (web fix live, rules deploy pending); first-install film
 
