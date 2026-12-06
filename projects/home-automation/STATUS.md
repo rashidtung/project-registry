@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-06 18:25 PKT [claude]
+Last updated: 2026-12-06 18:40 PKT [claude]
+
+> 2026-12-06 18:40 PKT: r25 live (self-installed 18:35): 10 s grid watch (Rashid's choice) + siren push retried until sent (internet drops in power cuts: 2 of 7 outages lost on 6 Dec); alarms banner + 24 h list; boost 40-60°C; one-glance Dashboard; UI text to Rashid's writing rules. r26 (window at login) released. FileVault on: after restart, log in once. Open: router on backup circuit?
 
 > 2026-12-06 18:25 PKT: First self-update proven: r24 (de349da, window crash fix) installed by the updater 18:23:21-18:23:52 PKT, healthy, r23 kept in work/updater/previous. Window app runs. Release process: push to branch `release`.
 
