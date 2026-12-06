@@ -1,9 +1,17 @@
 # tstop — Tstop
 
-Last updated: 2026-12-04 [claude]
+Last updated: 2026-12-06 [claude]
 
 
 
+
+## 2026-12-06 13:05 PKT checkpoint [claude]: Windows 0.1.25 install and pairing flow merged (not released); phone approval screens live (web 20261206.09)
+
+- tstop PR #196 merged (main 0613396): Setup screens 1, 2, 6, 8 native; Setup hands its exact place to the pairing window drawn by the child's own Tstop app (screens 3 and 5), QR inside Tstop. First-install film W7.02 to W7.05 all pass (pairing ready 24 s after Install, one window, no empty desktop); A63 ledger entries removed; change run CLEAN (72 pass, 0 out of date). Windows 0.1.25 is not released: owner approval at RC (13 Dec).
+- Found and fixed on the way: the built pairing page lagged its model (test now fails on a stale build); a hidden WebView2 gets no animation frames, so the window appeared only on its 25 s fallback; the film's QR check could read the Device ID before the QR.
+- tstop PR #197 (draft): phone screen 4 and dashboard screen 7 (approve.html): child chips, computer name, Start with (same rules as another computer / recommended plan / no limits) sent after the computer connects; web 20261206.09. Four deviations from the mockup sent to the owner for approval before publish (chips, family password field, "Device ID" sub line, progress checklist).
+- 13:05 PKT: owner approved the 0.1.25 film ("This is fine") and the four deviations (card "Approve and publish"). PR #197 merged (main cf64d9c, audit CLEAN 75 pass) and web 20261206.09 published; read back live on soojha.com/tstop, tstop.web.app and the dashboard host.
+- Waiting on owner: rules deploy (A64); functions deploy (A62); email invites (A60); exit criteria 15-16.
 
 ## 2026-12-04 22:05 PKT checkpoint [claude]: Muid's old plan restored; A64 rule saves refused since 3 Dec (web fix live, rules deploy pending); first-install film
 
