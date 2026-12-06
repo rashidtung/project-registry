@@ -34,7 +34,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 4 Dec 22:05 PKT: Muid's old plan restored on his new PC. A64 critical: dashboard rule saves refused since the 3 Dec rules deploy; web .08 workaround merged (PR #191), rules-only deploy needs owner approval. First-install film workflow shows the 0.1.23 jitter; approved install/pairing flow to be built into Windows 0.1.25, RC 13 Dec, go/no-go 17 Dec, invites ~18 Dec. Next: owner approval of rules deploy; install/pairing rebuild. | Code: GitHub `rashidtung/tstop`; review outputs: `SI/Personal/Tstop` | repo | 2026-12-04 [claude] |
+| tstop | Tstop | Software | Active | 6 Dec: SECP incorporation of Halspot (company for D-U-N-S and Play) started; guide and application text ready, nothing filed. Windows 0.1.25 install/pairing rebuild, RC 13 Dec, go/no-go 17 Dec, invites ~18 Dec. Next: Rashid's SECP details (SMC vs Pvt, nominee, address) and LEAP account; owner approval of A64 rules deploy | Code: GitHub `rashidtung/tstop`; review outputs: `SI/Personal/Tstop` | repo | 2026-12-06 [claude] |
 | tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `SI/Personal/Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
 | tung-time | Tung Time | Software | Active | TBD | `SI/Personal/Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SI/Personal/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |
