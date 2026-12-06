@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-06 18:20 PKT [claude]
+Last updated: 2026-12-06 18:25 PKT [claude]
+
+> 2026-12-06 18:25 PKT: First self-update proven: r24 (de349da, window crash fix) installed by the updater 18:23:21-18:23:52 PKT, healthy, r23 kept in work/updater/previous. Window app runs. Release process: push to branch `release`.
 
 > 2026-12-06 18:20 PKT: App renamed **Auto-Tung** (Rashid). Cutover done 18:17 PKT with Rashid's OK: /Applications/Auto-Tung.app (r23, 45dfd8a) carries service + screens + updater; launchd com.rashidiqbal.autotung.service replaces com.rashidiqbal.goodwe-mobile-alerts (old plist kept as .disabled; undo macos/rollback-to-solarpulse.sh); updater com.rashidiqbal.autotung.updater every 15 min installs pushes to branch `release` (tests, build, swap, 3-min health, auto-rollback; not 04:30-07:30, power cut, element on). Data unchanged in ~/.solarpulse-monitor/work. Window crashed on start (nil URL); fix r24 de349da released 18:19 as first auto-update test.
 
