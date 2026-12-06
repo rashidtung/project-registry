@@ -34,7 +34,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 
 | ID | Project | Type | Status | Next action | Files location | Context | Last updated |
 |---|---|---|---|---|---|---|---|
-| tstop | Tstop | Software | Active | 6 Dec: company/umbrella name changed to Halspot (supersedes Mufeedo; halspot.com and .app free; SECP and USPTO clear). Owner to register domains at Cloudflare, then SECP incorporation, D-U-N-S, company Play account. Earlier: A64 rules deploy needs owner approval; Windows 0.1.25 RC 13 Dec, invites ~18 Dec | Code: GitHub `rashidtung/tstop`; review outputs: `SI/Personal/Tstop` | repo | 2026-12-06 [claude] |
+| tstop | Tstop | Software | Active | 6 Dec: company/umbrella name changed to Halspot (supersedes Mufeedo; halspot.com and .app free; SECP and USPTO clear). halspot.com registered at Cloudflare 6 Dec. Next: SECP incorporation, D-U-N-S, company Play account. Earlier: A64 rules deploy needs owner approval; Windows 0.1.25 RC 13 Dec, invites ~18 Dec | Code: GitHub `rashidtung/tstop`; review outputs: `SI/Personal/Tstop` | repo | 2026-12-06 [claude] |
 | tung-taleem-portal | Tung Taleem Portal | Software | Active | TBD | `SI/Personal/Tung Taleem Portal` | OneDrive pack (AGENTS, README) | 2026-11-26 |
 | tung-time | Tung Time | Software | Active | TBD | `SI/Personal/Tung Time Final Package` | repo | 2026-11-26 |
 | manar | MANAR Projects | Consulting | Active | TBD | `SI/Personal/MANAR Projects` | OneDrive pack (AGENTS, PROJECT_CONTEXT) — variants to reconcile; conflict copies merged 2026-11-26, held in _conflict_copies_2026-11-26 | 2026-11-26 [claude] |

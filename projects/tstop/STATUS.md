@@ -13,7 +13,7 @@ Last updated: 2026-12-06 [claude]
 - Nothing bought or registered by Claude. Shortlist: project files brand-naming/Tstop-brand-name-shortlist-2026-11-26.md.
 
 ### Open actions (naming) — replace the 5 Dec list
-1. Owner: register halspot.com and halspot.app at Cloudflare Registrar (same account as soojha.com), standard price.
+1. DONE 6 Dec 2026: halspot.com registered at Cloudflare Registrar (owner account, Active, auto-renew on, expires 6 Dec 2027). halspot.app not registered (optional).
 2. Owner: SECP name reservation and incorporation of Halspot (Private) Limited; Claude drafts once owner answers: shareholders/SMC, directors, registered address, authorised capital, business line, eServices email and mobile.
 3. Owner: D-U-N-S with the exact SECP legal name and address; then Google Play company account with the same name and address.
 4. Lawyer: WIPO Global Brand Database and Pakistan IPO trademark search before filing.
