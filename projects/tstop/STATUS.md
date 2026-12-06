@@ -5,12 +5,13 @@ Last updated: 2026-12-06 [claude]
 
 
 
-## 2026-12-06 09:30 PKT checkpoint [claude]: SECP incorporation of Halspot started (guide ready, nothing filed)
+## 2026-12-06 09:30 PKT checkpoint [claude]: SECP incorporation of Halspot started; name reservation submitted and paid
 
 - Rashid asked to do the SECP registration now (company name Halspot chosen 6 Dec; halspot.com registered).
 - Guide and paste-ready application text prepared from SECP sources: project files secp-halspot-2026-12-06/ and OneDrive SI/Personal/Tstop/secp-halspot-2026-12-06/. Online fees per S.R.O. 1806(I)/2024: name reservation PKR 1,000; incorporation (capital up to PKR 100,000) PKR 5,500; NTN auto via FBR.
 - Recommended: Single Member Company "Halspot (SMC-Private) Limited", authorised capital PKR 100,000 (10,000 x PKR 10), real registered address from day one (must match D-U-N-S and Play exactly).
-- Waiting on Rashid: SMC vs private, nominee (relative) or directors, registered address, shares, then he creates his LEAP account and PIN, files and pays himself. Nothing submitted or paid.
+- Decided (Rashid 6 Dec): sole owner, SMC; nominee wife (Spouse); registered office 128-E, Model Town, Lahore.
+- 09:53 PKT: name reservation HALSPOT (SMC-PRIVATE) LIMITED submitted and paid by Rashid (Application ID 20261206_45280329; card charge PKR 1,244); SECP status "under review". Next: wife's LEAP account + PIN, then incorporation after approval (PKR 5,500).
 
 ## 2026-12-04 22:05 PKT checkpoint [claude]: Muid's old plan restored; A64 rule saves refused since 3 Dec (web fix live, rules deploy pending); first-install film
 
