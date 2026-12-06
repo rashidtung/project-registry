@@ -1,0 +1,27 @@
+# home-automation — Status
+
+Last updated: 2026-12-06 [claude]
+
+## Current state
+
+- Home automation for Rashid's house, built on SolarPulse, the Python service on the MacBook (`~/.solarpulse-monitor`, launchd `com.rashidiqbal.goodwe-mobile-alerts`). SolarPulse reads the GoodWe GW12K-ET inverter and the Tuya solar water-heater controller over the LAN every 60 s, runs the battery discharge guard and the water-heater logic (live since 2026-12-06 08:27 PKT), and sends Pushover alerts.
+- Home Assistant (`~/homeassistant-trial`) is a trial dashboard only and is to be replaced by Rashid's own app.
+- Next phase: a LAN-only web app served by SolarPulse for the phones and a wall-mounted touch panel (household HMI) in the TV lounge. Plan: Claude Doc "Home energy app: architecture and first-screen plan" (https://claude.ai/artifact/BdZkCFhAH738CMAB4HPBdM), awaiting Rashid's approval.
+- Standing rules (battery limits, single 60 s poller, Rashid's OK before manual inverter/heater writes, Tuya local keys never exposed) are in the SolarPulse brief; see refs.md.
+
+## Open actions
+
+| # | Action | Owner | Due | Status |
+|---|---|---|---|---|
+| 1 | Approve the app plan (architecture, Now screen, wall panel, control protection) | Rashid | | Open |
+| 2 | Create private GitHub repo `rashidtung/home-automation` (Claude's session cannot create repos) | Rashid | | Open |
+| 3 | Grant Claude folder access to `~/.solarpulse-monitor` and OneDrive `SI/Personal` | Rashid | | Open |
+| 4 | Create OneDrive folder `SI/Personal/Home Automation`; save plan copy there | Claude | | Blocked by 3 |
+| 5 | Put SolarPulse code under git in the repo (exclude `work/` data, `pushover.env`, Tuya keys) | Claude | | Blocked by 2, 3 |
+| 6 | Phase 1: LAN bind + subnet check, owner/panel tokens, static serving, `/events` live updates | Claude | | Not started |
+| 7 | Give weekend hot-water times (placeholders in use) | Rashid | | Open |
+| 8 | Verify first live weekday morning heater run (Mon 2026-12-07 05:00) and first solar-surplus run | Claude/Rashid | 2026-12-07 | Open |
+
+## Blockers
+
+- Folder access to the Mac and repo creation (actions 2, 3).
