@@ -21,3 +21,6 @@
 
 ## 2026-12-06 — Grid carries the element [claude]
 - Rashid: no battery for the water-heater element. Approved new automatic inverter write: before morning/floor/manual heats the discharge guard sets on-grid min SoC (battery_discharge_depth) to current SoC; releases to 50% after. Not for the afternoon solar top-up. Off-grid never. Release exempt from the 24/day budget. Plus review fixes 1, 2, 5.
+
+## 2026-12-06 — Export credit varies [claude]
+- Rashid: society (Model Town) credits exports at the off-peak rate but only the share absorbed inside Model Town (LESCO doesn't pay it for the rest); varies monthly, can't be modelled. Bill estimate now a range: full credit vs export_credit_share (default 71% = Sep 2026, 353/497), editable in Settings. Live 12:49 (d56d3dd).
