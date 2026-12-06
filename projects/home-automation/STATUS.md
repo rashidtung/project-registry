@@ -1,6 +1,20 @@
 # home-automation — Status
 
-Last updated: 2026-12-06 [claude]
+Last updated: 2026-12-06 19:15 PKT [claude]
+
+> 2026-12-06 19:15 PKT: r28 (f7065a9) self-installed unattended 19:03 (34 s). Rashid: no siren, plain notification; grid watch every 30 s (his choice), 10 s only while a phone screen is open (~2 reads/min, 0 failures). Mac window gives desktop grid notice (needs his Allow) and opens at login.
+
+> 2026-12-06 18:40 PKT: r25 live (self-installed 18:35): 10 s grid watch (Rashid's choice) + siren push retried until sent (internet drops in power cuts: 2 of 7 outages lost on 6 Dec); alarms banner + 24 h list; boost 40-60°C; one-glance Dashboard; UI text to Rashid's writing rules. r26 (window at login) released. FileVault on: after restart, log in once. Open: router on backup circuit?
+
+> 2026-12-06 18:25 PKT: First self-update proven: r24 (de349da, window crash fix) installed by the updater 18:23:21-18:23:52 PKT, healthy, r23 kept in work/updater/previous. Window app runs. Release process: push to branch `release`.
+
+> 2026-12-06 18:20 PKT: App renamed **Auto-Tung** (Rashid). Cutover done 18:17 PKT with Rashid's OK: /Applications/Auto-Tung.app (r23, 45dfd8a) carries service + screens + updater; launchd com.rashidiqbal.autotung.service replaces com.rashidiqbal.goodwe-mobile-alerts (old plist kept as .disabled; undo macos/rollback-to-solarpulse.sh); updater com.rashidiqbal.autotung.updater every 15 min installs pushes to branch `release` (tests, build, swap, 3-min health, auto-rollback; not 04:30-07:30, power cut, element on). Data unchanged in ~/.solarpulse-monitor/work. Window crashed on start (nil URL); fix r24 de349da released 18:19 as first auto-update test.
+
+> 2026-12-06 13:35 PKT: r22 live (383cbc8, restart 13:30, backups *.bak-2026-12-06-lastgood): screens keep last good readings + age when an inverter read fails (server lastGood in live snapshot, phone caches last snapshot), top-bar spinner while reconnecting/retrying, banner only after 5 min; Solar tab bought/sold from grid meter. Cause of dashes: fresh page loads (iOS background eviction, auto-reload on deploy), not inverter: 0 failed reads 6 Dec, 24 on 5 Dec.
+
+> 2026-12-06 13:15 PKT: App header shows revision + update time (r21 · 6 Dec 13:13, commit ce96b36, web-only deploy, backup web.bak-2026-12-06-rev). Open screens poll /build.json every 60 s and reload on a new revision. Rashid's iPhone paired as owner 13:14 PKT. Meter card shows only today + billing month (21st-20th), GoodWe analyzer only.
+
+> 2026-12-06 12:45 PKT: Live since 12:39 (af55f96): Boost/Cancel immediate; viewer-driven 10 s light inverter reads while Dashboard/Solar visible (ONE-DAY TRIAL from 6 Dec: review drop stats in /status polling + daily log line on 7 Dec; auto-stops on 3/20 failures; rollback echo off > work/fast_poll_mode); utility meter registers estimated from Sep 2026 bill (work/meter_baseline.json overrides). Rates from Sep bill saved (MDI 3.6304). Heater safety fixes live 12:31. Pending small fix 5b0... (state swap keeps heater/polling blocks) committed, deploy at next restart.
 
 ## Current state
 
@@ -20,7 +34,16 @@ Last updated: 2026-12-06 [claude]
 | 5 | Put SolarPulse code under git in the repo (exclude `work/` data, `pushover.env`, Tuya keys) | Claude | | Done 2026-12-06 (main) |
 | 6 | Phase 1: LAN bind + subnet check, owner/panel tokens, static serving, `/events` live updates | Claude | | Built on branch `claude/lan-server`, 48 new tests pass |
 | 6a | Phone Now screen (Control room look) + lounge wall panel (Calm home look) + pairing page | Claude | | Built on branch `claude/lan-server` (app/ source, solarpulse/web/ build); checked against sample data |
-| 6b | Deploy server + app together to the Mac and restart SolarPulse | Claude | | Awaiting Rashid's go (decided 2026-12-06: one deploy, not two) |
+| 6b | Deploy server + app together to the Mac and restart SolarPulse | Claude/Rashid | | Files swapped in 2026-12-06 10:10 PKT (backup `bridge/solar_bridge.py.bak-2026-12-06-lan`; tests pass on the Mac venv). Restart awaits Rashid running `launchctl kickstart -k gui/$(id -u)/com.rashidiqbal.goodwe-mobile-alerts` (Mac permission check blocked Claude) |
+| 6d | Tabs (Home, Solar, Heating) built and copied into ~/.solarpulse-monitor/web (live after the restart) | Claude | | Done 2026-12-06 |
+| 6c | Pair devices via http://localhost:8787/pair on the Mac; allow Python incoming connections if macOS asks (firewall is on) | Rashid | | Open |
+| 9 | Installable Mac app (DMG): Swift WKWebView + menu-bar shell | Claude | | Built 2026-12-06: ~/dev/home-automation/macos/dist/Home-0.1.0.dmg; Rashid to install and test. Unsigned (right-click Open first time), this Mac only |
+| 11 | Settings: WiFi device search + Dashboard meter card | Claude/Rashid | | Live 2026-12-06 11:46 |
+| 12 | Heater 'tubes first' rule (no element before 14:00; 14:00-15:30 top-up to 50 °C only if tube rise won't reach it by 16:30; stop on first grid/battery draw) | Claude/Rashid | | Approved 2026-12-06, live 2026-12-06 11:46 (backup geyser_logic.py.bak-2026-12-06-tubes) |
+| 13 | Review safety fixes 1,2,5,10 | Claude | | Live 2026-12-06 12:31 |
+| 14 | Rates from Sep 2026 bill | Claude | | Done 2026-12-06 (MDI 3.6304; FPA/QTR adj vary monthly, not modelled) |
+| 15 | Fast-read trial review (drops at 10 s vs 60 s) | Claude/Rashid | 2026-12-07 | Open |
+| 10 | Air conditioning tab (5 Gree units) | Claude | | Tab built 2026-12-06 (not-connected state). Next: Rashid binds units to home WiFi in Gree+ app, fixed IPs, names rooms; then local read in the 60 s poll; control only after Rashid's OK |
 | 7 | Give weekend hot-water times (placeholders in use) | Rashid | | Open |
 | 8 | Verify first live weekday morning heater run (Mon 2026-12-07 05:00) and first solar-surplus run | Claude/Rashid | 2026-12-07 | Open |
 

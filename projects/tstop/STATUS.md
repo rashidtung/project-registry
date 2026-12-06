@@ -1,9 +1,19 @@
 # tstop — Tstop
 
-Last updated: 2026-12-06 [claude]
+Last updated: 2026-12-07 [claude]
 
 
 
+
+## 2026-12-07 00:10 PKT checkpoint [claude]: halspot.com live; soojha.com redirects to it
+
+- Owner: "let make halspot live", and soojha.com is to be sold. Done in the owner's Mac Chrome: Firebase Hosting halspot.com connected (certificate live), www.halspot.com -> halspot.com; Cloudflare records DNS only; Auth authorised domain and OAuth client origin/redirect for halspot.com.
+- Functions allow halspot.com: combined deploy deploy-tstop-cf64d9c-b.sh run by the owner 6 Dec 22:34 PKT (privacy thread).
+- tstop PR #193 merged (409342e): site, sign-in, pairing, QR and Windows links (0.1.25) to Halspot / halspot.com; web published (run 47687390788, after the M09 day-boundary test fix PR #198).
+- tstop PR #199 merged (6213704): last soojha.com links on tools and download pages, CSP frame-src, new brand-links test; audit CLEAN (75 pass); web published (run 47688907132); read back live: 0 soojha on /, /tools, /download.
+- Firebase Hosting: soojha.com and www.soojha.com now redirect to halspot.com. Verified: soojha.com/tstop -> halspot.com/tstop; www.soojha.com/pair#device..code -> halspot.com/pair with the QR shown (path and hash kept). Installed 0.1.23/0.1.24 parent links keep working.
+- Sale of soojha.com: not before 0.1.25 is on both family PCs AND soojha.com is removed from Auth domains, OAuth client, functions origins (hard-coded list in index.js = code PR + functions deploy via the privacy thread), hosting and DNS. Earliest ~20 Dec (Cloudflare buyer); other registrar from 13 Jan 2027. Plan section 6.
+- Open: homepage wording "Hal means solution." awaiting owner OK.
 
 ## 2026-12-06 10:25 PKT checkpoint [claude]: Halspot rebrand built and held; cutover plan
 
@@ -13,6 +23,14 @@ Last updated: 2026-12-06 [claude]
 - Recommendation: land before the 0.1.25 RC (13 Dec), domain live by 10 Dec; if owner steps miss 11 Dec, 0.1.25 ships fully as Soojha (no half rename).
 - Plan: project files halspot-rebrand-2026-12-06/ (copy OneDrive SI/Personal/Tstop/halspot-rebrand-2026-12-06).
 - Waiting on owner: approve website wording; Firebase custom domain halspot.com + Cloudflare records (grey cloud); Auth authorised domains; OAuth client redirect URI; functions deploy with the new origins (fold into next combined script); then soojha.com set to redirect.
+
+## 2026-12-06 13:05 PKT checkpoint [claude]: Windows 0.1.25 install and pairing flow merged (not released); phone approval screens live (web 20261206.09)
+
+- tstop PR #196 merged (main 0613396): Setup screens 1, 2, 6, 8 native; Setup hands its exact place to the pairing window drawn by the child's own Tstop app (screens 3 and 5), QR inside Tstop. First-install film W7.02 to W7.05 all pass (pairing ready 24 s after Install, one window, no empty desktop); A63 ledger entries removed; change run CLEAN (72 pass, 0 out of date). Windows 0.1.25 is not released: owner approval at RC (13 Dec).
+- Found and fixed on the way: the built pairing page lagged its model (test now fails on a stale build); a hidden WebView2 gets no animation frames, so the window appeared only on its 25 s fallback; the film's QR check could read the Device ID before the QR.
+- tstop PR #197 (draft): phone screen 4 and dashboard screen 7 (approve.html): child chips, computer name, Start with (same rules as another computer / recommended plan / no limits) sent after the computer connects; web 20261206.09. Four deviations from the mockup sent to the owner for approval before publish (chips, family password field, "Device ID" sub line, progress checklist).
+- 13:05 PKT: owner approved the 0.1.25 film ("This is fine") and the four deviations (card "Approve and publish"). PR #197 merged (main cf64d9c, audit CLEAN 75 pass) and web 20261206.09 published; read back live on soojha.com/tstop, tstop.web.app and the dashboard host.
+- Waiting on owner: rules deploy (A64); functions deploy (A62); email invites (A60); exit criteria 15-16.
 
 ## 2026-12-04 22:05 PKT checkpoint [claude]: Muid's old plan restored; A64 rule saves refused since 3 Dec (web fix live, rules deploy pending); first-install film
 
