@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-06 13:15 PKT [claude]
+Last updated: 2026-12-06 13:35 PKT [claude]
+
+> 2026-12-06 13:35 PKT: r22 live (383cbc8, restart 13:30, backups *.bak-2026-12-06-lastgood): screens keep last good readings + age when an inverter read fails (server lastGood in live snapshot, phone caches last snapshot), top-bar spinner while reconnecting/retrying, banner only after 5 min; Solar tab bought/sold from grid meter. Cause of dashes: fresh page loads (iOS background eviction, auto-reload on deploy), not inverter: 0 failed reads 6 Dec, 24 on 5 Dec.
 
 > 2026-12-06 13:15 PKT: App header shows revision + update time (r21 · 6 Dec 13:13, commit ce96b36, web-only deploy, backup web.bak-2026-12-06-rev). Open screens poll /build.json every 60 s and reload on a new revision. Rashid's iPhone paired as owner 13:14 PKT. Meter card shows only today + billing month (21st-20th), GoodWe analyzer only.
 
