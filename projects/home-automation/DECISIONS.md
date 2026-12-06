@@ -11,3 +11,7 @@
 | 2026-12-06 | Phone app is tabbed like Tstop: Home (common dashboard), Solar, Heating; each future system gets its own tab. Lounge panel stays the dashboard view | Rashid's instruction |
 | 2026-12-06 | Focus on ONE app first: Tstop tabs along the top (Dashboard, then a tab per system); phone and lounge-panel variants later | Rashid |
 | 2026-12-06 | End state: installable Mac app (DMG). Recommended: native Swift WKWebView + menu-bar shell over SolarPulse; Electron rejected for load | Approved by Rashid 2026-12-06 11:07 PKT (Swift over Tauri/Electron) |
+
+## 2026-12-06 — Air conditioning tab [claude]
+- Rashid asked for an Air conditioning tab. Added as tab 4 (#/aircon). The 5 Gree units are not on the LAN, so each shows "Not connected" until SolarPulse publishes `aircon.units` in /status.
+- Path to connect: Gree+ app WiFi binding, fixed IPs, one-time local bind (Gree local UDP protocol, e.g. greeclimate), read inside the single 60 s SolarPulse poll. No AC control without Rashid's OK.

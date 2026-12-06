@@ -1,8 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-06 [claude]
+Last updated: 2026-12-06 11:30 PKT [claude]
 
-> 2026-12-06 11:10 PKT: SolarPulse restarted on the new code at 10:12 PKT (listening 0.0.0.0:8787, poll loop and heater logic running, no new errors). One app with Tstop tabs on top (Dashboard, Solar, Heating) is live in web/. Next: measure Mac load; Rashid to approve the DMG approach.
+> 2026-12-06 11:30 PKT: Mac load measured (CPU ~0%, ~37 MB RAM, /status 2 ms local, 34 ms over WiFi). Air conditioning tab added (5 Gree units shown "Not connected"; steps to bring them onto WiFi listed). Native Swift Mac app + DMG build script committed (301a110, branch claude/lan-server); DMG build and web copy running on the Mac via Remote Control.
 
 ## Current state
 
@@ -25,7 +25,8 @@ Last updated: 2026-12-06 [claude]
 | 6b | Deploy server + app together to the Mac and restart SolarPulse | Claude/Rashid | | Files swapped in 2026-12-06 10:10 PKT (backup `bridge/solar_bridge.py.bak-2026-12-06-lan`; tests pass on the Mac venv). Restart awaits Rashid running `launchctl kickstart -k gui/$(id -u)/com.rashidiqbal.goodwe-mobile-alerts` (Mac permission check blocked Claude) |
 | 6d | Tabs (Home, Solar, Heating) built and copied into ~/.solarpulse-monitor/web (live after the restart) | Claude | | Done 2026-12-06 |
 | 6c | Pair devices via http://localhost:8787/pair on the Mac; allow Python incoming connections if macOS asks (firewall is on) | Rashid | | Open |
-| 9 | Installable Mac app (DMG): Swift WKWebView + menu-bar shell | Claude | | Approved 2026-12-06; building |
+| 9 | Installable Mac app (DMG): Swift WKWebView + menu-bar shell | Claude | | Approved 2026-12-06; code in macos/ (301a110); building on the Mac. Unsigned (right-click Open first time), this Mac only |
+| 10 | Air conditioning tab (5 Gree units) | Claude | | Tab built 2026-12-06 (not-connected state). Next: Rashid binds units to home WiFi in Gree+ app, fixed IPs, names rooms; then local read in the 60 s poll; control only after Rashid's OK |
 | 7 | Give weekend hot-water times (placeholders in use) | Rashid | | Open |
 | 8 | Verify first live weekday morning heater run (Mon 2026-12-07 05:00) and first solar-surplus run | Claude/Rashid | 2026-12-07 | Open |
 
