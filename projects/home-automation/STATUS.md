@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-06 11:30 PKT [claude]
+Last updated: 2026-12-06 13:15 PKT [claude]
+
+> 2026-12-06 13:15 PKT: App header shows revision + update time (r21 · 6 Dec 13:13, commit ce96b36, web-only deploy, backup web.bak-2026-12-06-rev). Open screens poll /build.json every 60 s and reload on a new revision. Rashid's iPhone paired as owner 13:14 PKT. Meter card shows only today + billing month (21st-20th), GoodWe analyzer only.
 
 > 2026-12-06 12:45 PKT: Live since 12:39 (af55f96): Boost/Cancel immediate; viewer-driven 10 s light inverter reads while Dashboard/Solar visible (ONE-DAY TRIAL from 6 Dec: review drop stats in /status polling + daily log line on 7 Dec; auto-stops on 3/20 failures; rollback echo off > work/fast_poll_mode); utility meter registers estimated from Sep 2026 bill (work/meter_baseline.json overrides). Rates from Sep bill saved (MDI 3.6304). Heater safety fixes live 12:31. Pending small fix 5b0... (state swap keeps heater/polling blocks) committed, deploy at next restart.
 
