@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-07 07:35 PKT [claude]
+Last updated: 2026-12-07 09:40 PKT [claude]
+
+> 2026-12-07 09:40 PKT: r30 installed 07:46, r31 (074bb24) self-installed 09:22. r31: shower-time refill hold (switches off a controller-started fill from ready to showers end; on/off + level limit in Settings; unproven on the controller until 8 Dec showers) and heater history (work/geyser_history.sqlite3, GET /geyser/history, Heating "Last 24 hours"). Refill today: no fill in Rashid's shower; controller's own fill at ~50% after the second shower; 49->45°C drop cause open (tube cold water suspected). Boost 55 ended on the 2 h limit at 48°C. Open: inverter read failures rose 07:00-09:30 (5-min missing-data rule cut the boost 9 min).
 
 > 2026-12-07 07:35 PKT: Trip 06:54: inverter went to backup with grid V present; backup output then dropped ~9 s (06:54:51-06:55:00, Mac charger log), router (on backup output) rebooted, LAN down to 07:01. No inverter/BMS error now; cause needs the SolarGo/SEMS event code (asked Rashid). Advised: router mini UPS. Morning target 55°C (r29). Standing rule (Rashid): nothing he may change is fixed in code. r30 (f893f64) released: Settings > Rules and targets edits heater times/targets, boost range, solar top-up, night, peak hours, grid watch, grid-fail volts, battery reserve/limit (hard caps kept). Installs after the element is off. Lesson: inverter answers one Modbus client; no side reads while the service runs.
 
