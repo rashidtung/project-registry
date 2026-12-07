@@ -1,9 +1,23 @@
 # tstop — Tstop
 
-Last updated: 2026-12-06 [claude]
+Last updated: 2026-12-07 [claude]
 
 
 
+
+## 2026-12-07 09:50 PKT checkpoint [claude]: Halspot website Release 1 (part) live: home, help, contact
+
+- Owner agreed design B (one design system) and said "lets publish". tstop PR #200 merged (main 9c6bd40): public-site components added to the catalogue (section 11, site.css); home rewritten with the whole Tstop story (Tstop product page removed, /products/tstop redirects to /); new /help and /contact. Copy written to the owner's writing-style skill; unverified claims removed. Audit change run CLEAN (75 pass, 11 expected fails); first-install film and smoothness capture pass (base capture flaked once, re-run passed). Web published (release run 47749688932); read back live on halspot.com.
+- Note: home page shows the 0.1.25 QR pairing flow; the live installer is still 0.1.23 until the RC.
+- Waiting on owner: approve privacy policy and pilot terms wording (Claude Doc https://claude.ai/artifact/7S6a9aaZf6dz5A4imetPeW; proposals: PKR 10,000 liability cap, 14-day notice, Lahore courts). Then build /privacy and /terms and link them in the footer.
+- Open: tools.html and download.html still use the old soojha.css look.
+
+## 2026-12-07 08:45 PKT checkpoint [claude]: Halspot website proposal; halspot.com email forwarding live
+
+- Owner asked to start the Halspot company website. Proposal (Claude Doc): https://claude.ai/artifact/Vx9b7YpQQVf3TfreKuYUPv. Release 1 by 11 Dec (Home, Tstop, Help, Privacy, Contact) so the 13 Dec RC film starts at the site; Release 2 after SECP (About, legal name). Gaps found: no privacy policy, contact or company identity on halspot.com (blocks Google sign-in brand verification, Play, store listings); product page still describes code pairing, not 0.1.25; home and product pages use studio.css outside the design-system gate.
+- Owner decisions: he is named operator until SECP approves; site shows "Lahore, Pakistan" only.
+- Done: Cloudflare Email Routing on halspot.com (MX, SPF, DKIM added); support@halspot.com and privacy@halspot.com forward to the owner's Gmail (verified destination). Site A record unchanged; halspot.com read back OK.
+- Waiting on owner: design direction (recommended B, one design system), terms of use in Release 1 or 2.
 
 ## 2026-12-06 13:05 PKT checkpoint [claude]: Windows 0.1.25 install and pairing flow merged (not released); phone approval screens live (web 20261206.09)
 
