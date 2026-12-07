@@ -1,9 +1,19 @@
 # tstop — Tstop
 
-Last updated: 2026-12-06 [claude]
+Last updated: 2026-12-07 [claude]
 
 
 
+
+## 2026-12-07 10:50 PKT checkpoint [claude]: Windows 0.1.25 released (owner approved on card)
+
+- Owner asked for 0.1.25 to test the install on his office desktop, then chose "Publish to website now" on the card (7 Dec 10:07 PKT), knowing the same channel updates Muid's and Bazil's PCs within about 6 hours.
+- tstop PR #201 (version bump: 0.1.25, build 2026120701, UI 20261206.09) merged, main 4e7fbe0; Windows verify, PR checks and full audit CLEAN.
+- Release run 47758445146 (unsigned): website deployed, clean-pilot channel release 0.1.25-53124189bd57. Read back: the signed-in download check returns setup 25,422,848 bytes and update 25,422,336 bytes, matching the published manifest.
+- M09 fixed 6 Dec (PR #198): the one-day browser check now runs on a fixed clock; it had failed between 23:30 and midnight PKT.
+- The independent review planned before 11 Dec has not run yet; it now reviews the released build.
+- A64: no rule save on the family computers since the 6 Dec 22:34 PKT redeploy; next passive check 8 Dec.
+- Next: confirm both family PCs report 0.1.25; owner's office-desktop install test.
 
 ## 2026-12-06 13:05 PKT checkpoint [claude]: Windows 0.1.25 install and pairing flow merged (not released); phone approval screens live (web 20261206.09)
 
