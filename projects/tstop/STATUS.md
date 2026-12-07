@@ -1,9 +1,16 @@
 # tstop — Tstop
 
-Last updated: 2026-12-06 [claude]
+Last updated: 2026-12-07 [claude]
 
 
 
+
+## 2026-12-07 08:45 PKT checkpoint [claude]: Halspot website proposal; halspot.com email forwarding live
+
+- Owner asked to start the Halspot company website. Proposal (Claude Doc): https://claude.ai/artifact/Vx9b7YpQQVf3TfreKuYUPv. Release 1 by 11 Dec (Home, Tstop, Help, Privacy, Contact) so the 13 Dec RC film starts at the site; Release 2 after SECP (About, legal name). Gaps found: no privacy policy, contact or company identity on halspot.com (blocks Google sign-in brand verification, Play, store listings); product page still describes code pairing, not 0.1.25; home and product pages use studio.css outside the design-system gate.
+- Owner decisions: he is named operator until SECP approves; site shows "Lahore, Pakistan" only.
+- Done: Cloudflare Email Routing on halspot.com (MX, SPF, DKIM added); support@halspot.com and privacy@halspot.com forward to the owner's Gmail (verified destination). Site A record unchanged; halspot.com read back OK.
+- Waiting on owner: design direction (recommended B, one design system), terms of use in Release 1 or 2.
 
 ## 2026-12-06 13:05 PKT checkpoint [claude]: Windows 0.1.25 install and pairing flow merged (not released); phone approval screens live (web 20261206.09)
 
