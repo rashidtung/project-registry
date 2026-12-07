@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-07 09:40 PKT [claude]
+Last updated: 2026-12-07 18:30 PKT [claude]
+
+> 2026-12-07 18:30 PKT: r32 (66bdae0) self-installed 18:23: Heating "Element energy" card (daily kWh by grid/solar/battery from element on-time x 1.65 kW, grid totals; element power and days in Settings; counts from install). Inverter dongle WiFi link degraded all day since the 06:54 router restart (ping loss 10% at 09:40, 70% at 18:26; 4-9 lost reads/h): Rashid asked to power-cycle the dongle; LAN cable is the permanent fix. Tubes alone took the tank 48 -> 58°C today.
 
 > 2026-12-07 09:40 PKT: r30 installed 07:46, r31 (074bb24) self-installed 09:22. r31: shower-time refill hold (switches off a controller-started fill from ready to showers end; on/off + level limit in Settings; unproven on the controller until 8 Dec showers) and heater history (work/geyser_history.sqlite3, GET /geyser/history, Heating "Last 24 hours"). Refill today: no fill in Rashid's shower; controller's own fill at ~50% after the second shower; 49->45°C drop cause open (tube cold water suspected). Boost 55 ended on the 2 h limit at 48°C. Open: inverter read failures rose 07:00-09:30 (5-min missing-data rule cut the boost 9 min).
 
