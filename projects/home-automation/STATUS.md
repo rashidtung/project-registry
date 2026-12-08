@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-07 18:30 PKT [claude]
+Last updated: 2026-12-08 08:50 PKT [claude]
+
+> 2026-12-08 08:50 PKT: Controller filled itself at 06:45 (level 80%, tank 50°C, <2 min, -2°C); no Auto-Tung write. Working rule: controller adds cold water when tank >= temperature preset and not full. Rashid approved and typed the request: temperature preset (DP106) 50 -> 75 written 06:57 (rollback 50); not yet tested by a shower, review 9 Dec 08:45. r33 (fa03e30) self-installed 08:11: refill hold has its own start time (weekday 06:00, Settings). Morning heat reached 55°C only at 07:58 (shower at 06:42); ready time is his to move in Settings. Dongle bound to RP-AX56 extender 7 Dec 21:28: link stable, 1 lost read in 11 h.
 
 > 2026-12-07 18:30 PKT: r32 (66bdae0) self-installed 18:23: Heating "Element energy" card (daily kWh by grid/solar/battery from element on-time x 1.65 kW, grid totals; element power and days in Settings; counts from install). Inverter dongle WiFi link degraded all day since the 06:54 router restart (ping loss 10% at 09:40, 70% at 18:26; 4-9 lost reads/h): Rashid asked to power-cycle the dongle; LAN cable is the permanent fix. Tubes alone took the tank 48 -> 58°C today.
 
