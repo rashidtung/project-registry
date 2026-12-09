@@ -33,7 +33,7 @@ Deleted (empty): `Reema Exam Paper`, `Microsoft Copilot Chat Files`, `Documents/
 
 Open:
 
-- `SPL Office Work/EMAIL for LLM` -> `SI/Office/EMAIL for LLM`: owner instruction, run after office hours on 2026-12-09. Stop the nightly refresh and 07:30 brief first; re-point them after the move; then remove `SPL Office Work`.
+- `SPL Office Work/EMAIL for LLM` moved to `SI/Office/EMAIL for LLM` on 2026-12-09 ~11:40 PKT (owner instruction); empty `SPL Office Work` removed. Task Scheduler tasks `Email Memory Nightly`, `Email Morning Brief` and `Email Memory Links` on the office PC still name the old path until the owner re-points them.
 - Owner decision 2026-12-09: no iCloud; all three go to `SI/Personal`. Moved: `Documents/Stock Investments`, `Documents/Canada Family Immigration`. NOT moved: `Tax Returns` (move refused, Permission denied — folder in use); retry with the EMAIL for LLM move, then update its INDEX.md row.
 - Left in place: `Documents/Claude/Scheduled` (live Claude scheduled task), `Documents/Codex Settings Backups` (Windows scheduled task writes here), `Documents/Personal`, `Desktop`, `Pictures`, `Attachments`, `Apps`, two identical root PDFs (`42456bf...pdf`).
 
