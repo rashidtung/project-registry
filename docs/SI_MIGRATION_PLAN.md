@@ -27,7 +27,7 @@ Moved (office PC, paths relative to the OneDrive root):
 | `outputs/gui-verification` | `SI/Personal/99 Archive/gui-verification 2026-09-20` |
 | `Documents/Codex`, `Documents/Open Brain` | `SI/Personal/99 Archive/Tool scratch folders/` |
 | `Microsoft Teams Chat Files/*.docx` (3 MANAR documents) | `SI/Personal/MANAR Projects/company-profile/from Teams chat files/` |
-| 8 loose office files (root and `Documents`) | `SI/Office/00 To file/` (owner to assign) |
+| 8 loose office files (root and `Documents`) | `SI/Office/00 To file/` — owner deleted the 8 files and the folder was removed 2026-12-09 |
 
 Deleted (empty): `Reema Exam Paper`, `Microsoft Copilot Chat Files`, `Documents/Technical Reviews`, `outputs`.
 

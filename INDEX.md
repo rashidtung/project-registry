@@ -51,9 +51,3 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 |---|---|
 | `SI/Personal/Contacts cleanup` | Contact exports and review sheets (Dec 2026) |
 | `SI/Personal/99 Archive` | Backups, recovery records and old tool scratch folders; not current records |
-
-### Holding folder
-
-| Folder | Purpose |
-|---|---|
-| `SI/Office/00 To file` | Loose office files collected from the OneDrive root and Documents on 2026-12-09; owner to assign each to a project, then remove this folder |
