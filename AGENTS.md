@@ -25,6 +25,16 @@ Rashid works on every project from either his Mac or his office PC. Anything you
 
 Applies to every tool and every file produced for a project (documents, spreadsheets, drawings, exports, scripts). Decided 2026-12-04.
 
+### SI boundary (owner rule, 2026-12-09)
+
+Every file a tool generates for the owner is saved inside `SI`, whether the work belongs to a project or to a chat session with no project. Nothing generated is left anywhere else on OneDrive or on either machine. The owner must be able to find, copy or move all generated work from one location.
+
+- Project work: the project's folder under `SI`, resolved in the order below.
+- Chat or task with no registered project: the `SI` folder the owner names. If he names none, ask once where under `SI/Office` or `SI/Personal` the file goes. Never save outside `SI` as a fallback.
+- Tool sandboxes, temp folders and scratch folders are working space only. Copy the result into `SI` before the reply that delivers it.
+- Not covered: this registry, skills and code, which live in GitHub (see Both machines, always).
+- If the session cannot reach `SI`, say so, hand the file over in the chat and state the `SI` path where it belongs. Do not write it to another local folder instead.
+
 Each project has folders in three roles:
 
 - **Primary** — exactly one: the `Files location` in INDEX.md. Default destination.
