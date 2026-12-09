@@ -89,6 +89,7 @@ The owner works with three tools, Claude, Codex and Gemini, and may switch betwe
 - Handover in: run Session start (pull, INDEX.md, status location) before any work, even if the same tool worked on the project earlier.
 - If the status location and the files on disk disagree, say so and ask; do not resolve it from your own memory.
 - Entry files: every tool must reach this AGENTS.md. Codex reads `AGENTS.md`; Claude reads `CLAUDE.md`; Gemini reads `GEMINI.md`. The last two are one-line pointers to AGENTS.md. Keep rules only in AGENTS.md, never in the pointers. Global (per-machine) instruction files have master copies in `docs/` (`claude-global-CLAUDE.md`, `codex-global-AGENTS.md`, `gemini-global-GEMINI.md`).
+- Architecture, three layers: GitHub (this registry) owns the structure and rules; the drive holds the files under `SI`; the tools do the work and are chosen per task by capability. When a tool cannot do a task, say so plainly and name the limitation so the owner can switch; record it in `docs/TOOL_CAPABILITIES.md`. Check that file before starting an unfamiliar task type.
 - Storage: the `SI` root is on OneDrive now; Google Drive is the planned later home. A provider change moves `SI` as one unit and edits only the root paths under Locations.
 
 ## Project lifecycle (the registry decides; app sidebars follow)
