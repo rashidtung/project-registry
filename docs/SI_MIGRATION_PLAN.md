@@ -34,7 +34,7 @@ Deleted (empty): `Reema Exam Paper`, `Microsoft Copilot Chat Files`, `Documents/
 Open:
 
 - `SPL Office Work/EMAIL for LLM` -> `SI/Office/EMAIL for LLM`: owner instruction, run after office hours on 2026-12-09. Stop the nightly refresh and 07:30 brief first; re-point them after the move; then remove `SPL Office Work`.
-- `Tax Returns`, `Documents/Stock Investments`, `Documents/Canada Family Immigration`: owner has not chosen SI/Personal or iCloud.
+- Owner decision 2026-12-09: no iCloud; all three go to `SI/Personal`. Moved: `Documents/Stock Investments`, `Documents/Canada Family Immigration`. NOT moved: `Tax Returns` (move refused, Permission denied — folder in use); retry with the EMAIL for LLM move, then update its INDEX.md row.
 - Left in place: `Documents/Claude/Scheduled` (live Claude scheduled task), `Documents/Codex Settings Backups` (Windows scheduled task writes here), `Documents/Personal`, `Desktop`, `Pictures`, `Attachments`, `Apps`, two identical root PDFs (`42456bf...pdf`).
 
 ## Planned moves (paths relative to the OneDrive root)
