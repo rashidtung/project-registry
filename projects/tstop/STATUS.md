@@ -1,9 +1,25 @@
 # tstop — Tstop
 
-Last updated: 2026-12-07 [claude]
+Last updated: 2026-12-09 [claude]
 
 
 
+
+## 2026-12-09 07:35 PKT checkpoint [claude]: stale PR triage applied (owner chose "Apply all as recommended")
+
+- Closed with a note: tstop #60, #89, #105, #125, #109 (branches shared no history with main; fixes on main or superseded).
+- S08 action pinning redone: tstop PR #204 merged (main 2f07271). Every workflow action pinned to the commit its tag ran on 9 Dec; new check tools/workflow-pins.test.mjs fails on an unpinned action. Audit CLEAN; film and capture runs passed. Not done (owner's call): "production" environment gate (would add approval to every web publish) and branch protection on main (owner-only setting).
+- tstop #166 (audit check D6.07, finds A43 date format) updated to main and merged (main d080148); audit CLEAN, 12 expected-fail; ledger now 17 (13 medium, 4 low).
+- ONLINE_PROJECT.md current state updated (PR #205). No open tstop PRs.
+
+## 2026-12-08 22:45 PKT checkpoint [claude]: tstop handover docs refreshed for Claude/Codex/Gemini (PR #203 merged)
+
+- Owner asked for clean Claude ↔ Gemini handoffs through the tstop repo. tstop PR #203 merged (main f821bd4; audit change run CLEAN, 75 pass; suites 538/538, functions 56/56); docs only, no publish.
+- ONLINE_PROJECT.md top = "Current state — 8 December 2026" table with evidence per line. Confirmed: web 20261208.01 read back 8 Dec on halspot.com/tstop, tstop.web.app/tstop and the dashboard host; Windows 0.1.25 published 7 Dec (run 47758445146); 0.1.24 was never published; functions + rules deployed 6 Dec 17:34 UTC from cf64d9c; halspot.com /privacy and /terms are 404 (S06 open); soojha.com is redirect-only, not retired. Family PCs on 0.1.25 per 7 Dec device reports (not re-read 8 Dec).
+- docs/BACKEND_STATE.md: last-deploy record and main-vs-deployed difference (one allowedOrigins line from PR #193, not needed while the env var holds).
+- AGENTS.md "Handover documents" rule: PRs that ship or change release state update ONLINE_PROJECT.md top; functions/rules PRs and owner deploys update BACKEND_STATE.md. AGENTS.md is the only home for shared rules; new CLAUDE.md and GEMINI.md only point to it.
+- Owner list item B1 is out of date: 0.1.25 is already published and on both family PCs. Still open for the owner: office-desktop install test, soojha.com cleanup, S06 wording, SECP objection reply, S04, S08 branch protection.
+- Stale PR triage (#60, #89, #105, #109, #125, #166) sent to the owner for a decision (applied 9 Dec, entry above).
 
 ## 2026-12-07 10:50 PKT checkpoint [claude]: Windows 0.1.25 released (owner approved on card)
 
