@@ -1,6 +1,6 @@
 # Project Registry — Operating Rules for AI Agents
 
-This repository is the single master index of Rashid's projects. It applies equally to Codex, ChatGPT and Claude. No tool's own memory, chat history or project feature is authoritative; this repository and the project folders it points to are.
+This repository is the single master index of Rashid's projects. It applies equally to Claude, Codex, Gemini and ChatGPT. No tool's own memory, chat history or project feature is authoritative; this repository and the project folders it points to are.
 
 ## Locations
 
@@ -70,14 +70,26 @@ Chats have no reliable end. Update the status location and INDEX.md:
 
 1. Update the project's status location: current state, open actions, blockers. Record confirmed decisions with date (`DECISIONS.md` in the repo, or the pack's DECISION_REGISTER.md).
 2. Update the project's row in INDEX.md: Status, Next action, Last updated.
-3. Commit and push. Message format: `<project-id>: <summary> [<tool>] YYYY-MM-DD`, where `<tool>` is `codex`, `chatgpt` or `claude`.
+3. Commit and push. Message format: `<project-id>: <summary> [<tool>] YYYY-MM-DD`, where `<tool>` is `claude`, `codex`, `gemini` or `chatgpt`.
 
 ## Tool identification
 
 - Codex in any form (app, CLI, IDE extension, cloud) tags its work `codex`, even though it runs under a ChatGPT account. Codex writes and commits directly and never outputs a `REGISTRY UPDATE` block.
-- Claude tags `claude`. ChatGPT chat tags `chatgpt`.
+- Claude tags `claude`. Gemini in any form (CLI, app, IDE) tags `gemini` and, where it has file and git access, writes and commits directly like Codex. ChatGPT chat tags `chatgpt`.
 - All registry commits go to `main`. If your environment can only push to a side branch (e.g. `claude/...`), say so in your reply and give the branch name so the owner can merge it; never leave registry state on a branch silently.
 - Every update also sets the `Last updated: YYYY-MM-DD [tool]` line in the status file and the `Last updated` cell of the project's INDEX.md row, even when Status and Next action are unchanged.
+
+## Switching tools (owner framework, 2026-12-09)
+
+The owner works with three tools, Claude, Codex and Gemini, and may switch between them at any time on any project folder under `SI`. The tools are interchangeable; the state is not theirs.
+
+- Project files live in the project's folder under `SI`. Project state lives in its status location. The registry (this repo) is the index. Nothing else counts: not a tool's memory, chat history, project feature or scratch folder.
+- One tool at a time per project folder. Do not start work in a folder while another tool's session is still writing there.
+- Handover out: before the owner switches away, or on "checkpoint", bring the status location and the INDEX.md row up to date, commit and push. A session that ends without this has not handed over.
+- Handover in: run Session start (pull, INDEX.md, status location) before any work, even if the same tool worked on the project earlier.
+- If the status location and the files on disk disagree, say so and ask; do not resolve it from your own memory.
+- Entry files: every tool must reach this AGENTS.md. Codex reads `AGENTS.md`; Claude reads `CLAUDE.md`; Gemini reads `GEMINI.md`. The last two are one-line pointers to AGENTS.md. Keep rules only in AGENTS.md, never in the pointers. Global (per-machine) instruction files have master copies in `docs/` (`claude-global-CLAUDE.md`, `codex-global-AGENTS.md`, `gemini-global-GEMINI.md`).
+- Storage: the `SI` root is on OneDrive now; Google Drive is the planned later home. A provider change moves `SI` as one unit and edits only the root paths under Locations.
 
 ## Project lifecycle (the registry decides; app sidebars follow)
 
