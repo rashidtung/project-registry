@@ -43,3 +43,17 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 | stock-investments | Stock Investments | Personal | Active | Await HBL AMC closure confirmation; signed application and renewed CNIC emailed 30 Nov; revised letter PDF sent separately without CNIC attachment; confirm permitted funding for Malaysia investment and second-home options. | `Documents/Stock Investments` | repo | 2026-11-30 [codex] |
 | ai-master-class | AI Master Class (folder empty) | Personal | Review | TBD | `SI/Personal/AI Master Class` | repo | 2026-11-26 |
 | tax-returns | Tax Returns (personal income tax and wealth records) | Personal | Active | TY2027 intake: bank closures documented. Open checks (Rashid): self-verify closure of three accounts; share NayaPay Nov statement. Details in FY27 START HERE. | `Tax Returns` | OneDrive pack (AGENTS, NAMING, per-person TAX_CONTEXT and FY START HERE) | 2026-11-30 [claude] |
+| china-five-year-plan | China 15th Five-Year Plan — product and partner research | Personal | Active | TBD (see PROJECT_HANDOFF.md) | `SI/Personal/China Five-year plan` | OneDrive pack (AGENTS, PROJECT_HANDOFF) | 2026-12-09 [claude] |
+
+### Personal shared folders (reference only, not projects)
+
+| Folder | Purpose |
+|---|---|
+| `SI/Personal/Contacts cleanup` | Contact exports and review sheets (Dec 2026) |
+| `SI/Personal/99 Archive` | Backups, recovery records and old tool scratch folders; not current records |
+
+### Holding folder
+
+| Folder | Purpose |
+|---|---|
+| `SI/Office/00 To file` | Loose office files collected from the OneDrive root and Documents on 2026-12-09; owner to assign each to a project, then remove this folder |

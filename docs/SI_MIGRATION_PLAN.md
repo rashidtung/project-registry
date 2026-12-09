@@ -1,6 +1,6 @@
 # SI migration plan
 
-Last updated: 2026-12-04 [claude]
+Last updated: 2026-12-09 [claude]
 Status: EXECUTED 2026-12-04 ~16:57 PKT from the office PC, except as noted below.
 
 Decision (owner, 2026-12-04): all projects move under one `SI` root on OneDrive; iCloud holds only projects the owner pins there.
@@ -12,6 +12,30 @@ Decision (owner, 2026-12-04): all projects move under one `SI` root on OneDrive;
 - Rows 10–12 not moved: owner has not yet chosen SI/Personal or iCloud.
 - Old paths still written inside project packs (not edited; review per project): `SI/Office/Coca Cola Fsd 2.4MW` (AGENTS.md, CURRENT_HANDOVER.md, SHARED_LEARNINGS.md and older copies), `SI/Office/PITCO PARCO` (DOCUMENT_REGISTER.md, OPEN_ACTIONS.md, PROJECT_CONTEXT.md), `SI/Office/PROJECT_HANDOVER_REGISTRY.md`, `SI/Office/PROJECT_INDEX.md`.
 - Still to do by hand on both machines: re-point Claude and Codex project shortcuts to the new folders.
+
+## Root clean-up 2026-12-09 [claude]
+
+Owner decisions (2026-12-09): root folder name stays `SI` (not renamed); long-term intent is to move from OneDrive to Google Drive, `SI` moving as one unit.
+
+Moved (office PC, paths relative to the OneDrive root):
+
+| From | To |
+|---|---|
+| `China Five-year plan` | `SI/Personal/China Five-year plan` (registered as `china-five-year-plan`) |
+| `Contacts cleanup` | `SI/Personal/Contacts cleanup` |
+| `Cloud Cleanup`, `Supabase retirement backups 2026-11-07`, `Legacy OneDrive Recovery - MacBook 2026-08-24`, `Tung Time Final Package.zip` | `SI/Personal/99 Archive/` |
+| `outputs/gui-verification` | `SI/Personal/99 Archive/gui-verification 2026-09-20` |
+| `Documents/Codex`, `Documents/Open Brain` | `SI/Personal/99 Archive/Tool scratch folders/` |
+| `Microsoft Teams Chat Files/*.docx` (3 MANAR documents) | `SI/Personal/MANAR Projects/company-profile/from Teams chat files/` |
+| 8 loose office files (root and `Documents`) | `SI/Office/00 To file/` (owner to assign) |
+
+Deleted (empty): `Reema Exam Paper`, `Microsoft Copilot Chat Files`, `Documents/Technical Reviews`, `outputs`.
+
+Open:
+
+- `SPL Office Work/EMAIL for LLM` -> `SI/Office/EMAIL for LLM`: owner instruction, run after office hours on 2026-12-09. Stop the nightly refresh and 07:30 brief first; re-point them after the move; then remove `SPL Office Work`.
+- `Tax Returns`, `Documents/Stock Investments`, `Documents/Canada Family Immigration`: owner has not chosen SI/Personal or iCloud.
+- Left in place: `Documents/Claude/Scheduled` (live Claude scheduled task), `Documents/Codex Settings Backups` (Windows scheduled task writes here), `Documents/Personal`, `Desktop`, `Pictures`, `Attachments`, `Apps`, two identical root PDFs (`42456bf...pdf`).
 
 ## Planned moves (paths relative to the OneDrive root)
 
