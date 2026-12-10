@@ -44,6 +44,7 @@ Master list of all projects. Rules: [AGENTS.md](AGENTS.md). Paths are relative t
 | ai-master-class | AI Master Class (folder empty) | Personal | Review | TBD | `SI/Personal/AI Master Class` | repo | 2026-11-26 |
 | tax-returns | Tax Returns (personal income tax and wealth records) | Personal | Active | TY2027 intake: bank closures documented. Open checks (Rashid): self-verify closure of three accounts; share NayaPay Nov statement. Details in FY27 START HERE. | `SI/Personal/Tax Returns` | OneDrive pack (AGENTS, NAMING, per-person TAX_CONTEXT and FY START HERE) | 2026-12-09 [claude] |
 | china-five-year-plan | China 15th Five-Year Plan — product and partner research | Personal | Active | TBD (see PROJECT_HANDOFF.md) | `SI/Personal/China Five-year plan` | OneDrive pack (AGENTS, PROJECT_HANDOFF) | 2026-12-09 [claude] |
+| nates-newsletter-kb | Nate's Newsletter knowledge base (natesnewsletter.substack.com) | Personal | Active | Baseline built 12-10: 273 posts indexed (10 Dec 2025 to 8 Dec 2026), public content only; paid posts from title, subtitle and preview. Weekly update task runs Mondays 10:17 PKT on the office PC (first run 14 Dec); check that run. Owner to decide on deeper coverage (paid login or YouTube transcripts). | `SI/Personal/Nates Newsletter KB` | OneDrive pack (00 README, 04 Weekly digests) | 2026-12-10 [claude] |
 
 ### Personal shared folders (reference only, not projects)
 
