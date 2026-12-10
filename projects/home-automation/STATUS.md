@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-09 08:40 PKT [claude]
+Last updated: 2026-12-10 10:10 PKT [claude]
+
+> 2026-12-10 10:10 PKT: r35-r37 (9 Dec): r35 10 s controller watch in the shower window; r36 all-day fill control ran 1.5 min; Rashid directed "understand the controller logic first, do not override", so r37 (e861191, installed 09:14, current) has fill control and shower hold OFF by default, record only. Morning 10 Dec: heat on 05:02 at 38°C, 55°C at 07:00 (ready 07:15 met). Showers: tank 54 -> 43°C in 27 min (07:11-07:38), level 100 -> 80 -> 100 twice, fill switch (DP101) never on at the 10 s watch, no Auto-Tung fill since 6 Dec. Boost 07:43-09:31 to 50°C. 9 Dec evening: Boost 19:47, 48°C at 20:30; tank 49 -> 41°C 21:32-22:23 at a constant 100% level. Working hypothesis (not proven): cold water enters the tank through the hot pipe at a mixer (pressurized cold line, non-pressurized tank), not through the controller's fill. Asked Rashid about mixers/pressure pump; test = close the geyser hot outlet valve and watch the level, or fit a non-return valve. Temperature preset still 75 (prior 50). No power cut, restart or controller outage in the morning; 1 inverter read lost overnight.
 
 > 2026-12-09 08:40 PKT: 8 Dec 20:30 tank was 48°C (no evening rule; large draw + 50 min controller refill at 10:30; tubes peaked 51°C). r34 (9c15ffa) self-installed 08:35: evening hot-water target in Settings (default OFF; 55°C at 20:30; heats before the 17:00 peak to target + loss) - Rashid to switch on. Temperature preset 75 did NOT stop the small fill after a shower (9 Dec 07:29-07:45, fill switch never on); cause open, asked Rashid how cold water feeds the geyser; preset still 75 (prior 50). Morning 55°C met at 07:07.
 
