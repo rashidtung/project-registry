@@ -18,3 +18,4 @@ Primary folder is the `Files location` in INDEX.md. List only additional folders
 | Folder | Role (Routed / Reference) | Receives |
 |---|---|---|
 | Mac `~/.solarpulse-monitor` | Reference (runtime) | Live service code and data; code changes are committed to the GitHub repo |
+| `SI/Personal/Home Automation/backups` | Routed (daily backup) | Automated daily 03:15 PKT online SQLite backups + non-secret config/state (`latest/` and 14-day `archive/`) via `com.rashidiqbal.autotung.backup` |

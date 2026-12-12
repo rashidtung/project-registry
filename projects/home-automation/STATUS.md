@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-12 08:11 PKT [gemini]
+Last updated: 2026-12-12 08:15 PKT [gemini]
+
+> 2026-12-12 08:15 PKT [gemini]: Automated daily backup configured and verified: `~/.solarpulse-monitor/work/backup/backup.sh` (master copy in `docs/autotung-backup.sh`) runs daily at 03:15 PKT via launchd `com.rashidiqbal.autotung.backup`. Uses SQLite online backup + `PRAGMA quick_check`, excludes secrets (`pushover.env`, `app_access.json`, Tuya keys), writes latest snapshot to `SI/Personal/Home Automation/backups/latest/` and keeps 14 days of `.tar.gz` archives in `backups/archive/` (first run 4.1 MB).
 
 > 2026-12-12 08:11 PKT [gemini]: Created OneDrive folder `SI/Personal/Home Automation` (owner requested handover to Gemini). Verified live runtime data in `~/.solarpulse-monitor/work/` (`battery_diagnostics.sqlite3`, `solar_billing.sqlite3`, `geyser_history.sqlite3`, `mobile_alerts.sqlite3`, `activity.jsonl`, `tariff.json`, state/mode files). `Auto-Tung.app` is currently on r38 (Data tab, `d18b739`); `origin/release` is at `a486e03` (Transfer recorder), queued by `autotung-updater` while the heater element is on.
 
