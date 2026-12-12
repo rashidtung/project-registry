@@ -1,9 +1,21 @@
 # tstop — Tstop
 
-Last updated: 2026-12-07 [claude]
+Last updated: 2026-12-12 [claude]
 
 
 
+
+## 2026-12-12 20:30 PKT checkpoint [claude]: Windows 0.1.26 and web 20261212.01 released (install flow v2)
+
+- 9 Dec: independent review of 0.1.25 (Fable 5.2): 0 critical, 1 high (R01), 2 medium (R02, R03), 5 low (R04-R08).
+- 12 Dec owner test on a third PC (Reema study, his family account): install worked; faults: phone plan refused by the PC (R01), Chrome/Edge blocked by the plan (R09), setup card lingered, download step unclear, phone sign-in after scan gave no context.
+- Owner decisions 12 Dec (cards): starting plan chosen "On the PC in Setup" (15:16 PKT); install flow v2 mockup "Approve as shown" (16:17 PKT); "Release both now" (20:02 PKT).
+- tstop PR #206 merged (main a6560dd): R01-R03, R09, install flow v2 (Setup Start with chips, plan written before the service starts, parity fixture with the web plan, QR carries the choice, phone hides Start with and ticks the plan only from the PC's rules, "Now open the file" download page), version bump 0.1.26 build 2026121201. Gates: unit 552 pass, audit CLEAN, Windows build + UI tests pass, first-install film W7.02-05 pass (QR 23.8 s), smoke PA-23 new.
+- Release run 48989954262: website deployed, clean-pilot release 0.1.26-db1c7c6eee50 (setup 25,512,960 B). Read back 12 Dec ~20:25 PKT: Web UI 20261212.01 on halspot.com/tstop, tstop.web.app/tstop and the dashboard host; signed-in download check returns 0.1.26. Docs PR #207 (current state).
+- Owner reset Reema study (removed from family, uninstalled) and will reinstall 0.1.26.
+- Owner approved (20:17 PKT) the mockup for 0.1.27 (project files uninstall-mocks-2026-12-12): A pressed buttons keep their size with a spinner, nothing moves; B uninstall window in the Tstop look with steps, Tstop closes its own parts, no "keep settings" box; C forgotten family password: remove from family then uninstall without password, plus a phone reset of the family password (Google re-auth). C needs a cloud function deploy (owner approval at deploy time).
+- Open question to owner: where tstop.native / the connector were listed during uninstall.
+- Next: confirm both family PCs report 0.1.26; owner's reinstall result; build 0.1.27; go/no-go 17 Dec.
 
 ## 2026-12-07 10:50 PKT checkpoint [claude]: Windows 0.1.25 released (owner approved on card)
 
