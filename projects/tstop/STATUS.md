@@ -5,6 +5,13 @@ Last updated: 2026-12-12 [claude]
 
 
 
+## 2026-12-12 23:40 PKT checkpoint [claude]: family password reset from the phone and uninstall way out built (catalogue C), not deployed
+
+- Owner approved the C3 mockup "as shown" (22:36 PKT). tstop PR #210 merged (main 37d3017): cloud functions resetFamilyPassword (Google sign-in from the last 5 minutes; only a new salt and hash leave the browser) and deviceStanding (a computer asks with its own secret: member + new check value, or removed for 30 days after Remove); web Family password section and reset dialog (each computer shown only from its own report); Windows 0.1.28 code: the PC takes the new password, says once "changed from your phone", uninstall window "Forgot the family password?" and uninstall without password once the server says the computer was removed.
+- Gates: unit 562 pass, server tests pass, smoke PA-25 pass, audit CLEAN (run 20261212-175410), Windows CI pass (first run hung on a service call inside the unlock dialog constructor; fixed in 62a5348), film and smoothness capture pass.
+- Not deployed, not published, not released. Asked the privacy thread for the combined Cloud Shell deploy from 37d3017 (owner runs it). Order: functions deploy and read-back, then web publish, then Windows 0.1.28 release (owner approval).
+- R11 (Settings first frame) still open.
+
 ## 2026-12-12 21:20 PKT checkpoint [claude]: Windows 0.1.27 and web 20261212.02 released (clean uninstall, reinstall fix)
 
 - R10 (high, owner 20:35 PKT): 0.1.26 reinstall on Reema study showed "Update Tstop" and no pairing. Cause: Setup chose update whenever C:\ProgramData\Tstop\settings.json existed; the uninstall had left the data folder (connection to a computer already removed from the family). Manual clean-up steps sent. First-install film now runs after leaving that data (check W7.06): failed on 0.1.26 (run 48992672321), passes on the fix.
