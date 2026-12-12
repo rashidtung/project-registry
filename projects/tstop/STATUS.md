@@ -5,6 +5,15 @@ Last updated: 2026-12-12 [claude]
 
 
 
+## 2026-12-12 21:20 PKT checkpoint [claude]: Windows 0.1.27 and web 20261212.02 released (clean uninstall, reinstall fix)
+
+- R10 (high, owner 20:35 PKT): 0.1.26 reinstall on Reema study showed "Update Tstop" and no pairing. Cause: Setup chose update whenever C:\ProgramData\Tstop\settings.json existed; the uninstall had left the data folder (connection to a computer already removed from the family). Manual clean-up steps sent. First-install film now runs after leaving that data (check W7.06): failed on 0.1.26 (run 48992672321), passes on the fix.
+- Owner 20:44 PKT: publish the fix; wants a clean one-click uninstall with no restart.
+- tstop PR #208 merged (main 6569873): Setup updates only an installed Tstop and clears leftover data before a fresh install; one-window uninstall in the Tstop look (catalogue B: always removes everything, ends Tstop's own programs, retries 15 s so no restart unless a file stays locked, honest restart/failure states); pressed buttons (catalogue A) on web and Windows; version 0.1.27 build 2026121202. Gates: unit 555, audit CLEAN (79 pass), Windows build + uninstall UI test pass, film W7.02-06 pass (QR 23.8 s).
+- Smoothness capture showed one 80 ms partial Settings frame (R11, low; same pages passed on the previous build). Owner chose "Release now" (21:00 PKT).
+- Release run 48995511059: clean-pilot 0.1.27-32f35ee75e1b; read back 12 Dec ~21:15 PKT: Web UI 20261212.02 on all three hosts, signed-in download check returns 0.1.27. Docs PR #209.
+- Next: owner uninstalls Reema study (old uninstaller, Keep settings unticked) and installs 0.1.27; family PCs auto-update to 0.1.27; fix R11; C3 phone password-reset mockup for approval, then C (needs a functions deploy); go/no-go 17 Dec.
+
 ## 2026-12-12 20:30 PKT checkpoint [claude]: Windows 0.1.26 and web 20261212.01 released (install flow v2)
 
 - 9 Dec: independent review of 0.1.25 (Fable 5.2): 0 critical, 1 high (R01), 2 medium (R02, R03), 5 low (R04-R08).
