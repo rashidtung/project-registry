@@ -1,12 +1,12 @@
 # home-automation — References
 
-OneDrive folder: `SI/Personal/Home Automation` (to be created; see STATUS action 4)
+OneDrive folder: `SI/Personal/Home Automation` (created 2026-12-12)
 
-Code: GitHub `rashidtung/home-automation` (to be created). Runtime copy on the MacBook: `~/.solarpulse-monitor` (launchd service runs from there). Home Assistant trial: `~/homeassistant-trial` (to be retired).
+Code: GitHub `rashidtung/home-automation`. Runtime copy on the MacBook: `~/.solarpulse-monitor` (launchd service runs from there). Home Assistant trial: `~/homeassistant-trial` (to be retired).
 
 Key documents:
 
-- SolarPulse Home Energy project brief (2026-12-06), held in the Claude project "Home Automation"; copy to the OneDrive folder once it exists.
+- SolarPulse Home Energy project brief (2026-12-06), held in the Claude project "Home Automation"; copy to `SI/Personal/Home Automation`.
 - App plan: https://claude.ai/artifact/BdZkCFhAH738CMAB4HPBdM
 
 Never store here: Tuya local keys (`~/homeassistant-trial/tuya_local_keys.json`), `work/pushover.env`, or the sqlite data stores.

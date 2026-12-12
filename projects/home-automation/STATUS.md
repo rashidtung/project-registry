@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-10 10:10 PKT [claude]
+Last updated: 2026-12-12 08:11 PKT [gemini]
+
+> 2026-12-12 08:11 PKT [gemini]: Created OneDrive folder `SI/Personal/Home Automation` (owner requested handover to Gemini). Verified live runtime data in `~/.solarpulse-monitor/work/` (`battery_diagnostics.sqlite3`, `solar_billing.sqlite3`, `geyser_history.sqlite3`, `mobile_alerts.sqlite3`, `activity.jsonl`, `tariff.json`, state/mode files). `Auto-Tung.app` is currently on r38 (Data tab, `d18b739`); `origin/release` is at `a486e03` (Transfer recorder), queued by `autotung-updater` while the heater element is on.
 
 > 2026-12-10 10:10 PKT: r35-r37 (9 Dec): r35 10 s controller watch in the shower window; r36 all-day fill control ran 1.5 min; Rashid directed "understand the controller logic first, do not override", so r37 (e861191, installed 09:14, current) has fill control and shower hold OFF by default, record only. Morning 10 Dec: heat on 05:02 at 38°C, 55°C at 07:00 (ready 07:15 met). Showers: tank 54 -> 43°C in 27 min (07:11-07:38), level 100 -> 80 -> 100 twice, fill switch (DP101) never on at the 10 s watch, no Auto-Tung fill since 6 Dec. Boost 07:43-09:31 to 50°C. 9 Dec evening: Boost 19:47, 48°C at 20:30; tank 49 -> 41°C 21:32-22:23 at a constant 100% level. Working hypothesis (not proven): cold water enters the tank through the hot pipe at a mixer (pressurized cold line, non-pressurized tank), not through the controller's fill. Asked Rashid about mixers/pressure pump; test = close the geyser hot outlet valve and watch the level, or fit a non-return valve. Temperature preset still 75 (prior 50). No power cut, restart or controller outage in the morning; 1 inverter read lost overnight.
 
@@ -42,7 +44,7 @@ Last updated: 2026-12-10 10:10 PKT [claude]
 | 1 | Approve the app plan (architecture, Now screen, wall panel, control protection) | Rashid | | Open |
 | 2 | Create private GitHub repo `rashidtung/home-automation` | Rashid | | Done 2026-12-06 |
 | 3 | Grant Claude folder access to `~/.solarpulse-monitor` (done) and OneDrive `SI/Personal` (open) | Rashid | | Partly done |
-| 4 | Create OneDrive folder `SI/Personal/Home Automation`; save plan copy there | Claude | | Blocked by 3 |
+| 4 | Create OneDrive folder `SI/Personal/Home Automation`; save plan copy there | Gemini/Rashid | | Folder created 2026-12-12 [gemini]; plan copy from Claude still to be placed there |
 | 5 | Put SolarPulse code under git in the repo (exclude `work/` data, `pushover.env`, Tuya keys) | Claude | | Done 2026-12-06 (main) |
 | 6 | Phase 1: LAN bind + subnet check, owner/panel tokens, static serving, `/events` live updates | Claude | | Built on branch `claude/lan-server`, 48 new tests pass |
 | 6a | Phone Now screen (Control room look) + lounge wall panel (Calm home look) + pairing page | Claude | | Built on branch `claude/lan-server` (app/ source, solarpulse/web/ build); checked against sample data |
@@ -62,4 +64,4 @@ Last updated: 2026-12-10 10:10 PKT [claude]
 ## Blockers
 
 - Deploy (restart of the live service, LAN port opened) awaits Rashid's go.
-- OneDrive `SI/Personal` folder access (action 4).
+- Plan copy from Claude project "Home Automation" still to be copied into `SI/Personal/Home Automation`.
