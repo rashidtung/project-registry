@@ -5,6 +5,15 @@ Last updated: 2026-12-13 [claude]
 
 
 
+## 2026-12-13 17:05 PKT checkpoint [claude]: Windows 0.1.30 and web 20261213.03 released (owner faults R14, R15 from Reema's laptop)
+
+- Owner installed 0.1.29 on Reema's laptop "on this computer only" (13:31 PKT) and found: R14 Settings > Connect to parent portal stuck on "Opening the pairing screen…"; R15 after the Parent controls password "another window pops up" instead of the parent view in place.
+- Causes: R14 the pairing dialog opened inside the Settings page's WebView2 message handler (no WebView2 events reach a dialog loop run there). R15 Parent controls were shown in front at once, blank for about 1 s, 10 px off the child window near the screen edge.
+- Checks written first and failing on 0.1.29: Settings pairing UI check; new smoothness capture of the drop-down unlock. Both pass on 0.1.30. tstop PR #214 merged (main 263f70e); all PR checks green; audit CLEAN (20261213-092447). Built sheet: project files local-install-fixes-2026-12-13/.
+- Owner chose "Release 0.1.30 now" (16:52 PKT). Release run 49106165127: clean-pilot 0.1.30-a245989ceca7; read back: signed-in release check returns 0.1.30, Web UI 20261213.03 on all three hosts. Docs PR #215.
+- Watch: Apps editor UI check "adding a website stays unsaved" failed once and passed on the next run (now logs service calls on failure).
+- Next: Reema's laptop updates to 0.1.30 then pairs from Settings; family PCs auto-update; R11 (Settings first frame); go/no-go 17 Dec.
+
 ## 2026-12-13 13:35 PKT checkpoint [claude]: Windows 0.1.29 and web 20261213.02 released (pairing fixes, Uninstall and Quit in Settings; carries 0.1.28)
 
 - Owner approved the pairing/Uninstall mockup (08:23 PKT), chose Quit for parents only with the family password (08:24 PKT), and approved the Quit mockup by message ("add these improvement get 1.0.29 ready", 12:39 PKT). 0.1.28 was folded into 0.1.29 and never released on its own (PR #211 closed as shipped in #212).
