@@ -5,6 +5,13 @@ Last updated: 2026-12-13 [claude]
 
 
 
+## 2026-12-13 20:45 PKT checkpoint [claude]: first-use states written (grill-with-ui design interview)
+
+- Owner asked to use the grill-with-ui skill (github.com/jasonku09/grill-with-ui) because 0.1.26 to 0.1.30 each failed his first-use test. Vetted: MIT, Node built-ins only, no outside network calls, localhost only; 60 unit tests pass. Run on the owner's MacBook by Remote Control from a copy pinned at fc0de40; nothing installed into his skills, no software installed.
+- Owner took 14 decisions (all as recommended), incl.: "This computer only" hidden for the private release; a screen that is not sure says only the fact and one next step, with a time limit on every waiting line; Setup tells apart update / already installed / removed from family; only the family owner's Google account approves; a removed PC is uninstalled and set up fresh; GO needs the main path to pass, other gaps signed off one by one.
+- docs/design/FIRST_USE_STATES.md: 63 states, 18 with no check. Main-path gaps for GO: W1, S4, P3, P6, P7, A2, A7; C9 (PC's own password replaced at pairing) not proven in code, needs a fail-first check. tstop PR #216 (docs only).
+- Next: catalogue update and mockup of the new wording rows for owner approval; fail-first checks for the 7 main-path gaps and C9; audit exit criteria per D14; build, film every row; go/no-go 17 Dec.
+
 ## 2026-12-13 17:05 PKT checkpoint [claude]: Windows 0.1.30 and web 20261213.03 released (owner faults R14, R15 from Reema's laptop)
 
 - Owner installed 0.1.29 on Reema's laptop "on this computer only" (13:31 PKT) and found: R14 Settings > Connect to parent portal stuck on "Opening the pairing screen…"; R15 after the Parent controls password "another window pops up" instead of the parent view in place.
