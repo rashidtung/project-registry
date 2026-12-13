@@ -1,9 +1,17 @@
 # tstop — Tstop
 
-Last updated: 2026-12-12 [claude]
+Last updated: 2026-12-13 [claude]
 
 
 
+
+## 2026-12-13 08:35 PKT checkpoint [claude]: catalogue C deployed and published; pairing faults R12/R13; Uninstall in Settings mockup
+
+- Owner ran deploy-tstop-37d3017.sh (~07:59 PKT): all 18 functions incl. resetFamilyPassword and deviceStanding; live probes answer 401 without credentials. Web publish run 49059191784 read back on halspot.com/tstop, tstop.web.app/tstop and the dashboard host: "Reset family password…" live (revision label still 20261212.02; 20261213.01 comes with 0.1.28).
+- tstop PR #211 (draft): Windows 0.1.28 version bump (build 2026121301) plus BACKEND_STATE and ONLINE_PROJECT updates. Release card posted; merge and release only after owner approval.
+- Owner test on Reema's laptop (fresh 0.1.27): pairing stuck. R12: phone Approve stayed grey (no child preselected with two children, computer name empty; reason written below the button), so the password was never checked; family credential set, not reset. R13: a PC not yet approved shows a parent password box that cannot work. Owner given the steps to pair.
+- Owner request 08:20 PKT: uninstall available in Settings for parents. Mockup sent (project files pairing-uninstall-mocks-2026-12-13/): R12 web fix, R13 and computer-name prefill and Settings > Uninstall (no second password, Windows admin prompt once) in Windows 0.1.29. Approval card open.
+- Next: owner cards (0.1.28 release; mockup); failing checks before fixes; R11; go/no-go 17 Dec.
 
 ## 2026-12-12 23:40 PKT checkpoint [claude]: family password reset from the phone and uninstall way out built (catalogue C), not deployed
 
