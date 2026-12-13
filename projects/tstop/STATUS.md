@@ -5,6 +5,14 @@ Last updated: 2026-12-13 [claude]
 
 
 
+## 2026-12-13 13:35 PKT checkpoint [claude]: Windows 0.1.29 and web 20261213.02 released (pairing fixes, Uninstall and Quit in Settings; carries 0.1.28)
+
+- Owner approved the pairing/Uninstall mockup (08:23 PKT), chose Quit for parents only with the family password (08:24 PKT), and approved the Quit mockup by message ("add these improvement get 1.0.29 ready", 12:39 PKT). 0.1.28 was folded into 0.1.29 and never released on its own (PR #211 closed as shipped in #212).
+- tstop PR #212 merged (main 5fa48f6): R12 phone approval (computer name from the QR link, reason above Approve, reset link on a wrong password); R13 "Connect your parent" on a computer not yet approved; Settings > Uninstall without a second password; Quit (tray item and Settings, family password checked by the service, closed note kept until Tstop opens again, phone Check this PC "Tstop closed"). Wording deviations for the trust rule named in the catalogue (Q2/Q4).
+- Gates: unit 571 pass, Windows CI, film, capture and check pass on the release head; audit CLEAN (run 20261213-080125). Built pictures beside the mockups sent (project files pairing-uninstall-built-2026-12-13/, quit-built-2026-12-13/).
+- Owner chose "Release 0.1.29 now" (13:11 PKT). Release run 49085777025: clean-pilot 0.1.29-7568b2eb9018; read back: signed-in release check returns 0.1.29, Web UI 20261213.02 on all three hosts. Docs PR #213.
+- Next: family PCs auto-update within about 6 hours (then a phone password reset reaches them); owner pairs Reema's laptop; R11 (Settings first frame); go/no-go 17 Dec.
+
 ## 2026-12-13 08:35 PKT checkpoint [claude]: catalogue C deployed and published; pairing faults R12/R13; Uninstall in Settings mockup
 
 - Owner ran deploy-tstop-37d3017.sh (~07:59 PKT): all 18 functions incl. resetFamilyPassword and deviceStanding; live probes answer 401 without credentials. Web publish run 49059191784 read back on halspot.com/tstop, tstop.web.app/tstop and the dashboard host: "Reset family password…" live (revision label still 20261212.02; 20261213.01 comes with 0.1.28).
