@@ -12,6 +12,21 @@ Last updated: 2026-12-14 [claude]
 - docs/design/DAILY_USE_STATES.md: 80 states (T30, A25, L25), 22 with no check, 24 marked as possibly wrong on screen today (trust rule), each with a fix. tstop PR #219 (docs only, open). Copy in SI/Personal/Tstop.
 - Next: Rashid reviews PR #219; catalogue + mockups for the new wording; failing checks before fixes; rounds 2 and 3.
 
+## 2026-12-14 07:45 PKT checkpoint [claude]: Windows 0.1.31 and web 20261213.05 released (first-use wording)
+
+- Owner approved the 15-screen first-use wording mockup 13 Dec 21:25 PKT. Web part (W2, W5, A2, A8, A9, A11, D3) live 13 Dec as web 20261213.04 (tstop PR #217).
+- Windows part, tstop PR #218 (main 7621d4e): Setup link "without an online account" removed (S1/S6); Update from X to Y / already installed / removed-from-family screens (S7-S10); pairing "No internet" (P4, only when Windows reports no network); code expiry in the QR link (A8); child window "Tstop is updating" with reopen after the update (C10); Settings "Updated to <version> at <time>" from the verified install receipt (C11).
+- Gates: PR checks, full Windows verify, first-install film (pairing ready 21 s), smoothness capture, audit CLEAN 20261214-021713. Built screens beside mockup sent; owner chose "Release 0.1.31 now" 14 Dec 07:17 PKT. Release run 49198537423; Web UI 20261213.05 read back on halspot.com, tstop.web.app and the dashboard host.
+- Lesson: a CI run started by dispatch did not notify the thread; it sat green overnight. Check run state directly.
+- Next: owner hands-on test of 0.1.31; fail-first checks for main-path gaps W1 S4 P3 P6 P7 A7 and C9; audit exit criteria per D8; go/no-go 17 Dec.
+
+## 2026-12-13 20:45 PKT checkpoint [claude]: first-use states written (grill-with-ui design interview)
+
+- Owner asked to use the grill-with-ui skill (github.com/jasonku09/grill-with-ui) because 0.1.26 to 0.1.30 each failed his first-use test. Vetted: MIT, Node built-ins only, no outside network calls, localhost only; 60 unit tests pass. Run on the owner's MacBook by Remote Control from a copy pinned at fc0de40; nothing installed into his skills, no software installed.
+- Owner took 14 decisions (all as recommended), incl.: "This computer only" hidden for the private release; a screen that is not sure says only the fact and one next step, with a time limit on every waiting line; Setup tells apart update / already installed / removed from family; only the family owner's Google account approves; a removed PC is uninstalled and set up fresh; GO needs the main path to pass, other gaps signed off one by one.
+- docs/design/FIRST_USE_STATES.md: 63 states, 18 with no check. Main-path gaps for GO: W1, S4, P3, P6, P7, A2, A7; C9 (PC's own password replaced at pairing) not proven in code, needs a fail-first check. tstop PR #216 (docs only).
+- Next: catalogue update and mockup of the new wording rows for owner approval; fail-first checks for the 7 main-path gaps and C9; audit exit criteria per D14; build, film every row; go/no-go 17 Dec.
+
 ## 2026-12-13 17:05 PKT checkpoint [claude]: Windows 0.1.30 and web 20261213.03 released (owner faults R14, R15 from Reema's laptop)
 
 - Owner installed 0.1.29 on Reema's laptop "on this computer only" (13:31 PKT) and found: R14 Settings > Connect to parent portal stuck on "Opening the pairing screen…"; R15 after the Parent controls password "another window pops up" instead of the parent view in place.
