@@ -1,9 +1,17 @@
 # tstop — Tstop
 
-Last updated: 2026-12-13 [claude]
+Last updated: 2026-12-14 [claude]
 
 
 
+
+## 2026-12-14 07:45 PKT checkpoint [claude]: Windows 0.1.31 and web 20261213.05 released (first-use wording)
+
+- Owner approved the 15-screen first-use wording mockup 13 Dec 21:25 PKT. Web part (W2, W5, A2, A8, A9, A11, D3) live 13 Dec as web 20261213.04 (tstop PR #217).
+- Windows part, tstop PR #218 (main 7621d4e): Setup link "without an online account" removed (S1/S6); Update from X to Y / already installed / removed-from-family screens (S7-S10); pairing "No internet" (P4, only when Windows reports no network); code expiry in the QR link (A8); child window "Tstop is updating" with reopen after the update (C10); Settings "Updated to <version> at <time>" from the verified install receipt (C11).
+- Gates: PR checks, full Windows verify, first-install film (pairing ready 21 s), smoothness capture, audit CLEAN 20261214-021713. Built screens beside mockup sent; owner chose "Release 0.1.31 now" 14 Dec 07:17 PKT. Release run 49198537423; Web UI 20261213.05 read back on halspot.com, tstop.web.app and the dashboard host.
+- Lesson: a CI run started by dispatch did not notify the thread; it sat green overnight. Check run state directly.
+- Next: owner hands-on test of 0.1.31; fail-first checks for main-path gaps W1 S4 P3 P6 P7 A7 and C9; audit exit criteria per D8; go/no-go 17 Dec.
 
 ## 2026-12-13 20:45 PKT checkpoint [claude]: first-use states written (grill-with-ui design interview)
 
