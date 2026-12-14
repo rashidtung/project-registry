@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-14 08:20 PKT [claude]
+Last updated: 2026-12-14 08:50 PKT [claude]
+
+> 2026-12-14 08:50 PKT [claude]: STANDING RULE (Rashid 08:45): manual operation. The app sends a command one time and stops; it never overwrites a change made by hand (controller, its own app, Auto-Tung; his wife also uses it). Only the protection offs act against a hand change (power cut, battery supply, level below 50%). r67 (`885d238`) pushed to `release` 08:47 on his card tap: heating switched off by hand during a heat stays off until the end of that heat time (09:00 / 19:00); Cancel in the app does the same; "Heat now" or a hand switch-on starts a heat again. Cause of his 08:43 complaint: r60 was still live (the updater waits while the element is on) and its day rule re-sent heating on. Forced install started 08:41 on his card tap; result pending.
 
 > 2026-12-14 08:20 PKT [claude]: r66 (`c5c6c27`) pushed to `release` 08:17 on Rashid's "stop controlling the water supply" and "yes publish it". Auto-Tung no longer controls the water supply: no refill times, no fill at 20% level, no switch-off of controller fills, no 10 s fill watch (one Settings switch `heater.fill_control`, default off; "Fill tank" by hand stays; element off below 50% level stays). Owner's scope statement 08:15: the app uses only heating on/off on the controller for the two targets (55°C 07:15-09:00 and 55°C at 19:00); remaining controller commands = heating on/off, heat temperature, mode to Manual if needed. Install on the Mac: check in progress.
 
