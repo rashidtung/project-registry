@@ -5,6 +5,14 @@ Last updated: 2026-12-14 [claude]
 
 
 
+## 2026-12-14 10:35 PKT checkpoint [claude]: round 1 daily-use fixes merged; web 20261214.01 live
+
+- Rashid approved the 12-screen round 1 wording mockup "as shown" (09:08 PKT).
+- Merged to tstop main: #220 counting (idle stops after 2 min, clock forward gives no new day, only what is on screen counts), #221 Time (Individual-time move asks "Give more time", no hidden caps, saved time zone shown), #222 Apps (every change saves by itself, "Applied on <PC> at <time>" with one Undo, website line), #223 Usage (bad figure shows Unknown, Today shows only Used/limit, Usage measure line), #224 web label.
+- Web UI 20261214.01 published (release run 49217877702, web only), read back on halspot.com, tstop.web.app and the dashboard host.
+- Windows side of these fixes is merged, NOT released: needs film + built screens beside the mockup, then Rashid's release card (0.1.32).
+- Still to build: New apps on Today (D5), deleted activity names in Usage (D6 PC side), row status only from the PC (A11, A23, A24), spent not reserved time (L3), server-clock report times (L17, L18), T14, T29, A15, L14. Then rounds 2 and 3.
+
 ## 2026-12-14 09:10 PKT checkpoint [claude]: daily-use states round 1 (Time, Apps & websites, time logging), docs PR #219
 
 - grill-with-ui (fc0de40, localhost on the office PC) run with Rashid; 14 questions, all answered as recommended (send #1, 09:00 PKT).
