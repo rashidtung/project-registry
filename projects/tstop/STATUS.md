@@ -1,9 +1,69 @@
 # tstop — Tstop
 
-Last updated: 2026-12-09 [claude]
+Last updated: 2026-12-14 [claude]
 
 
 
+
+## 2026-12-14 09:10 PKT checkpoint [claude]: daily-use states round 1 (Time, Apps & websites, time logging), docs PR #219
+
+- grill-with-ui (fc0de40, localhost on the office PC) run with Rashid; 14 questions, all answered as recommended (send #1, 09:00 PKT).
+- Decisions: idle stops counting after 2 min (not a playing video or a game in front); only what is on screen counts; forward clock jump gives no new day (server clock); one save model, every Apps/Time change saves by itself with one Undo; Move to Individual copies Shared time and asks as more time; deleted activity keeps history as "<name> (deleted)"; rules zone defines today; Today shows only Used / limit.
+- docs/design/DAILY_USE_STATES.md: 80 states (T30, A25, L25), 22 with no check, 24 marked as possibly wrong on screen today (trust rule), each with a fix. tstop PR #219 (docs only, open). Copy in SI/Personal/Tstop.
+- Next: Rashid reviews PR #219; catalogue + mockups for the new wording; failing checks before fixes; rounds 2 and 3.
+
+## 2026-12-13 17:05 PKT checkpoint [claude]: Windows 0.1.30 and web 20261213.03 released (owner faults R14, R15 from Reema's laptop)
+
+- Owner installed 0.1.29 on Reema's laptop "on this computer only" (13:31 PKT) and found: R14 Settings > Connect to parent portal stuck on "Opening the pairing screen…"; R15 after the Parent controls password "another window pops up" instead of the parent view in place.
+- Causes: R14 the pairing dialog opened inside the Settings page's WebView2 message handler (no WebView2 events reach a dialog loop run there). R15 Parent controls were shown in front at once, blank for about 1 s, 10 px off the child window near the screen edge.
+- Checks written first and failing on 0.1.29: Settings pairing UI check; new smoothness capture of the drop-down unlock. Both pass on 0.1.30. tstop PR #214 merged (main 263f70e); all PR checks green; audit CLEAN (20261213-092447). Built sheet: project files local-install-fixes-2026-12-13/.
+- Owner chose "Release 0.1.30 now" (16:52 PKT). Release run 49106165127: clean-pilot 0.1.30-a245989ceca7; read back: signed-in release check returns 0.1.30, Web UI 20261213.03 on all three hosts. Docs PR #215.
+- Watch: Apps editor UI check "adding a website stays unsaved" failed once and passed on the next run (now logs service calls on failure).
+- Next: Reema's laptop updates to 0.1.30 then pairs from Settings; family PCs auto-update; R11 (Settings first frame); go/no-go 17 Dec.
+
+## 2026-12-13 13:35 PKT checkpoint [claude]: Windows 0.1.29 and web 20261213.02 released (pairing fixes, Uninstall and Quit in Settings; carries 0.1.28)
+
+- Owner approved the pairing/Uninstall mockup (08:23 PKT), chose Quit for parents only with the family password (08:24 PKT), and approved the Quit mockup by message ("add these improvement get 1.0.29 ready", 12:39 PKT). 0.1.28 was folded into 0.1.29 and never released on its own (PR #211 closed as shipped in #212).
+- tstop PR #212 merged (main 5fa48f6): R12 phone approval (computer name from the QR link, reason above Approve, reset link on a wrong password); R13 "Connect your parent" on a computer not yet approved; Settings > Uninstall without a second password; Quit (tray item and Settings, family password checked by the service, closed note kept until Tstop opens again, phone Check this PC "Tstop closed"). Wording deviations for the trust rule named in the catalogue (Q2/Q4).
+- Gates: unit 571 pass, Windows CI, film, capture and check pass on the release head; audit CLEAN (run 20261213-080125). Built pictures beside the mockups sent (project files pairing-uninstall-built-2026-12-13/, quit-built-2026-12-13/).
+- Owner chose "Release 0.1.29 now" (13:11 PKT). Release run 49085777025: clean-pilot 0.1.29-7568b2eb9018; read back: signed-in release check returns 0.1.29, Web UI 20261213.02 on all three hosts. Docs PR #213.
+- Next: family PCs auto-update within about 6 hours (then a phone password reset reaches them); owner pairs Reema's laptop; R11 (Settings first frame); go/no-go 17 Dec.
+
+## 2026-12-13 08:35 PKT checkpoint [claude]: catalogue C deployed and published; pairing faults R12/R13; Uninstall in Settings mockup
+
+- Owner ran deploy-tstop-37d3017.sh (~07:59 PKT): all 18 functions incl. resetFamilyPassword and deviceStanding; live probes answer 401 without credentials. Web publish run 49059191784 read back on halspot.com/tstop, tstop.web.app/tstop and the dashboard host: "Reset family password…" live (revision label still 20261212.02; 20261213.01 comes with 0.1.28).
+- tstop PR #211 (draft): Windows 0.1.28 version bump (build 2026121301) plus BACKEND_STATE and ONLINE_PROJECT updates. Release card posted; merge and release only after owner approval.
+- Owner test on Reema's laptop (fresh 0.1.27): pairing stuck. R12: phone Approve stayed grey (no child preselected with two children, computer name empty; reason written below the button), so the password was never checked; family credential set, not reset. R13: a PC not yet approved shows a parent password box that cannot work. Owner given the steps to pair.
+- Owner request 08:20 PKT: uninstall available in Settings for parents. Mockup sent (project files pairing-uninstall-mocks-2026-12-13/): R12 web fix, R13 and computer-name prefill and Settings > Uninstall (no second password, Windows admin prompt once) in Windows 0.1.29. Approval card open.
+- Next: owner cards (0.1.28 release; mockup); failing checks before fixes; R11; go/no-go 17 Dec.
+
+## 2026-12-12 23:40 PKT checkpoint [claude]: family password reset from the phone and uninstall way out built (catalogue C), not deployed
+
+- Owner approved the C3 mockup "as shown" (22:36 PKT). tstop PR #210 merged (main 37d3017): cloud functions resetFamilyPassword (Google sign-in from the last 5 minutes; only a new salt and hash leave the browser) and deviceStanding (a computer asks with its own secret: member + new check value, or removed for 30 days after Remove); web Family password section and reset dialog (each computer shown only from its own report); Windows 0.1.28 code: the PC takes the new password, says once "changed from your phone", uninstall window "Forgot the family password?" and uninstall without password once the server says the computer was removed.
+- Gates: unit 562 pass, server tests pass, smoke PA-25 pass, audit CLEAN (run 20261212-175410), Windows CI pass (first run hung on a service call inside the unlock dialog constructor; fixed in 62a5348), film and smoothness capture pass.
+- Not deployed, not published, not released. Asked the privacy thread for the combined Cloud Shell deploy from 37d3017 (owner runs it). Order: functions deploy and read-back, then web publish, then Windows 0.1.28 release (owner approval).
+- R11 (Settings first frame) still open.
+
+## 2026-12-12 21:20 PKT checkpoint [claude]: Windows 0.1.27 and web 20261212.02 released (clean uninstall, reinstall fix)
+
+- R10 (high, owner 20:35 PKT): 0.1.26 reinstall on Reema study showed "Update Tstop" and no pairing. Cause: Setup chose update whenever C:\ProgramData\Tstop\settings.json existed; the uninstall had left the data folder (connection to a computer already removed from the family). Manual clean-up steps sent. First-install film now runs after leaving that data (check W7.06): failed on 0.1.26 (run 48992672321), passes on the fix.
+- Owner 20:44 PKT: publish the fix; wants a clean one-click uninstall with no restart.
+- tstop PR #208 merged (main 6569873): Setup updates only an installed Tstop and clears leftover data before a fresh install; one-window uninstall in the Tstop look (catalogue B: always removes everything, ends Tstop's own programs, retries 15 s so no restart unless a file stays locked, honest restart/failure states); pressed buttons (catalogue A) on web and Windows; version 0.1.27 build 2026121202. Gates: unit 555, audit CLEAN (79 pass), Windows build + uninstall UI test pass, film W7.02-06 pass (QR 23.8 s).
+- Smoothness capture showed one 80 ms partial Settings frame (R11, low; same pages passed on the previous build). Owner chose "Release now" (21:00 PKT).
+- Release run 48995511059: clean-pilot 0.1.27-32f35ee75e1b; read back 12 Dec ~21:15 PKT: Web UI 20261212.02 on all three hosts, signed-in download check returns 0.1.27. Docs PR #209.
+- Next: owner uninstalls Reema study (old uninstaller, Keep settings unticked) and installs 0.1.27; family PCs auto-update to 0.1.27; fix R11; C3 phone password-reset mockup for approval, then C (needs a functions deploy); go/no-go 17 Dec.
+
+## 2026-12-12 20:30 PKT checkpoint [claude]: Windows 0.1.26 and web 20261212.01 released (install flow v2)
+
+- 9 Dec: independent review of 0.1.25 (Fable 5.2): 0 critical, 1 high (R01), 2 medium (R02, R03), 5 low (R04-R08).
+- 12 Dec owner test on a third PC (Reema study, his family account): install worked; faults: phone plan refused by the PC (R01), Chrome/Edge blocked by the plan (R09), setup card lingered, download step unclear, phone sign-in after scan gave no context.
+- Owner decisions 12 Dec (cards): starting plan chosen "On the PC in Setup" (15:16 PKT); install flow v2 mockup "Approve as shown" (16:17 PKT); "Release both now" (20:02 PKT).
+- tstop PR #206 merged (main a6560dd): R01-R03, R09, install flow v2 (Setup Start with chips, plan written before the service starts, parity fixture with the web plan, QR carries the choice, phone hides Start with and ticks the plan only from the PC's rules, "Now open the file" download page), version bump 0.1.26 build 2026121201. Gates: unit 552 pass, audit CLEAN, Windows build + UI tests pass, first-install film W7.02-05 pass (QR 23.8 s), smoke PA-23 new.
+- Release run 48989954262: website deployed, clean-pilot release 0.1.26-db1c7c6eee50 (setup 25,512,960 B). Read back 12 Dec ~20:25 PKT: Web UI 20261212.01 on halspot.com/tstop, tstop.web.app/tstop and the dashboard host; signed-in download check returns 0.1.26. Docs PR #207 (current state).
+- Owner reset Reema study (removed from family, uninstalled) and will reinstall 0.1.26.
+- Owner approved (20:17 PKT) the mockup for 0.1.27 (project files uninstall-mocks-2026-12-12): A pressed buttons keep their size with a spinner, nothing moves; B uninstall window in the Tstop look with steps, Tstop closes its own parts, no "keep settings" box; C forgotten family password: remove from family then uninstall without password, plus a phone reset of the family password (Google re-auth). C needs a cloud function deploy (owner approval at deploy time).
+- Open question to owner: where tstop.native / the connector were listed during uninstall.
+- Next: confirm both family PCs report 0.1.26; owner's reinstall result; build 0.1.27; go/no-go 17 Dec.
 
 ## 2026-12-09 07:35 PKT checkpoint [claude]: stale PR triage applied (owner chose "Apply all as recommended")
 

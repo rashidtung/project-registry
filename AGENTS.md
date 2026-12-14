@@ -1,6 +1,6 @@
 # Project Registry — Operating Rules for AI Agents
 
-This repository is the single master index of Rashid's projects. It applies equally to Codex, ChatGPT and Claude. No tool's own memory, chat history or project feature is authoritative; this repository and the project folders it points to are.
+This repository is the single master index of Rashid's projects. It applies equally to Claude, Codex, Gemini and ChatGPT. No tool's own memory, chat history or project feature is authoritative; this repository and the project folders it points to are.
 
 ## Locations
 
@@ -10,7 +10,7 @@ This repository is the single master index of Rashid's projects. It applies equa
   - Mac: `~/OneDrive` (Finder shows it as `OneDrive`)
 - `SI` marks everything Rashid works on with AI tools. If the storage provider changes, the whole `SI` folder moves as one unit and only the root paths above change. Never create a project folder on OneDrive outside `SI`.
 - Migration into `SI` ran on 2026-12-04 (record: `docs/SI_MIGRATION_PLAN.md`). A row whose path does not start with `SI/` has not moved yet; use the path as written and do not move it yourself.
-- iCloud Drive holds only projects the owner has pinned there (personal material). Their `Files location` is written `iCloud: <path>`, relative to the iCloud Drive root. A pinned project stays on iCloud permanently: no `SI` folder, never moved or copied to another drive. If iCloud Drive is not available on the machine in use, say so and stop; do not work on a copy elsewhere.
+- iCloud Drive is not used for project work (owner decision 2026-12-09, replacing the earlier iCloud-pin rule): the office PC cannot work from it. Everything worked on with AI tools lives under `SI` on OneDrive. Planned later move: `SI` to Google Drive as one unit.
 - A project lives on exactly one drive. Never keep working copies of the same project on both.
 - Registry clone on the Mac: `~/dev/project-registry`. When an instruction names a Windows path (`C:\Users\rashid.iqbal\...`, `D:\OneDrive\...`), use the equivalent location on the Mac.
 
@@ -24,6 +24,16 @@ Rashid works on every project from either his Mac or his office PC. Anything you
 ## Where generated files go
 
 Applies to every tool and every file produced for a project (documents, spreadsheets, drawings, exports, scripts). Decided 2026-12-04.
+
+### SI boundary (owner rule, 2026-12-09)
+
+Every file a tool generates for the owner is saved inside `SI`, whether the work belongs to a project or to a chat session with no project. Nothing generated is left anywhere else on OneDrive or on either machine. The owner must be able to find, copy or move all generated work from one location.
+
+- Project work: the project's folder under `SI`, resolved in the order below.
+- Chat or task with no registered project: the `SI` folder the owner names. If he names none, ask once where under `SI/Office` or `SI/Personal` the file goes. Never save outside `SI` as a fallback.
+- Tool sandboxes, temp folders and scratch folders are working space only. Copy the result into `SI` before the reply that delivers it.
+- Not covered: this registry, skills and code, which live in GitHub (see Both machines, always).
+- If the session cannot reach `SI`, say so, hand the file over in the chat and state the `SI` path where it belongs. Do not write it to another local folder instead.
 
 Each project has folders in three roles:
 
@@ -45,7 +55,6 @@ Rules:
 - Never write to a folder that is not registered for the project. No registered folder, or `No folder found`: ask before saving.
 - A deliverable is not delivered while it exists only in a chat, a tool sandbox, Downloads, Desktop, Documents or a tool's own folder (`Documents/Claude`, `Documents/Codex`, `outputs`).
 - State the saved path in the reply.
-- iCloud-pinned projects follow the same rules inside their iCloud folder.
 
 ## Where project status lives
 
@@ -71,14 +80,27 @@ Chats have no reliable end. Update the status location and INDEX.md:
 
 1. Update the project's status location: current state, open actions, blockers. Record confirmed decisions with date (`DECISIONS.md` in the repo, or the pack's DECISION_REGISTER.md).
 2. Update the project's row in INDEX.md: Status, Next action, Last updated.
-3. Commit and push. Message format: `<project-id>: <summary> [<tool>] YYYY-MM-DD`, where `<tool>` is `codex`, `chatgpt` or `claude`.
+3. Commit and push. Message format: `<project-id>: <summary> [<tool>] YYYY-MM-DD`, where `<tool>` is `claude`, `codex`, `gemini` or `chatgpt`.
 
 ## Tool identification
 
 - Codex in any form (app, CLI, IDE extension, cloud) tags its work `codex`, even though it runs under a ChatGPT account. Codex writes and commits directly and never outputs a `REGISTRY UPDATE` block.
-- Claude tags `claude`. ChatGPT chat tags `chatgpt`.
+- Claude tags `claude`. Gemini in any form (CLI, app, IDE) tags `gemini` and, where it has file and git access, writes and commits directly like Codex. ChatGPT chat tags `chatgpt`.
 - All registry commits go to `main`. If your environment can only push to a side branch (e.g. `claude/...`), say so in your reply and give the branch name so the owner can merge it; never leave registry state on a branch silently.
 - Every update also sets the `Last updated: YYYY-MM-DD [tool]` line in the status file and the `Last updated` cell of the project's INDEX.md row, even when Status and Next action are unchanged.
+
+## Switching tools (owner framework, 2026-12-09)
+
+The owner works with three tools, Claude, Codex and Gemini, and may switch between them at any time on any project folder under `SI`. The tools are interchangeable; the state is not theirs.
+
+- Project files live in the project's folder under `SI`. Project state lives in its status location. The registry (this repo) is the index. Nothing else counts: not a tool's memory, chat history, project feature or scratch folder.
+- One tool at a time per project folder. Do not start work in a folder while another tool's session is still writing there.
+- Handover out: before the owner switches away, or on "checkpoint", bring the status location and the INDEX.md row up to date, commit and push. A session that ends without this has not handed over.
+- Handover in: run Session start (pull, INDEX.md, status location) before any work, even if the same tool worked on the project earlier.
+- If the status location and the files on disk disagree, say so and ask; do not resolve it from your own memory.
+- Entry files: every tool must reach this AGENTS.md. Codex reads `AGENTS.md`; Claude reads `CLAUDE.md`; Gemini reads `GEMINI.md`. The last two are one-line pointers to AGENTS.md. Keep rules only in AGENTS.md, never in the pointers. Global (per-machine) instruction files have master copies in `docs/` (`claude-global-CLAUDE.md`, `codex-global-AGENTS.md`, `gemini-global-GEMINI.md`).
+- Architecture, three layers: GitHub (this registry) owns the structure and rules; the drive holds the files under `SI`; the tools do the work and are chosen per task by capability. When a tool cannot do a task, say so plainly and name the limitation so the owner can switch; record it in `docs/TOOL_CAPABILITIES.md`. Check that file before starting an unfamiliar task type.
+- Storage: the `SI` root is on OneDrive now; Google Drive is the planned later home. A provider change moves `SI` as one unit and edits only the root paths under Locations.
 
 ## Project lifecycle (the registry decides; app sidebars follow)
 
