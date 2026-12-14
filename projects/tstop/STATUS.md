@@ -5,6 +5,13 @@ Last updated: 2026-12-14 [claude]
 
 
 
+## 2026-12-14 09:10 PKT checkpoint [claude]: daily-use states round 1 (Time, Apps & websites, time logging), docs PR #219
+
+- grill-with-ui (fc0de40, localhost on the office PC) run with Rashid; 14 questions, all answered as recommended (send #1, 09:00 PKT).
+- Decisions: idle stops counting after 2 min (not a playing video or a game in front); only what is on screen counts; forward clock jump gives no new day (server clock); one save model, every Apps/Time change saves by itself with one Undo; Move to Individual copies Shared time and asks as more time; deleted activity keeps history as "<name> (deleted)"; rules zone defines today; Today shows only Used / limit.
+- docs/design/DAILY_USE_STATES.md: 80 states (T30, A25, L25), 22 with no check, 24 marked as possibly wrong on screen today (trust rule), each with a fix. tstop PR #219 (docs only, open). Copy in SI/Personal/Tstop.
+- Next: Rashid reviews PR #219; catalogue + mockups for the new wording; failing checks before fixes; rounds 2 and 3.
+
 ## 2026-12-14 07:45 PKT checkpoint [claude]: Windows 0.1.31 and web 20261213.05 released (first-use wording)
 
 - Owner approved the 15-screen first-use wording mockup 13 Dec 21:25 PKT. Web part (W2, W5, A2, A8, A9, A11, D3) live 13 Dec as web 20261213.04 (tstop PR #217).
