@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-14 08:15 PKT [claude]
+Last updated: 2026-12-14 08:20 PKT [claude]
+
+> 2026-12-14 08:20 PKT [claude]: r66 (`c5c6c27`) pushed to `release` 08:17 on Rashid's "stop controlling the water supply" and "yes publish it". Auto-Tung no longer controls the water supply: no refill times, no fill at 20% level, no switch-off of controller fills, no 10 s fill watch (one Settings switch `heater.fill_control`, default off; "Fill tank" by hand stays; element off below 50% level stays). Owner's scope statement 08:15: the app uses only heating on/off on the controller for the two targets (55°C 07:15-09:00 and 55°C at 19:00); remaining controller commands = heating on/off, heat temperature, mode to Manual if needed. Install on the Mac: check in progress.
 
 > 2026-12-14 08:15 PKT [claude]: SIMPLE HEATER RULES (Rashid 14 Dec 07:38: "55 degree before 9 am and 7 pm", "everyday", "on all other times we will manage manually", "it can heat anytime as long as these conditions are met"). r65 (`809b17a`, `claude/lan-server`) pushed to `release` 08:13 on his card tap (r64 was published 07:16). Rules, each day: (1) 55°C at 07:15, element keeps 55°C until 09:00 (restart 1°C below the target); (2) 55°C at 19:00, start from the heat rate; (3) heat for these at any time, grid and peak hours included; (4) no other automatic heat (solar surplus, day heat, night heat off; switches in Settings: `heater.solar_on`, `heater.day_grid_on`, `heater.night_floor_on`, `peak.element_off`); (5) battery never supplies the element; element off in a power cut and below 50% level. Weekend settings removed (one set of times). Refill unchanged (09:00, and 20% lower limit). Install on the Mac: check in progress. DECISION (Rashid 08:13): the unreported cold-water top-up is NOT investigated further; no more tests or watches on it; do not raise the pump power switch again unless he does.
 
