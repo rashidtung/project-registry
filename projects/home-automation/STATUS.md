@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-14 22:20 PKT [claude]
+Last updated: 2026-12-14 22:25 PKT [claude]
+
+> 2026-12-14 22:25 PKT [claude]: r68 (`86d646a`) pushed to `release` 22:22 on Rashid's card tap. The heat start time now uses the heat rate measured in the last full morning and evening heats (middle value of the last 5; fixed 7°C/h until 2 heats are measured) and a margin from Settings (`heater.heat_margin_min`, 20 min; `heater.rate_learn`, `heater.rate_learn_heats`). No weather input (owner informed, accepted "ok"). Installs by itself when the element is off; install not yet verified.
 
 > 2026-12-14 22:20 PKT [claude]: r67 (`885d238`) is LIVE on the Mac since 10:27 PKT (the updater installed it by itself when the element went off; a forced start was refused by the Mac's permission check). Verified 22:18: plan = 55°C 07:15-09:00 and 55°C at 19:00, no other automatic heat, water supply control off, no water supply command and no repeated heating-on since the install. First evening heat: power cut 17:17-18:18 delayed it; tank 53°C at 19:00 (target 55°C). Open: margin for power cuts before 19:00 (not decided).
 
