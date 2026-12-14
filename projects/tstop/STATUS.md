@@ -80,6 +80,22 @@ Last updated: 2026-12-14 [claude]
 - Open question to owner: where tstop.native / the connector were listed during uninstall.
 - Next: confirm both family PCs report 0.1.26; owner's reinstall result; build 0.1.27; go/no-go 17 Dec.
 
+## 2026-12-09 07:35 PKT checkpoint [claude]: stale PR triage applied (owner chose "Apply all as recommended")
+
+- Closed with a note: tstop #60, #89, #105, #125, #109 (branches shared no history with main; fixes on main or superseded).
+- S08 action pinning redone: tstop PR #204 merged (main 2f07271). Every workflow action pinned to the commit its tag ran on 9 Dec; new check tools/workflow-pins.test.mjs fails on an unpinned action. Audit CLEAN; film and capture runs passed. Not done (owner's call): "production" environment gate (would add approval to every web publish) and branch protection on main (owner-only setting).
+- tstop #166 (audit check D6.07, finds A43 date format) updated to main and merged (main d080148); audit CLEAN, 12 expected-fail; ledger now 17 (13 medium, 4 low).
+- ONLINE_PROJECT.md current state updated (PR #205). No open tstop PRs.
+
+## 2026-12-08 22:45 PKT checkpoint [claude]: tstop handover docs refreshed for Claude/Codex/Gemini (PR #203 merged)
+
+- Owner asked for clean Claude ↔ Gemini handoffs through the tstop repo. tstop PR #203 merged (main f821bd4; audit change run CLEAN, 75 pass; suites 538/538, functions 56/56); docs only, no publish.
+- ONLINE_PROJECT.md top = "Current state — 8 December 2026" table with evidence per line. Confirmed: web 20261208.01 read back 8 Dec on halspot.com/tstop, tstop.web.app/tstop and the dashboard host; Windows 0.1.25 published 7 Dec (run 47758445146); 0.1.24 was never published; functions + rules deployed 6 Dec 17:34 UTC from cf64d9c; halspot.com /privacy and /terms are 404 (S06 open); soojha.com is redirect-only, not retired. Family PCs on 0.1.25 per 7 Dec device reports (not re-read 8 Dec).
+- docs/BACKEND_STATE.md: last-deploy record and main-vs-deployed difference (one allowedOrigins line from PR #193, not needed while the env var holds).
+- AGENTS.md "Handover documents" rule: PRs that ship or change release state update ONLINE_PROJECT.md top; functions/rules PRs and owner deploys update BACKEND_STATE.md. AGENTS.md is the only home for shared rules; new CLAUDE.md and GEMINI.md only point to it.
+- Owner list item B1 is out of date: 0.1.25 is already published and on both family PCs. Still open for the owner: office-desktop install test, soojha.com cleanup, S06 wording, SECP objection reply, S04, S08 branch protection.
+- Stale PR triage (#60, #89, #105, #109, #125, #166) sent to the owner for a decision (applied 9 Dec, entry above).
+
 ## 2026-12-07 10:50 PKT checkpoint [claude]: Windows 0.1.25 released (owner approved on card)
 
 - Owner asked for 0.1.25 to test the install on his office desktop, then chose "Publish to website now" on the card (7 Dec 10:07 PKT), knowing the same channel updates Muid's and Bazil's PCs within about 6 hours.
@@ -90,6 +106,30 @@ Last updated: 2026-12-14 [claude]
 - A64: no rule save on the family computers since the 6 Dec 22:34 PKT redeploy; next passive check 8 Dec.
 - Next: confirm both family PCs report 0.1.25; owner's office-desktop install test.
 
+## 2026-12-07 09:50 PKT checkpoint [claude]: Halspot website Release 1 (part) live: home, help, contact
+
+- Owner agreed design B (one design system) and said "lets publish". tstop PR #200 merged (main 9c6bd40): public-site components added to the catalogue (section 11, site.css); home rewritten with the whole Tstop story (Tstop product page removed, /products/tstop redirects to /); new /help and /contact. Copy written to the owner's writing-style skill; unverified claims removed. Audit change run CLEAN (75 pass, 11 expected fails); first-install film and smoothness capture pass (base capture flaked once, re-run passed). Web published (release run 47749688932); read back live on halspot.com.
+- Note: home page shows the 0.1.25 QR pairing flow; the live installer is still 0.1.23 until the RC.
+- Waiting on owner: approve privacy policy and pilot terms wording (Claude Doc https://claude.ai/artifact/7S6a9aaZf6dz5A4imetPeW; proposals: PKR 10,000 liability cap, 14-day notice, Lahore courts). Then build /privacy and /terms and link them in the footer.
+- Open: tools.html and download.html still use the old soojha.css look.
+
+## 2026-12-07 08:45 PKT checkpoint [claude]: Halspot website proposal; halspot.com email forwarding live
+
+- Owner asked to start the Halspot company website. Proposal (Claude Doc): https://claude.ai/artifact/Vx9b7YpQQVf3TfreKuYUPv. Release 1 by 11 Dec (Home, Tstop, Help, Privacy, Contact) so the 13 Dec RC film starts at the site; Release 2 after SECP (About, legal name). Gaps found: no privacy policy, contact or company identity on halspot.com (blocks Google sign-in brand verification, Play, store listings); product page still describes code pairing, not 0.1.25; home and product pages use studio.css outside the design-system gate.
+- Owner decisions: he is named operator until SECP approves; site shows "Lahore, Pakistan" only.
+- Done: Cloudflare Email Routing on halspot.com (MX, SPF, DKIM added); support@halspot.com and privacy@halspot.com forward to the owner's Gmail (verified destination). Site A record unchanged; halspot.com read back OK.
+- Waiting on owner: design direction (recommended B, one design system), terms of use in Release 1 or 2.
+
+## 2026-12-07 00:10 PKT checkpoint [claude]: halspot.com live; soojha.com redirects to it
+
+- Owner: "let make halspot live", and soojha.com is to be sold. Done in the owner's Mac Chrome: Firebase Hosting halspot.com connected (certificate live), www.halspot.com -> halspot.com; Cloudflare records DNS only; Auth authorised domain and OAuth client origin/redirect for halspot.com.
+- Functions allow halspot.com: combined deploy deploy-tstop-cf64d9c-b.sh run by the owner 6 Dec 22:34 PKT (privacy thread).
+- tstop PR #193 merged (409342e): site, sign-in, pairing, QR and Windows links (0.1.25) to Halspot / halspot.com; web published (run 47687390788, after the M09 day-boundary test fix PR #198).
+- tstop PR #199 merged (6213704): last soojha.com links on tools and download pages, CSP frame-src, new brand-links test; audit CLEAN (75 pass); web published (run 47688907132); read back live: 0 soojha on /, /tools, /download.
+- Firebase Hosting: soojha.com and www.soojha.com now redirect to halspot.com. Verified: soojha.com/tstop -> halspot.com/tstop; www.soojha.com/pair#device..code -> halspot.com/pair with the QR shown (path and hash kept). Installed 0.1.23/0.1.24 parent links keep working.
+- Sale of soojha.com: not before 0.1.25 is on both family PCs AND soojha.com is removed from Auth domains, OAuth client, functions origins (hard-coded list in index.js = code PR + functions deploy via the privacy thread), hosting and DNS. Earliest ~20 Dec (Cloudflare buyer); other registrar from 13 Jan 2027. Plan section 6.
+- Open: homepage wording "Hal means solution." awaiting owner OK.
+
 ## 2026-12-06 13:05 PKT checkpoint [claude]: Windows 0.1.25 install and pairing flow merged (not released); phone approval screens live (web 20261206.09)
 
 - tstop PR #196 merged (main 0613396): Setup screens 1, 2, 6, 8 native; Setup hands its exact place to the pairing window drawn by the child's own Tstop app (screens 3 and 5), QR inside Tstop. First-install film W7.02 to W7.05 all pass (pairing ready 24 s after Install, one window, no empty desktop); A63 ledger entries removed; change run CLEAN (72 pass, 0 out of date). Windows 0.1.25 is not released: owner approval at RC (13 Dec).
@@ -97,6 +137,49 @@ Last updated: 2026-12-14 [claude]
 - tstop PR #197 (draft): phone screen 4 and dashboard screen 7 (approve.html): child chips, computer name, Start with (same rules as another computer / recommended plan / no limits) sent after the computer connects; web 20261206.09. Four deviations from the mockup sent to the owner for approval before publish (chips, family password field, "Device ID" sub line, progress checklist).
 - 13:05 PKT: owner approved the 0.1.25 film ("This is fine") and the four deviations (card "Approve and publish"). PR #197 merged (main cf64d9c, audit CLEAN 75 pass) and web 20261206.09 published; read back live on soojha.com/tstop, tstop.web.app and the dashboard host.
 - Waiting on owner: rules deploy (A64); functions deploy (A62); email invites (A60); exit criteria 15-16.
+
+## 2026-12-06 10:25 PKT checkpoint [claude]: Halspot rebrand built and held; cutover plan
+
+- Owner asked to revise the soojha.com site to the new company name Halspot (Tstop stays the product). Legal name not printed until SECP approves.
+- Inventory done (repo + live DNS): soojha.com is Firebase Hosting site `tstop` (DNS only, no email); halspot.com is on the same Cloudflare account with no records. Installed PCs call the functions host directly, so they keep working; soojha.com is only in two parent links.
+- tstop PR #193 (draft, held): website, sign-in, pairing and QR text and hosts to Halspot / halspot.com; functions allow halspot.com (soojha.com kept); Windows links and installer Publisher for 0.1.25. Text only, no look change. Tests pass (470 + 56).
+- Recommendation: land before the 0.1.25 RC (13 Dec), domain live by 10 Dec; if owner steps miss 11 Dec, 0.1.25 ships fully as Soojha (no half rename).
+- Plan: project files halspot-rebrand-2026-12-06/ (copy OneDrive SI/Personal/Tstop/halspot-rebrand-2026-12-06).
+- Waiting on owner: approve website wording; Firebase custom domain halspot.com + Cloudflare records (grey cloud); Auth authorised domains; OAuth client redirect URI; functions deploy with the new origins (fold into next combined script); then soojha.com set to redirect.
+
+## 2026-12-06 09:30 PKT checkpoint [claude]: SECP incorporation of Halspot started; name reservation submitted and paid
+
+- Rashid asked to do the SECP registration now (company name Halspot chosen 6 Dec; halspot.com registered).
+- Guide and paste-ready application text prepared from SECP sources: project files secp-halspot-2026-12-06/ and OneDrive SI/Personal/Tstop/secp-halspot-2026-12-06/. Online fees per S.R.O. 1806(I)/2024: name reservation PKR 1,000; incorporation (capital up to PKR 100,000) PKR 5,500; NTN auto via FBR.
+- Recommended: Single Member Company "Halspot (SMC-Private) Limited", authorised capital PKR 100,000 (10,000 x PKR 10), real registered address from day one (must match D-U-N-S and Play exactly).
+- Decided (Rashid 6 Dec): sole owner, SMC; nominee wife (Spouse); registered office 128-E, Model Town, Lahore.
+- 09:53 PKT: name reservation HALSPOT (SMC-PRIVATE) LIMITED submitted and paid by Rashid (Application ID 20261206_45280329; card charge PKR 1,244); SECP status "under review". Next: wife's LEAP account + PIN, then incorporation after approval (PKR 5,500).
+
+## 2026-12-06 09:00 PKT checkpoint [claude]: company and umbrella brand name changed — Halspot (supersedes Mufeedo)
+
+- Rashid chose **Halspot** ("lets go with halspot", 6 Dec 08:56 PKT). *Hal* (حل, हल) = solution in Urdu, Arabic and Hindi; "the place for solutions". Two syllables, plain spelling. Company to be "Halspot (Private) Limited" (or SMC-Private). Supersedes the 5 Dec Mufeedo decision; Tstop stays a product name.
+- Checks on 6 Dec 2026: halspot.com free (Verisign RDAP, rechecked 08:56 PKT) and halspot.app free (Google Registry); SECP name search clear (Halspot, Hal Spot); USPTO HALSPOT no results; Google Play no results. Readings: no negative reading found; Hindi हल also means plough (harmless); bare "HAL" evokes HAL 9000 / Hindustan Aeronautics but the compound reads as one word. WIPO and Pakistan IPO not searched.
+- Rejected on the way (6 Dec): Soojkit (sooj = swelling), Faizkit, Fazekit (fazekit.com taken), Halkit (halkit.com held at Namecheap to 2031, not for sale). Alternative noted: Halkits (.com free, SECP clear).
+- Nothing bought or registered by Claude. Shortlist: project files brand-naming/Tstop-brand-name-shortlist-2026-11-26.md.
+
+### Open actions (naming) — replace the 5 Dec list
+1. DONE 6 Dec 2026: halspot.com registered at Cloudflare Registrar (owner account, Active, auto-renew on, expires 6 Dec 2027). halspot.app not registered (optional).
+2. Owner: SECP name reservation and incorporation of Halspot (Private) Limited; Claude drafts once owner answers: shareholders/SMC, directors, registered address, authorised capital, business line, eServices email and mobile.
+3. Owner: D-U-N-S with the exact SECP legal name and address; then Google Play company account with the same name and address.
+4. Lawyer: WIPO Global Brand Database and Pakistan IPO trademark search before filing.
+
+## 2026-12-05 10:55 PKT checkpoint [claude]: company and umbrella brand name chosen — Mufeedo (SUPERSEDED 6 Dec by Halspot)
+
+- Rashid chose **Mufeedo** (from Arabic/Urdu *mufeed*, "useful") as the company and umbrella brand name. It replaces Soojha/soojha.com as the umbrella; Tstop stays a product name. Company to be registered as "Mufeedo (Private) Limited" (or SMC-Private) with SECP, then D-U-N-S, then the company Google Play account.
+- Checks on 5 Dec 2026: mufeedo.com free (Verisign RDAP, rechecked 10:55 PKT) and mufeedo.app free (Google Registry); SECP name search clear (Mufeed 1: Sitara Mufeed Enterprises; Mufid 0); USPTO MUFEEDO and MUFEED no results; Google Play no Mufeedo app (a few "Mufeed" Arabic-learning apps); no sanctions or negative association found. WIPO search did not complete; Pakistan IPO not searched online.
+- Risks: mufeed.com is owned by Mufeed Company (Saudi listed events firm); mofeedo.com and mufido.com are held by others, and mofeed.com redirects to a scam page, so the name should always be shown written. Nothing bought or registered by Claude.
+- Shortlist and every round of checks: project files brand-naming/Tstop-brand-name-shortlist-2026-11-26.md.
+
+### Open actions (naming)
+1. Owner: register mufeedo.com and mufeedo.app today (standard price).
+2. Owner: SECP name reservation and incorporation of Mufeedo (Private) Limited.
+3. Owner: D-U-N-S application with the exact SECP legal name and address; then Google Play company account with the same name and address on the payments profile.
+4. Lawyer: WIPO Global Brand Database and Pakistan IPO trademark search before filing a trademark.
 
 ## 2026-12-04 22:05 PKT checkpoint [claude]: Muid's old plan restored; A64 rule saves refused since 3 Dec (web fix live, rules deploy pending); first-install film
 
@@ -165,6 +248,25 @@ Last updated: 2026-12-14 [claude]
 - Known limit: an accepted condition that ends and returns while no dashboard is open stays accepted (shown as accepted); a full fix needs the PC to report when a condition started (Windows release).
 - Rules loosened is not counted as an alert (it is the parent's own change); Keep it now syncs through the same record.
 
+## 2026-12-03 16:30 PKT checkpoint [claude] — privacy fixes live
+
+- Owner ran the combined Cloud Shell deploy (16:10 PKT): new database rules, 16 functions from e11e464 (main 7152e03 with reconnect fix PR #180, plus PR #173), test parent invited, daily cleanup 03:00 UTC. Owner confirmed both family PCs show "Monitoring on" afterwards.
+- tstop PR #181 merged (main 5b830be, audit CLEAN): Menu > Account and data with Delete account (typed confirmation, Google re-sign-in after 10 minutes); Remove dialog now says history is deleted and the PC keeps its last rules (old text "stops following your rules" was false); catalogue "Confirm dialog" section. Web UI 20261203.12 live, read back (deleteAccount answers 401 signed out).
+- Owner created the "Protect main" ruleset (PR required, 0 approvals, check must pass, no force-push or deletion), verified via API.
+
+### Open actions (privacy and security)
+1. Claude: enforce the Content-Security-Policy (now report-only) after a signed-in read-back with no violations.
+2. Owner: operator name and contact for the privacy page (S06); publisher signing enrolment (S04); website-name minimisation decision (S16); privacy-lawyer review.
+3. Child "What your parent can see" notice (approved) ships with the child view Windows build after the audit.
+4. New request (16:28 PKT): a framework for acknowledging and managing alerts (Bazil's PC administrator-account alert stays after acknowledgement). Separate thread.
+
+## 2026-12-03 16:15 PKT checkpoint [claude] — test parent invited; test dashboard opens with an empty family
+
+- Owner ran the single combined Cloud Shell deploy (privacy thread's `deploy-tstop.sh`) at 16:10 PKT: new rules, 16 functions from commit e11e464, daily cleanup, test parent added to the allowlist and its pilot entry stored.
+- `invite-test-parent.sh` is retired (stub, changes nothing). Function deploys are issued only by the privacy and security thread.
+- Read back 16:13 PKT, read-only: the test account (rashidatatung@gmail.com) opens soojha.com/tstop on Family with "0 children · 0 computers".
+- Next (owner): enable Windows Sandbox as admin on Muid's PC and pair a Sandbox Tstop install under the riqba login to the test account. Then Claude proves F04, F06, F30, F07 and removal there. Sandbox cannot prove restart, reinstall or overnight cases.
+
 ## 2026-12-03 16:05 PKT checkpoint [claude]: Windows 0.1.24 merged (tstop PR #177), release awaiting owner approval
 
 - Windows 0.1.23 + web .07 were published 3 Dec 12:46 PKT (release 0.1.23-a73681438c0e).
@@ -177,6 +279,17 @@ Last updated: 2026-12-14 [claude]
 - FC04: the reconnect function will send the loosening confirmations (the audit thread owns this; it needs a function deploy approval).
 - Next for 0.1.25: FX03, FX01, then FX13 to FX15, the native count tiles, and mockups for FX19 to FX21 and FX26.
 
+## 2026-12-03 15:30 PKT checkpoint [claude] — privacy fixes merged, web published; one combined deploy with owner
+
+- Owner approved all six fix groups and "Deploy now via Cloud Shell". tstop PR #173 merged (main 5ff811d) after hosted checks, Windows checks and the release audit (CLEAN). It contains: new database rules (S01: a computer reads/writes only while its enrolment is active and can add itself only to its enrolled owner's list; M3/M5 closed fields); rules emulator tests SR-01..SR-16 in pr-checks (S02; SR-11/SR-12 fail on the old rules); deletion on Remove, a deleteAccount endpoint and a daily retention prune at 03:00 UTC (S03, M1, M4, M6); token revocation for removed/replaced PCs (M2); hashed enrolment rate keys; child status snapshot no longer carries undo rules (S19, ships with the next Windows release); report-only CSP header.
+- Web published from main 5ff811d (release.yml web_only, run 47085280589, both hosting sites "release complete"). Live read-back not possible from the cloud (hosts blocked).
+- One combined Cloud Shell deploy owns all function changes: project files `tstop-release/deploy-tstop.sh` (privacy fixes + reconnect fix PR #180 + test-parent invitation; keeps the live allowlist). invite-test-parent.sh and deploy-privacy-fixes.sh are retired. Only one thread may issue a functions deploy script at a time.
+
+### Open actions (privacy and security)
+1. Owner: run `bash deploy-tstop.sh` in Cloud Shell and report "deployed" (rules + 16 functions + daily cleanup). The first cleanup permanently deletes data of computers removed more than 30 days ago.
+2. Claude after deploy: confirm both PCs still report; enforce the CSP after a clean read-back; change the Remove dialog text (history is now deleted); catalogue mockups for Delete account and the child "what your parent can see" notice.
+3. Owner: operator name and contact for the privacy page (S06); publisher signing enrolment (S04); decide website-name minimisation (S16); one-hour privacy-lawyer review.
+
 ## 2026-12-03 12:35 PKT checkpoint [claude]: Windows smoothness fix ready (W01-W03), awaiting Windows release approval
 
 - Owner reported jitter and a white flash on Windows tab switches and after the parent password. Root causes: W01 high, a new WebView2 per overlay tab with no background colour, with the old page destroyed first (1 to 3 blank frames per switch); W02 medium, window placement applied after the window was shown; W03 medium, dashboard revealed in stages. The new check also found the rail stayed on Apps while Time limits was shown.
@@ -185,6 +298,17 @@ Last updated: 2026-12-14 [claude]
 - Evidence: project files windows-smoothness-2026-12-03/.
 - Waiting on owner: approve Windows 0.1.23 release (card in thread "Audit Windows app smoothness").
 - Next (Claude): release on approval; the soak thread adds the capture to the morning soak on Muid's PC (light only, prebuilt exe; needs owner approval for the WebView2 files on that PC).
+
+## 2026-12-03 11:50 PKT checkpoint [claude] — privacy and security review for public release (research only)
+
+- Owner asked (3 Dec 11:39 PKT) how to present Tstop credibly as secure and privacy-minimal. Code review of tstop main a012312 plus an independent Fable 5.2 review. No code changed, nothing deployed.
+- Proven strengths: the PC opens no network port (outbound HTTPS only; local pipes reject remote clients); the dashboard can send only six command kinds, checked by the rules and on the PC; the extension has no network code and reports hostnames only; no analytics or ad SDKs; signed update manifests; Google encryption in transit and at rest.
+- Release blockers: S01 rules let any device token add a computer to another parent's list (and, with an empty parentUid, show fake status); S02 no database rules tests (the CI step runs a script that does not exist); S03 no retention or deletion (Remove leaves all data; commands never pruned); S04 Windows binaries not Authenticode-signed; S06 published privacy policy is the old Tung Time extension page. Also M1 de-invited parents keep access, M2 retired PCs never revoked, S19 child snapshot exposes UndoRules (from the child-view thread).
+- Outputs: `D:\OneDrive\Documents\Codex\Tstop\privacy-security-2026-12-03\` (review with 19 S and 12 M findings, fix grouping; draft public privacy and security page with [needs] markers). Audit thread lists S01, S03, S19 as release blockers.
+
+### Open actions (privacy and security)
+1. Owner: approve the fix plan (rules PR + tests, functions PR for deletion/retention/revocation, Windows child snapshot, web CSP, repo protection). Rules and function deploys need approval each time.
+2. Owner: operator name and contact for the privacy page; publisher signing enrolment; decide on website-name minimisation (S16); one-hour privacy-lawyer review.
 
 ## 2026-12-03 11:48 PKT checkpoint [claude]: child view mockup approved (build after the release audit)
 
@@ -222,6 +346,15 @@ Last updated: 2026-12-14 [claude]
 - Read back live (Browser 1, Windows, read only): soojha.com serves 20261203.02; title 66 px and tiles 135 px on Family, Today, Apps and Settings; Muid's Today "10m of 2h 30m · 2h 20m left".
 - Audit on each change: CLEAN FOR MERGE, 4 high open (A03, A04, A12, A25). Next (Claude): A12 build.
 - Owner asked (08:45 PKT) that Fable 5.2 be used at the audit's critical points before 11 Dec (free resets lapse).
+
+## 2026-12-03 08:45 PKT checkpoint [claude] — test parent account named; invitation waits on one Cloud Shell run
+
+- Rashid named rashidatatung@gmail.com as the test parent account (2 Dec 20:43 PKT). It signs in at soojha.com but is not invited. riqbal@gmail.com is only the Windows test login on Muid's PC.
+- Decisions by Rashid: invite it (card, 2 Dec 20:46 PKT); the sign-in function stores an invited parent's pilot entry (card, 3 Dec 08:14 PKT). Built in tstop PRs #160 to #164, main 8840eda: the parent allowlist is now the one invitation list once deployed.
+- GitHub Actions cannot finish an invitation: the release account may not look up accounts, write the database or deploy functions. Five runs deployed nothing. Functions deploys stay in Cloud Shell (owner choice, 1 Dec).
+- Waiting on owner: run `invite-test-parent.sh` (project files `tstop-release/`) in Cloud Shell, then say "invited".
+- Then: confirm the dashboard opens for the test account with an empty family; pair a Windows Sandbox Tstop install under the test login on Muid's PC (Sandbox still to be enabled as admin). The audit thread waits on these steps.
+- Tests: smoke cases PA-11 and PA-13 (first-setup card, starter limits) added, tstop PR #165 merged (main 865ca64). Audit 54 passed, CLEAN FOR MERGE, 4 critical or high open.
 
 ## 2026-12-03 08:40 PKT checkpoint [claude] — release audit resumed: baseline on main, live read-back
 
