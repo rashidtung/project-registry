@@ -1,9 +1,18 @@
 # tstop — Tstop
 
-Last updated: 2026-12-14 [claude]
+Last updated: 2026-12-15 [claude]
 
 
 
+
+## 2026-12-15 08:30 PKT checkpoint [claude]: Windows 0.1.32 released (daily-use rounds 1-3); release date moved
+
+- Daily-use grill rounds 2 (Today, Settings; D15-D28) and 3 (Usage, Family, Protection & browsers; D29-D44) done; owner approved both wording mockups "as shown". Built and merged: tstop PRs #220-#225, #227-#231, #233 (web), #234 (Windows). Not built: D21 (needs a database rules deploy), D36 "incl. extra" Used cell.
+- GitHub Actions stopped 14 Dec 14:38 PKT (billing). Local checks on the office PC failed: its security software blocks creating repo files (extension scripts, test files) and drops the Remote Control session. Owner raised the Actions budget 15 Dec 06:58 PKT; included minutes reset on 31 Dec, so keep Actions use lean.
+- Web UI 20261215.01 then 20261215.02 published, read back on all 3 hosts. CI caught a D32 regression (clock rollback added time), fixed before merge.
+- Owner chose "Release 0.1.32 now" 15 Dec 08:22 PKT: PR #236 merged (main 37103f6), release run 49454553016, release 0.1.32-c321ec903dc6. Family PCs auto-update within ~6 h.
+- Schedule: 17 Dec go/no-go held. Owner tests until 20 Dec, away 21-30 Dec. New plan (owner card 14 Dec): go/no-go 2 Jan 2027, invites ~5 Jan.
+- Next: owner tests 0.1.32; D21 rules field + deploy card; Windows layout for the Browsers card (mockup); fail-first checks for open first-use gaps.
 
 ## 2026-12-14 09:10 PKT checkpoint [claude]: daily-use states round 1 (Time, Apps & websites, time logging), docs PR #219
 
