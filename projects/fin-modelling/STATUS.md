@@ -25,3 +25,5 @@ Last updated: 2026-12-16 [claude]
 
 - Decisions: PKR/kWh standard; hybrid shows three pricing views; target 25% equity IRR pre-tax; internal board summary; annual timeline incl. debt.
 - Tax working note: `SI/Office/Financial Modeling/02 Tax under the deferred-payment model - working note.md`. Key finding: client WHT (5% equipment / 15% CC+O&M per LUMS Nov 2025 email) ≈ 1.47 PKR/kWh at 24.48 (~6% revenue) is not in any current model.
+- 2026-12-16: Workflow agreed: Excel is the tool; one master file `PPA Model vX.xlsx`, new version per step (never overwrite), Changelog on Cover tab, Review tab for Rashid's comments, Notes tab per block. Lever Lab (`04 Lever Lab - AkzoNobel.xlsx`) and levers note (`04 Financing levers - explained.md`) are learning companions.
+- 2026-12-16: **PPA Model v0.1** (step 1, solar engine, pre-tax) saved in `SI/Office/Financial Modeling`. Reconciled to AkzoNobel: 24.481 PKR/kWh, min DSCR 1.318, payback 4.06; tax regime switch (default off) gives 18.33% after-tax IRR in regime 2. Next: Rashid reviews v0.1; step 2 = BESS mode reconciled to Huawei Option A.
