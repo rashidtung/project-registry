@@ -15,8 +15,13 @@ Last updated: 2026-12-16 [claude]
 | # | Action | Owner | Due | Status |
 |---|---|---|---|---|
 | 1 | Answer 5 structure questions (tariff forms, hybrid billing, tax entity and pre/post-tax target, board format, timeline) | Rashid | — | Open |
-| 2 | Confirm current Pakistan tax treatment and debt terms before T3 goes live on a bid | Claude/Rashid | — | Open |
+| 2 | Get answers from Finance/tax consultant to 5 tax questions (Clause 132 on ESA income; WHT 5%/15% final or adjustable; seller entity; revenue timing and depreciation; current ST rates) — see 02 Tax working note | Rashid | — | Open |
 
 ## Blockers
 
 - None. Awaiting strategy decision.
+
+## Notes (2026-12-16)
+
+- Decisions: PKR/kWh standard; hybrid shows three pricing views; target 25% equity IRR pre-tax; internal board summary; annual timeline incl. debt.
+- Tax working note: `SI/Office/Financial Modeling/02 Tax under the deferred-payment model - working note.md`. Key finding: client WHT (5% equipment / 15% CC+O&M per LUMS Nov 2025 email) ≈ 1.47 PKR/kWh at 24.48 (~6% revenue) is not in any current model.
