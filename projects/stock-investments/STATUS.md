@@ -1,6 +1,6 @@
 # stock-investments — Stock Investments
 
-Last updated: 2026-11-30 [codex]
+Last updated: 2026-12-16 [claude]
 
 ## Current state
 
@@ -16,6 +16,8 @@ On 30 November, prepared and visually checked the signed closure application usi
 
 At Rashid's request, created a revised closure PDF with the signature background removed; letter text unchanged and rendered page checked. File: Documents/Stock Investments/HBL Account Closure/HBL Account Closure - Rashid Iqbal - 2026-11-30 - Revised.pdf. Subsequently emailed the revised PDF alone on Rashid's explicit instruction, without attaching CNIC again. Gmail confirmed SENT (1a22c55afcfc07ae) in the existing HBL thread. Asked HBL to use this revised application in place of the earlier letter. The prior email had already included CNIC.
 
+On 16 December 2026, Rashid reported two accounts under one broker in his NCCPL record from an unfinished account opening (voice note named "Chase Security" / "J securities") and wants them closed cleanly. Gmail search found no correspondence with Chase Securities, JS Global or any "J" broker, and no NCCPL tagging or CDC opening alert for a new broker sub-account in his name. The only documented duplicate is ARN Securities (broker 354): two eClear account-opening submissions forwarded to NCCPL on 9 December 2026 (first with a wrong IBAN). Brief, broker questions, closure checklist and draft closure request (not sent) prepared in the Money Matters project files: broker-closure/. Broker name to be confirmed from NCConnect. The ARN account must not be affected.
+
 ## Open actions
 
 | # | Action | Owner | Due | Status |
@@ -23,5 +25,7 @@ At Rashid's request, created a revised closure PDF with the signature background
 | 1 | Confirm which funding sources the banks can accept for the intended personal investment or MM2H deposit and, where applicable, a home purchase. | Rashid | — | Open |
 
 | 2 | Await HBL Asset Management account-closure confirmation and final zero-balance statement. | HBL AMC / Rashid | — | Open |
+
+| 3 | Confirm from NCConnect which broker holds the two unwanted accounts; then meet broker and submit written closure request, or, if both are ARN, ask ARN to cancel the first eClear submission only. | Rashid | — | Open |
 
 ## Blockers
