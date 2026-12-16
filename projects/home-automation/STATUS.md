@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-14 22:25 PKT [claude]
+Last updated: 2026-12-16 06:50 PKT [claude]
+
+> 2026-12-16 06:50 PKT [claude]: r71 (`7e6f06a`) BUILT on `claude/lan-server`, NOT published (awaits the owner's go-ahead). Contents: r69 test release per the design of 2026-12-15 (target check with tolerance, alerts through ntfy with one start and one end message, signal to an outside watch service, late heat after a power cut, day record and clean-day count) + Dashboard per the owner's answers of 2026-12-16 (status line, Hot water, Battery, power flow, line "Clean days"; a problem shows only in the status line, tap opens the tab; same blocks on phone and panel). Removed from the Dashboard: grid strip, Today values, alarm row, battery current limit, battery temperature. Live on the Mac: r68. Open with the owner: block order, Clean days line, problem ranking and sentences, grey state for an old reading; watch service choice; release rule for the 7 clean days.
 
 > 2026-12-14 22:25 PKT [claude]: r68 (`86d646a`) pushed to `release` 22:22 on Rashid's card tap. The heat start time now uses the heat rate measured in the last full morning and evening heats (middle value of the last 5; fixed 7°C/h until 2 heats are measured) and a margin from Settings (`heater.heat_margin_min`, 20 min; `heater.rate_learn`, `heater.rate_learn_heats`). No weather input (owner informed, accepted "ok"). Installs by itself when the element is off; install not yet verified.
 
