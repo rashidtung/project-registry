@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-16 06:50 PKT [claude]
+Last updated: 2026-12-16 07:05 PKT [claude]
+
+> 2026-12-16 07:05 PKT [claude]: r75 (`6175608`) BUILT on `claude/lan-server`, NOT published (awaits the owner's choice: with the alerts or Dashboard alone). Display design of 2026-12-16 complete (`SI/Personal/Home Automation/docs/auto-tung-dashboard-design.md`) and built: Dashboard (status line, Hot water, Battery, power flow, Clean days line; only the block with an old reading goes grey and shows its last reading time), status sentences + block order + show/hide + grey time in Settings group "Screens", Air conditioning tab hidden until switched on, lounge panel PIN (Heat now / Stop the heat free; target and Settings need the PIN there; PIN set from a phone; `panel.pin_target`, `panel.pin_settings`), Solar details bill card (bill so far as a range, projection removed, bars per day, inverter-meter note). Also contains the r69 test release (alerts, clean-day count). Live on the Mac: r68.
 
 > 2026-12-16 06:50 PKT [claude]: r71 (`7e6f06a`) BUILT on `claude/lan-server`, NOT published (awaits the owner's go-ahead). Contents: r69 test release per the design of 2026-12-15 (target check with tolerance, alerts through ntfy with one start and one end message, signal to an outside watch service, late heat after a power cut, day record and clean-day count) + Dashboard per the owner's answers of 2026-12-16 (status line, Hot water, Battery, power flow, line "Clean days"; a problem shows only in the status line, tap opens the tab; same blocks on phone and panel). Removed from the Dashboard: grid strip, Today values, alarm row, battery current limit, battery temperature. Live on the Mac: r68. Open with the owner: block order, Clean days line, problem ranking and sentences, grey state for an old reading; watch service choice; release rule for the 7 clean days.
 
