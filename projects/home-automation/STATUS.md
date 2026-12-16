@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-16 07:05 PKT [claude]
+Last updated: 2026-12-16 07:10 PKT [claude]
+
+> 2026-12-16 07:10 PKT [claude]: r75 (`6175608`) pushed to `release` 06:58 PKT on the owner's card tap ("Publish r75, both together": screens + alerts + clean-day count). The updater installs it after 07:30 when the element is off; install not yet verified. Next for the owner: set the lounge panel PIN on a phone, install ntfy and set the channel name and watch address in Settings, test each alert one time, then switch on "Count the clean days".
 
 > 2026-12-16 07:05 PKT [claude]: r75 (`6175608`) BUILT on `claude/lan-server`, NOT published (awaits the owner's choice: with the alerts or Dashboard alone). Display design of 2026-12-16 complete (`SI/Personal/Home Automation/docs/auto-tung-dashboard-design.md`) and built: Dashboard (status line, Hot water, Battery, power flow, Clean days line; only the block with an old reading goes grey and shows its last reading time), status sentences + block order + show/hide + grey time in Settings group "Screens", Air conditioning tab hidden until switched on, lounge panel PIN (Heat now / Stop the heat free; target and Settings need the PIN there; PIN set from a phone; `panel.pin_target`, `panel.pin_settings`), Solar details bill card (bill so far as a range, projection removed, bars per day, inverter-meter note). Also contains the r69 test release (alerts, clean-day count). Live on the Mac: r68.
 
