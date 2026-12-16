@@ -1,9 +1,18 @@
 # tstop — Tstop
 
-Last updated: 2026-12-15 [claude]
+Last updated: 2026-12-16 [claude]
 
 
 
+
+## 2026-12-16 10:30 PKT checkpoint [claude]: Windows 0.1.33 released (Apps rounds 4+5); Apps grill continues
+
+- Built Apps rounds 4 (D45-D69) and 5 (D70-D106) from the approved mockups: tstop PRs #239 (saving/status), #241 (app identity, new apps 30 min), #242 (launchers/helpers), #243 (layout), #245 (alerts: other accounts, closed helper, apps Tstop cannot read). Web 20261215.03, 20261216.01, .02 published and read back.
+- Owner cards 16 Dec: "Dry run first, then switch on" for both the name-rule conversion (06:36 PKT) and new apps' 30 minutes (06:57 PKT). 0.1.33 records both; switching on in 0.1.34 needs the owner's approval after he sees each PC's lists.
+- Owner chose "Release 0.1.33 now" 09:09 PKT: PR #247 merged (bc7d2cc), release run 49715999354 green; web 20261216.03 read back. Built-vs-mock sheet and 13 real-PC tests: project files daily-use-mocks-2026-12-15/built-0133/.
+- Grill on Bazil's live Apps page (09:12 PKT). Owner chose "Only at the top (one place)": PR #248 + web 20261216.04 (read back on 3 hosts). Catalogue: Parent controls pages keep scrollbar room (tab bar jumped 15 px).
+- Owner chose "Never ask; allow them quietly" for launchers, helpers and Windows programs: PR #250 (Windows 0.1.34 + web). Release needs the owner's card.
+- Next: PR #250 checks and merge; 0.1.34 release card; owner reviews the dry-run lists; D21 rules deploy card; D67 offline child line.
 
 ## 2026-12-15 08:30 PKT checkpoint [claude]: Windows 0.1.32 released (daily-use rounds 1-3); release date moved
 
