@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 08:56 PKT [claude]
+Last updated: 2026-12-17 09:05 PKT [claude]
+
+> 2026-12-17 09:05 PKT [claude]: r76 ("Desk128") LIVE on the Mac since 07:06 PKT (forced install on the owner's words). r81 (`5e4a947`) BUILT on `claude/lan-server`, NOT published (card with the owner): access from away through Firebase project `desk128` (page https://desk128.web.app, sender + command path in the service, Settings group "Access from away", all off by default; control PIN for Settings from away). Reviewed by the build thread; one change: no log line or phone message for a plain read from away.
 
 > 2026-12-17 08:56 PKT [claude]: ACCESS FROM AWAY, Firebase part uploaded from the Mac on Rashid's "yes upload": page r80 (built from `ec1b7fa`; branch `claude/project-thread-5u0sqj` at `50ac47a`) is live at https://desk128.web.app and the database rules are released to project `desk128`. Verified: page 200, live rules equal to the file, reads without sign-in refused (401) on all paths. Device user and viewers are set in the database; no `live` data there yet. Not tested: Google sign-in on the page, and the Mac side (`away_access.py`, off by default). Upload copy: `~/dev/desk128-away-upload`. Running service not touched.
 
