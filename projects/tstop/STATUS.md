@@ -5,6 +5,14 @@ Last updated: 2026-12-17 [claude]
 
 
 
+## 2026-12-17 12:00 PKT checkpoint [claude]: design-system audit of the parent dashboard (findings only, nothing changed)
+
+- Owner asked 17 Dec for a page-by-page audit against the catalogue, desktop and phone. Done on tstop main 4579cea (web 20261217.04): 76 views at 1440 and 390 px, light and dark, on the simulated family; computed looks of every text, control and box compared with the catalogue.
+- 18 findings (F01-F18): 5 broken or unreadable (new Apps page rows and Settings sideways scroll at 390 px, phone top area and alert contrast, Family cell overlap at 1440, Usage figures at 390), 9 off-catalogue (dialogs and sign-in on the old design-system.css tokens, native selects, Today buttons, Time 18 px heading, 10.8 px text on Family), 4 weak phone layouts with no catalogue rule.
+- The publish gate (tools/components.test.mjs) passes 5 of 5 on this build: it reads stylesheet text only, skips index.html and design-system.css, and renders nothing at 390 px. Six gaps listed in the report.
+- Report: project files design-system-audit-2026-12-17/ (HTML with pictures, MD list, captures, scripts). Copy to SI/Personal/Tstop pending the office PC link.
+- Next: owner ranks the fixes; fixes follow the catalogue-first rule (catalogue and mockup, approval, build). Proposed: a rendered design-system check in the gate; phone frame and touch-size rules in the catalogue.
+
 ## 2026-12-17 07:05 PKT checkpoint [claude]: daily-use round 9, the Time tab (D166-D187)
 
 - grill-with-ui (fc0de40, localhost on the owner's MacBook) run with Rashid; 22 questions, all answered as recommended (send #1, 02:02 UTC).
