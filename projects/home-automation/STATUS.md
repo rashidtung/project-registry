@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 10:05 PKT [claude]
+Last updated: 2026-12-17 21:10 PKT [claude]
+
+> 2026-12-17 21:10 PKT [claude]: Access from away. Owner set the values and both switches in Settings (20:52). Fault in r81: the service opened HTTPS to Firebase without the Mac certificate list, so no call got through; corrected in r83 (`98b9fbb`, live 20:57; rule: each outbound HTTPS call in the service uses `/etc/ssl/cert.pem`). State after r83: Google refuses the sign-in of the device user `mac@desk128.local` (INVALID_LOGIN_CREDENTIALS); no readings in Firebase yet; owner to reset the password of that user in the Firebase console and type it again in Settings. STANDING RULE (owner 21:00): one version number for the Mac app and the page `desk128.web.app`, start at r01 on 17 Dec; each release of the Mac app also goes to the page. Built as `54ebe09` (file `VERSION`; the updater keeps the commit count), published as r01 on his card tap 21:02; page upload from the Mac (hosting only) in progress.
 
 > 2026-12-17 10:05 PKT [claude]: r81 LIVE on the Mac since 09:22 PKT (access from away, both switches off). Daily backup job repaired on the owner's card taps: it failed each night 13-17 Dec at the rename of `backups/latest` in OneDrive (macOS privacy refusal); the open "latest" copy is now local in `~/.solarpulse-monitor/backup-latest`, OneDrive keeps the dated archive of each day; the backup leaves out `app_access.json`, `away_access.json`, `tuya_local_keys.json` and removes secret values from the `settings.json` copy. Open: macOS refuses the removal of old archives (approximately 4.5 MB per day stays); owner deletes `backups/latest` and `backups/latest.tmp` in Finder.
 
