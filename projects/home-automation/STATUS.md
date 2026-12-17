@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 09:23 PKT [claude]
+Last updated: 2026-12-17 10:05 PKT [claude]
+
+> 2026-12-17 10:05 PKT [claude]: r81 LIVE on the Mac since 09:22 PKT (access from away, both switches off). Daily backup job repaired on the owner's card taps: it failed each night 13-17 Dec at the rename of `backups/latest` in OneDrive (macOS privacy refusal); the open "latest" copy is now local in `~/.solarpulse-monitor/backup-latest`, OneDrive keeps the dated archive of each day; the backup leaves out `app_access.json`, `away_access.json`, `tuya_local_keys.json` and removes secret values from the `settings.json` copy. Open: macOS refuses the removal of old archives (approximately 4.5 MB per day stays); owner deletes `backups/latest` and `backups/latest.tmp` in Finder.
 
 > 2026-12-17 09:23 PKT [claude]: r81 (`5e4a947`) LIVE on the Mac since 09:22 PKT (normal updater run, not forced; "installed and healthy", service answers with rev 81). Found: the daily backup job ends with an error since 13 Dec: the dated archives are made each day, but `backups/latest` stays at 12 Dec (`mv`: Operation not permitted on the OneDrive folder). Not corrected; open.
 
