@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 09:12 PKT [claude]
+Last updated: 2026-12-17 09:23 PKT [claude]
+
+> 2026-12-17 09:23 PKT [claude]: r81 (`5e4a947`) LIVE on the Mac since 09:22 PKT (normal updater run, not forced; "installed and healthy", service answers with rev 81). Found: the daily backup job ends with an error since 13 Dec: the dated archives are made each day, but `backups/latest` stays at 12 Dec (`mv`: Operation not permitted on the OneDrive folder). Not corrected; open.
 
 > 2026-12-17 09:12 PKT [claude]: r81 (`5e4a947`, access from away, all switches off) pushed to `release` 09:10 PKT on the owner's card tap. The updater installs it when the heater is off; install check in progress. Next for the owner: values and switches in Settings "Access from away", control PIN; then the end-to-end test in the office access thread.
 
