@@ -1,9 +1,16 @@
 # tstop — Tstop
 
-Last updated: 2026-12-15 [claude]
+Last updated: 2026-12-17 [claude]
 
 
 
+
+## 2026-12-17 07:05 PKT checkpoint [claude]: daily-use round 9, the Time tab (D166-D187)
+
+- grill-with-ui (fc0de40, localhost on the owner's MacBook) run with Rashid; 22 questions, all answered as recommended (send #1, 02:02 UTC).
+- Decisions: keep Shared time + Own time ("Individual time" renamed); time set only on Time, Apps cards link there; School days / Weekend rows; one sentence per row, allowed hours optional and for all limited activities; one week view ("only this day / every Saturday"); one "Give extra time today", waiting for an offline PC until midnight; weekly pass = 1h extra Shared time (wording follows code); Time shows only the PC's applied plan, no tiles; "at most Xh" per day; per-child plan; offline restart gets only the 30m offline time; done = stranger, sentence and clock tests.
+- 44 Time states (TM1-TM44), 11 can show something wrong today, 24 with no check. Branch claude/grill-round9 pushed (docs only, no PR yet). Copy in SI/Personal/Tstop/grill-round9-time-2026-12-17.md.
+- Next: website release removing the wrong figures (D187); mockup of the new Time page for Rashid; Windows items need his approval.
 
 ## 2026-12-15 08:30 PKT checkpoint [claude]: Windows 0.1.32 released (daily-use rounds 1-3); release date moved
 
