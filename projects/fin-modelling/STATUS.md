@@ -1,6 +1,6 @@
 # fin-modelling — Status
 
-Last updated: 2026-12-16 [claude]
+Last updated: 2026-12-17 [claude]
 
 ## Current state
 
@@ -51,5 +51,6 @@ Last updated: 2026-12-16 [claude]
 - 2026-12-16: **PPA Model v0.22**. Rashid uploaded the Huawei BESS workbook (same as Source copies) as the tariff from the last meeting: 1,317,457 PKR/month years 1-10, 786,309 years 11-20, 25% IRR, DSCR 1.20. His instruction: our template is final; only the assumptions of the uploaded workbook are used for comparison. Added tab 'BESS uploaded inputs' (names M_): same template, uploaded assumptions (O&M 1%, insurance 0, PCS price change 5%, local scope 6,343,450). Result 1,446,475 PKR/month flat, bank test, IRR 27.0%, ALL OK. Remaining gap to 1,317,457 is structure only: yearly vs monthly loan payments (+34,199), PCS yearly reserve vs one payment in year 16 (+94,819), and one flat charge vs two charges. Decision pending from Rashid on which of these to adopt.
 - 2026-12-16: **PPA Model v0.23**. Rashid asked for an export-facility switch (exporters such as textile get import concessions on BESS). Both BESS tabs: Control Panel switch 'Import under the export facility' (default 0) and a facility rate beside each duty and tax in section 2 (default 0%). Switch at 1 with 0% rates: project cost 74.85 M to 64.44 M, BESS tab 1,349,789 PKR/month (from 1,560,789), uploaded-inputs tab 1,258,529 (from 1,446,475). OPEN, not verified: which duties and taxes the scheme actually exempts for BESS, and whether it applies when Shams (not the exporter) is the importer. For tax adviser / CFO.
 - 2026-12-16: **PPA Model v0.24**. Rashid prefers cell addresses to names in formulas. All formulas on the model tabs converted to cell addresses ($B$12 style); names kept on the cells (Name Box, Name Manager). Standard from now on. All 13,585 cells match v0.23.
+- 2026-12-17: **PPA Model v0.25**. Rashid asked to delete the 'BESS uploaded inputs' tab. Workbook back to Solar + BESS. Solar 23.75 PKR/kWh, BESS 1,560,789 PKR/month, both ALL OK. v0.24 kept as the last file with the comparison tab.
 - Known gaps recorded for later: (1) on short contracts the after-tax IRR is understated because the undepreciated balance is not written off at transfer; (2) BESS pays PCS replacement as a lump sum in year 16, Solar uses a yearly reserve; (3) BESS has no charge escalation; (4) client saving excludes charging-energy cost; (5) tax loss carry-forward.
 - Open with Rashid: BESS O&M escalation (10% over 20 years looks high), augmentation on or off, state-of-health curve as contract annexure; solar inputs still to come (P90 yield, inverter price, KIBOR and spread, loan type); CFO answers on tax; merge branch `claude/project-thread-cs210m` to main.
