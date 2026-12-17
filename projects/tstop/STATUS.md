@@ -5,6 +5,31 @@ Last updated: 2026-12-17 [claude]
 
 
 
+## 2026-12-17 19:07 PKT checkpoint [claude]: design-system audit fixes merged and published, web 20261217.08 live
+
+- Owner decision 16:51 PKT on the card "Publish the fixed dashboard as shown in the before and after pictures?": Publish as shown.
+- tstop PR #274 merged (main fe792f4). Publish run 50046385574 (web only): job `design` (the new rendered check) and job `web` passed. Web 20261217.08 read back on halspot.com, tstop.web.app and the dashboard host.
+- Live now: the 18 audit fixes (F01 to F18) on the website. The rendered design-system check runs in PR checks and is the first job of every publish.
+- Not live: the same changes in the Windows shared pages. They go with the next Windows release, which needs the owner's approval.
+- Open: (1) the release audit is NOT CLEAN on main (about 25 checks not updated for the round 4 to 9 pages); the owner accepted this for this publish, the checks must be brought up to date; (2) touch size for links, chips, day segments and switches; (3) Approve a computer text boxes are 40 px (named debt in the rendered check).
+
+## 2026-12-17 16:15 PKT checkpoint [claude]: design-system audit fixes built, tstop PR #274 open, waiting for the owner
+
+- Owner instruction 14:14 PKT: "implement everything" (the 18 findings F01 to F18 and the rendered check).
+- tstop PR #274 (branch `claude/project-thread-i2yayj`, head 5e07445, web label 20261217.08; includes main 422a0b0 with the round 9 Time page). Not merged, not published.
+- Built: dialogs and sign-in on the catalogue (new scope `@T`, `.tc-dialog`, `.tc-label`); one drop-down (`.tc-select`, catalogue arrow); older `--ts-*` names give catalogue values; Today pass buttons; Family row; phone frame (six menu items incl. Family, switcher and alerts on the dark bar), phone tiles, phone Family rows, phone Settings rows, Usage figures, old Apps and Time phone rows; touch size 44 px for buttons, tabs, text boxes, drop-downs (`--m-ctl`, `--m-touch`). Catalogue written and visual pages updated.
+- New gate: `tools/design-rendered.check.mjs` (dashboard drawn at 1440 and 390 px): 213 faults on main before, 0 on the branch; in PR checks and first job `design` of the publish workflow. One named debt: 40 px text boxes of Approve a computer.
+- Checks: 638 web and tooling tests, 60 function tests, components gate 5 of 5, hosted PR checks green. Release audit: NOT CLEAN on the branch (25 failed) and on main (27 failed); the branch fixes L1.01 to L1.04 and closes ledger entries F27 (L1.01), A29, A30; the remaining failures are on main too (checks not updated for the round 4 to 9 pages).
+- Open: (1) owner decision to publish as shown (catalogue changes were not shown to him before the build); (2) the release audit checks that are out of date on main; (3) touch size for links, chips, day segments, switches; (4) Approve a computer text boxes. Pictures: project files `design-system-audit-2026-12-17/after/`.
+
+## 2026-12-17 12:00 PKT checkpoint [claude]: design-system audit of the parent dashboard (findings only, nothing changed)
+
+- Owner asked 17 Dec for a page-by-page audit against the catalogue, desktop and phone. Done on tstop main 4579cea (web 20261217.04): 76 views at 1440 and 390 px, light and dark, on the simulated family; computed looks of every text, control and box compared with the catalogue.
+- 18 findings (F01-F18): 5 broken or unreadable (new Apps page rows and Settings sideways scroll at 390 px, phone top area and alert contrast, Family cell overlap at 1440, Usage figures at 390), 9 off-catalogue (dialogs and sign-in on the old design-system.css tokens, native selects, Today buttons, Time 18 px heading, 10.8 px text on Family), 4 weak phone layouts with no catalogue rule.
+- The publish gate (tools/components.test.mjs) passes 5 of 5 on this build: it reads stylesheet text only, skips index.html and design-system.css, and renders nothing at 390 px. Six gaps listed in the report.
+- Report: project files design-system-audit-2026-12-17/ (HTML with pictures, MD list, captures, scripts). Copy to SI/Personal/Tstop pending the office PC link.
+- Next: owner ranks the fixes; fixes follow the catalogue-first rule (catalogue and mockup, approval, build). Proposed: a rendered design-system check in the gate; phone frame and touch-size rules in the catalogue.
+
 ## 2026-12-17 07:05 PKT checkpoint [claude]: daily-use round 9, the Time tab (D166-D187)
 
 - grill-with-ui (fc0de40, localhost on the owner's MacBook) run with Rashid; 22 questions, all answered as recommended (send #1, 02:02 UTC).
