@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 09:05 PKT [claude]
+Last updated: 2026-12-17 09:12 PKT [claude]
+
+> 2026-12-17 09:12 PKT [claude]: r81 (`5e4a947`, access from away, all switches off) pushed to `release` 09:10 PKT on the owner's card tap. The updater installs it when the heater is off; install check in progress. Next for the owner: values and switches in Settings "Access from away", control PIN; then the end-to-end test in the office access thread.
 
 > 2026-12-17 09:05 PKT [claude]: r76 ("Desk128") LIVE on the Mac since 07:06 PKT (forced install on the owner's words). r81 (`5e4a947`) BUILT on `claude/lan-server`, NOT published (card with the owner): access from away through Firebase project `desk128` (page https://desk128.web.app, sender + command path in the service, Settings group "Access from away", all off by default; control PIN for Settings from away). Reviewed by the build thread; one change: no log line or phone message for a plain read from away.
 
