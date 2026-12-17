@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 21:04 PKT [claude]
+Last updated: 2026-12-17 21:06 PKT [claude]
+
+> 2026-12-17 21:06 PKT [claude]: STANDING RULE (owner 21:00 PKT): the Mac app and the page https://desk128.web.app show one version number, start r01, and each release updates both. Done: file `VERSION` (shown number; `rev` in `build.json` stays the commit count for the updater check). r01 (`54ebe09`) pushed to `release` 21:03 PKT on the owner's card tap; page uploaded 21:04 (version 1); Mac install by the updater pending. Earlier today: r83 (`4ef8f8e`, certificate list for the Firebase connections) live 20:57 PKT; Firebase then refused the sign-in of the device user (INVALID_LOGIN_CREDENTIALS); owner checks the user and password (follow-up in the office access thread).
 
 > 2026-12-17 21:04 PKT [claude]: Web page r01 (from `54ebe09`) uploaded to Firebase Hosting `desk128` at 21:04 PKT, Hosting only, rules not changed (Rashid 17 Dec: Mac app and web app must show the same number, start at R01). At 21:04 the Mac still ran r83; r01 is on `release` and waits for the normal updater run. OPEN: no readings reach Firebase; Google refuses the sign-in of the device user (INVALID_LOGIN_CREDENTIALS, 20:57): correct the address or password of the device user.
 
