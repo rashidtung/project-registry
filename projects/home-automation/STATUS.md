@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-16 07:10 PKT [claude]
+Last updated: 2026-12-17 07:05 PKT [claude]
+
+> 2026-12-17 07:05 PKT [claude]: r75 LIVE on the Mac since 2026-12-16 07:00 PKT (forced install on the owner's words). 2026-12-17: owner wants the app name "Desk128" in place of "Auto-Tung". r76 BUILT on `claude/lan-server`, NOT published: name changed on all screens, alerts, Mac window, menu and notices; unchanged on purpose: `/Applications/Auto-Tung.app`, program name, launchd labels `com.rashidiqbal.autotung.*`, data folder. Also 2026-12-17: MacBook lid closed on battery 16 Dec 22:29 to 17 Dec 06:25, the Mac slept, morning heat command went out 06:07 (approximately 38 min late), 07:15 target missed; owner told: lid open and charger at night, set up the watch service.
 
 > 2026-12-16 07:10 PKT [claude]: r75 (`6175608`) pushed to `release` 06:58 PKT on the owner's card tap ("Publish r75, both together": screens + alerts + clean-day count). The updater installs it after 07:30 when the element is off; install not yet verified. Next for the owner: set the lounge panel PIN on a phone, install ntfy and set the channel name and watch address in Settings, test each alert one time, then switch on "Count the clean days".
 
