@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 21:06 PKT [claude]
+Last updated: 2026-12-17 21:08 PKT [claude]
+
+> 2026-12-17 21:08 PKT [claude]: ACCESS FROM AWAY SENDS: readings reach Firebase since 21:06:30 PKT, after the owner saved a new device user password. Verified: two live records 67 s apart (21:06:30, 21:07:37); `live`, `history` and `meta` exist; control PIN set, commands from away on. Not tested: sign-in and data on the owner's phone, and a command from away. Mac still on r83 at 21:08; r01 waits for the updater.
 
 > 2026-12-17 21:06 PKT [claude]: STANDING RULE (owner 21:00 PKT): the Mac app and the page https://desk128.web.app show one version number, start r01, and each release updates both. Done: file `VERSION` (shown number; `rev` in `build.json` stays the commit count for the updater check). r01 (`54ebe09`) pushed to `release` 21:03 PKT on the owner's card tap; page uploaded 21:04 (version 1); Mac install by the updater pending. Earlier today: r83 (`4ef8f8e`, certificate list for the Firebase connections) live 20:57 PKT; Firebase then refused the sign-in of the device user (INVALID_LOGIN_CREDENTIALS); owner checks the user and password (follow-up in the office access thread).
 
