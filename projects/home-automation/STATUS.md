@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-16 07:10 PKT [claude]
+Last updated: 2026-12-17 07:10 PKT [claude]
+
+> 2026-12-17 07:10 PKT [claude]: DECISION (Rashid 17 Dec 06:50): the Mac stays the main controller; the app must also be available on Firebase so that he can see the data from the office. PLAN written, awaiting his approval (no change made to the Mac or to Firebase): https://claude.ai/artifact/G5zgWqgBAb6FMJzdKPY5ND. Design: the service sends a fixed list of readings it already takes (no extra device read) outbound through HTTPS to Firebase Realtime Database after each 60 s baseline read, plus 5 min history points; Firebase Hosting serves a view-only build of the screens; Google sign-in with an allowed-address list in the database rules; the Mac writes as a separate device user; Spark plan (no cost); no inbound port; no key, token, PIN or ntfy channel name leaves the Mac; all values in a Settings group "Office access", off by default. Open with the owner: view-only or also Heat now / Stop the heat from the office (card posted; view-only recommended), new or existing Firebase project, addresses that can view, his console steps (project, database in Singapore, Google + Email/Password sign-in, device user, web app configuration). The sender needs a release (restarts the clean days count; put it in a release before the count starts); the build thread owns releases.
 
 > 2026-12-16 07:10 PKT [claude]: r75 (`6175608`) pushed to `release` 06:58 PKT on the owner's card tap ("Publish r75, both together": screens + alerts + clean-day count). The updater installs it after 07:30 when the element is off; install not yet verified. Next for the owner: set the lounge panel PIN on a phone, install ntfy and set the channel name and watch address in Settings, test each alert one time, then switch on "Count the clean days".
 
