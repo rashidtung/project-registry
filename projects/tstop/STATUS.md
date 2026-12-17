@@ -5,6 +5,14 @@ Last updated: 2026-12-17 [claude]
 
 
 
+## 2026-12-17 19:07 PKT checkpoint [claude]: design-system audit fixes merged and published, web 20261217.08 live
+
+- Owner decision 16:51 PKT on the card "Publish the fixed dashboard as shown in the before and after pictures?": Publish as shown.
+- tstop PR #274 merged (main fe792f4). Publish run 50046385574 (web only): job `design` (the new rendered check) and job `web` passed. Web 20261217.08 read back on halspot.com, tstop.web.app and the dashboard host.
+- Live now: the 18 audit fixes (F01 to F18) on the website. The rendered design-system check runs in PR checks and is the first job of every publish.
+- Not live: the same changes in the Windows shared pages. They go with the next Windows release, which needs the owner's approval.
+- Open: (1) the release audit is NOT CLEAN on main (about 25 checks not updated for the round 4 to 9 pages); the owner accepted this for this publish, the checks must be brought up to date; (2) touch size for links, chips, day segments and switches; (3) Approve a computer text boxes are 40 px (named debt in the rendered check).
+
 ## 2026-12-17 16:15 PKT checkpoint [claude]: design-system audit fixes built, tstop PR #274 open, waiting for the owner
 
 - Owner instruction 14:14 PKT: "implement everything" (the 18 findings F01 to F18 and the rendered check).
