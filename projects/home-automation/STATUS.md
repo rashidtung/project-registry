@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 10:05 PKT [claude]
+Last updated: 2026-12-17 21:04 PKT [claude]
+
+> 2026-12-17 21:04 PKT [claude]: Web page r01 (from `54ebe09`) uploaded to Firebase Hosting `desk128` at 21:04 PKT, Hosting only, rules not changed (Rashid 17 Dec: Mac app and web app must show the same number, start at R01). At 21:04 the Mac still ran r83; r01 is on `release` and waits for the normal updater run. OPEN: no readings reach Firebase; Google refuses the sign-in of the device user (INVALID_LOGIN_CREDENTIALS, 20:57): correct the address or password of the device user.
 
 > 2026-12-17 10:05 PKT [claude]: r81 LIVE on the Mac since 09:22 PKT (access from away, both switches off). Daily backup job repaired on the owner's card taps: it failed each night 13-17 Dec at the rename of `backups/latest` in OneDrive (macOS privacy refusal); the open "latest" copy is now local in `~/.solarpulse-monitor/backup-latest`, OneDrive keeps the dated archive of each day; the backup leaves out `app_access.json`, `away_access.json`, `tuya_local_keys.json` and removes secret values from the `settings.json` copy. Open: macOS refuses the removal of old archives (approximately 4.5 MB per day stays); owner deletes `backups/latest` and `backups/latest.tmp` in Finder.
 
