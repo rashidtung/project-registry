@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-18 07:22 PKT [claude]
+Last updated: 2026-12-18 09:22 PKT [claude]
+
+> 2026-12-18 09:22 PKT [claude]: r02 (`661e15c`) LIVE on the Mac since 08:45 PKT 18 Dec (normal updater run after the element went off; "installed and healthy"). Mac and page https://desk128.web.app both show version 2. Readings reach Firebase after the install (records at 09:19:53 and 09:21:55).
 
 > 2026-12-18 07:22 PKT [claude]: Web page r02 (from `661e15c`) uploaded to Firebase Hosting `desk128` at 07:22 PKT 18 Dec, Hosting only, rules not changed (standing rule of 17 Dec: one number on the Mac and the page). At 07:22 the Mac still ran r01 (heater on); r02 is on `release` and waits for the updater. Verify the Mac install.
 
