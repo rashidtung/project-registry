@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 21:08 PKT [claude]
+Last updated: 2026-12-18 07:05 PKT [claude]
+
+> 2026-12-18 07:05 PKT [claude]: OWNER REQUIREMENT (18 Dec 06:57 PKT): heating rules, charging rules, discharge rules and the device mapping must be changeable by him in the app; the app must not depend on Claude. Audit of `claude/lan-server` `ec35d62`: about 130 values already in Settings; still fixed in code = device mapping, inverter charge/discharge settings (app writes only the on-grid reserve), fine limits inside the rules, rule structure (two hot water times each day, bill month day 21, peak season months), no settings copy. BUILT, NOT released, on `rashidtung/home-automation` branch `claude/project-thread-eabmu3`: Settings groups "Rules: fine limits" (24 values) and "Devices: addresses and data points" (18 values: inverter address/port/unit, heater address, Tuya ID, Tuya key as a secret, data point numbers; at home only), and "Save a copy / Load a copy" of all values. Defaults equal the old fixed values, so no change of behaviour; all 15 test files pass. Open with the owner: card on inverter charge/discharge settings from the app; whether he wants to add or remove hot water times himself. Release goes through the release thread (one version number, both builds).
 
 > 2026-12-17 21:08 PKT [claude]: ACCESS FROM AWAY SENDS: readings reach Firebase since 21:06:30 PKT, after the owner saved a new device user password. Verified: two live records 67 s apart (21:06:30, 21:07:37); `live`, `history` and `meta` exist; control PIN set, commands from away on. Not tested: sign-in and data on the owner's phone, and a command from away. Mac still on r83 at 21:08; r01 waits for the updater.
 
