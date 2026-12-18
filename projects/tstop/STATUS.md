@@ -1,9 +1,17 @@
 # tstop — Tstop
 
-Last updated: 2026-12-17 [claude]
+Last updated: 2026-12-18 [claude]
 
 
 
+
+
+## 2026-12-18 08:35 PKT checkpoint [claude]: daily-use round 10, the new Apps & websites page (D188-D199)
+
+- grill-with-ui (fc0de40, localhost on the office PC) run with Rashid; 12 questions on gaps only, all answered as recommended (send #1, 03:26 UTC).
+- Decisions: merge PR #276 (stale apps fold after 14 days, D188); "Not opened" counted to the PC's last report, "as of" when offline (D189); a rule that cannot work now is said: top line plus "Not limited now" on rows (D190, largest trust gap: the round 7 page dropped every Not applied/Not known state); "<PC> has all your rules · checked <time>" (D191); card hours from the applied plan, "· change waiting" (D192); Keep these rules gets a select per app (D193); Cancel on a waiting line (D194); New apps minutes only from the report (D195); Apps stays per PC with a line for two-PC children (D196); first report and empty cards say why (D197); rows stack under 480 px (D198); proof = state test, live read, glance test, phone screenshots (D199).
+- 33 states AN1-AN33, 9 can show something wrong today, 22 with no check; 15 fail-first checks listed. Branch claude/grill-round10 pushed (57773f5, docs only, no PR). Copy in SI/Personal/Tstop/grill-round10-apps-2026-12-18.md.
+- Next: catalogue rows and mockup for the new lines (D190-D198) for Rashid's approval; fail-first checks; merge PR #276.
 
 ## 2026-12-17 07:05 PKT checkpoint [claude]: daily-use round 9, the Time tab (D166-D187)
 
