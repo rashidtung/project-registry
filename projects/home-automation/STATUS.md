@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-18 07:25 PKT [claude]
+Last updated: 2026-12-18 07:22 PKT [claude]
+
+> 2026-12-18 07:22 PKT [claude]: Web page r02 (from `661e15c`) uploaded to Firebase Hosting `desk128` at 07:22 PKT 18 Dec, Hosting only, rules not changed (standing rule of 17 Dec: one number on the Mac and the page). At 07:22 the Mac still ran r01 (heater on); r02 is on `release` and waits for the updater. Verify the Mac install.
 
 > 2026-12-18 07:25 PKT [claude]: r02 (`661e15c`) pushed to `release` 07:22 PKT on the owner's card tap (Mac app and page). Contents: Settings groups "Rules: fine limits" (24 values, `limits.*`) and "Devices: addresses and data points" (`device.*`, at home only), "Save a copy / Load a copy" of all values, smaller sends to Firebase. All defaults equal the old fixed values. Mac installs after 07:30 when the heater is off; page upload by the office access thread; both checks pending. r01 was live on Mac and page since 2026-12-17; Firebase readings work since 21:06 PKT 17 Dec.
 
