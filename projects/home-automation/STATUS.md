@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-17 21:08 PKT [claude]
+Last updated: 2026-12-18 07:25 PKT [claude]
+
+> 2026-12-18 07:25 PKT [claude]: r02 (`661e15c`) pushed to `release` 07:22 PKT on the owner's card tap (Mac app and page). Contents: Settings groups "Rules: fine limits" (24 values, `limits.*`) and "Devices: addresses and data points" (`device.*`, at home only), "Save a copy / Load a copy" of all values, smaller sends to Firebase. All defaults equal the old fixed values. Mac installs after 07:30 when the heater is off; page upload by the office access thread; both checks pending. r01 was live on Mac and page since 2026-12-17; Firebase readings work since 21:06 PKT 17 Dec.
 
 > 2026-12-17 21:08 PKT [claude]: ACCESS FROM AWAY SENDS: readings reach Firebase since 21:06:30 PKT, after the owner saved a new device user password. Verified: two live records 67 s apart (21:06:30, 21:07:37); `live`, `history` and `meta` exist; control PIN set, commands from away on. Not tested: sign-in and data on the owner's phone, and a command from away. Mac still on r83 at 21:08; r01 waits for the updater.
 
