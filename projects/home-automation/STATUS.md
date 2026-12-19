@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-19 15:12 PKT [claude]
+Last updated: 2026-12-19 15:36 PKT [claude]
+
+> 2026-12-19 15:36 PKT [claude]: r03 (`ff43e4f`) LIVE on the Mac since 15:30:51 PKT 19 Dec (forced install on the owner's card tap; the updater waited without end on the old "heater on" reading of the unplugged controller). "Pause the water heater" switched ON at 15:31:11 through the app's Settings route: no reads, no commands, open "controller offline" alert closed. Mac and page both version 3. Logic mode file stays `off`. To start the heater again (owner's words only): pause off in Settings and mode `off` -> `live`.
 
 > 2026-12-19 15:12 PKT [claude]: WATER HEATER PAUSED. The owner reported a fault of the heater controller on 19 Dec (controller silent since 07:42 PKT, then unplugged by him) and ordered: stop all commands, pause everything for the heater. Done: 14:30 PKT heater logic mode `live` -> `off` on the Mac (old value kept as `geyser_logic_mode.before-20261219`); r03 (`ff43e4f`) pushed to `release` 15:10 PKT on his card tap "Publish r03 and switch the pause on": new Settings switch "Pause the water heater" (`heater.paused`: no reads, no commands, no heater alerts; Dashboard block grey "Paused in Settings."). Page version 3 uploaded 15:11 PKT. Pending: Mac install of r03 and the switch on at the Mac. No automatic heat until the owner says so; do not switch the logic back to `live` without his words.
 
