@@ -1,6 +1,8 @@
 # home-automation — Status
 
-Last updated: 2026-12-18 09:22 PKT [claude]
+Last updated: 2026-12-19 15:11 PKT [claude]
+
+> 2026-12-19 15:11 PKT [claude]: Web page r03 (from `ff43e4f`, pause switch for the water heater) uploaded to Firebase Hosting `desk128` at 15:11 PKT 19 Dec, Hosting only, rules not changed (standing rule of 17 Dec). At 15:11 the Mac still ran r02; another session handles the Mac install and the pause switch. Firebase usage figures for 18 and 19 Dec not read (no gcloud on the Mac); owner can read them in the Firebase console, Realtime Database, Usage.
 
 > 2026-12-18 09:22 PKT [claude]: r02 (`661e15c`) LIVE on the Mac since 08:45 PKT 18 Dec (normal updater run after the element went off; "installed and healthy"). Mac and page https://desk128.web.app both show version 2. Readings reach Firebase after the install (records at 09:19:53 and 09:21:55).
 
